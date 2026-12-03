@@ -1,0 +1,97 @@
+{
+  "_hinweis": "Gestaltungs-Baukasten: Optionen für Seitenlayout und Stilelemente. Eine Auswahl ergibt eine Gestaltungsvorlage, die für alle Produkte eines Projekts gilt (später je Produkt überschreibbar). Wird ins Studio eingebettet.",
+  "gruppen": [
+    {"id": "format", "name": "Seitenformat (Vorschau)", "warum": "Das Format bestimmt, wie viel auf eine Seite passt. Zweispaltig lohnt sich meist erst ab A4.", "optionen": [
+      {"id": "a4", "name": "DIN A4", "info": "Workbooks und Arbeitsblätter."},
+      {"id": "a5", "name": "DIN A5", "info": "Impulsbücher und Ratgeber."},
+      {"id": "s1352", "name": "13,5 × 21,5", "info": "Klassisches Ratgeberformat."}]},
+    {"id": "kopf", "name": "Kopfzeile", "warum": "Der Kopf zeigt, wo der Leser ist. Er bleibt auf allen Seiten an derselben Stelle, das gibt Ruhe.", "optionen": [
+      {"id": "standard", "name": "Themenzeile + Titel + Blattart", "info": "Dein Workbook-Standard: kleine Themenzeile, Titel links, Blattart rechts im Feld, Goldlinie."},
+      {"id": "band", "name": "Farbband", "info": "Kräftiges Band in der Hauptfarbe. Auffällig, gut für Kapitelstarts und Tagesimpulse."},
+      {"id": "minimal", "name": "Minimal", "info": "Nur Kapitelname klein oben. Klassisch für Lesebücher."},
+      {"id": "register", "name": "Registerreiter", "info": "Farbige Marke am Seitenrand je Modul. Leser finden Kapitel durch Daumenblättern."},
+      {"id": "ohne", "name": "Ohne Kopf", "info": "Maximaler Platz, z. B. für ganzseitige Bilder."}]},
+    {"id": "fuss", "name": "Fußzeile", "warum": "Der Fuß trägt Seitenzahl und Absender. Bei Workbooks, die kopiert und weitergegeben werden, bleibt so deine Marke drauf.", "optionen": [
+      {"id": "dreifeld", "name": "Logo · Kontakt · Logo", "info": "Dein Standard: Seitenzahl über Goldlinie, darunter drei Felder mit senkrechten Trennlinien."},
+      {"id": "zahl", "name": "Nur Seitenzahl", "info": "Zentriert, ruhig. Für Lesebücher."},
+      {"id": "aussen", "name": "Seitenzahl + Kapitel", "info": "Seitenzahl außen, Kapitelname daneben. Gut für Nachschlagewerke."},
+      {"id": "band", "name": "Farbband", "info": "Schmales Band in der Hauptfarbe mit Website."}]},
+    {"id": "ueberschrift", "name": "Überschriften", "warum": "Überschriften gliedern für Überflieger. Ein einheitlicher Stil macht die Struktur sofort erkennbar.", "optionen": [
+      {"id": "koralle", "name": "Akzentfarbe", "info": "Zwischenüberschriften in der Strukturfarbe (bei dir Koralle)."},
+      {"id": "linie", "name": "Mit Linie", "info": "Feine Linie unter der Überschrift."},
+      {"id": "balken", "name": "Balken links", "info": "Farbiger Balken vor der Überschrift. Modern und klar."},
+      {"id": "nummer", "name": "Große Nummer", "info": "Kapitelnummer groß in der Akzentfarbe vorweg."},
+      {"id": "flip", "name": "Flipchart-Schrift", "info": "Handschriftlicher Charakter wie auf dem Flipchart."}]},
+    {"id": "nummerierung", "name": "Nummerierung", "warum": "Nummern helfen beim Verweisen und Wiederfinden, wirken aber technischer.", "optionen": [
+      {"id": "keine", "name": "Keine", "info": "Lesefreundlich, erzählend."},
+      {"id": "einfach", "name": "1, 2, 3", "info": "Kapitel nummeriert."},
+      {"id": "mehrstufig", "name": "1.1, 1.2", "info": "Für Fach- und Arbeitsbücher, z. B. 8×8: Kapitel.Seite."}]},
+    {"id": "spalten", "name": "Spalten", "warum": "Einspaltig liest sich am natürlichsten. Zweispaltig passt mehr auf große Seiten. Eine Randspalte schafft Platz für Tipps und Notizen.", "optionen": [
+      {"id": "eins", "name": "Einspaltig", "info": "Dein Standard. Normaler Fließtext wie in Word."},
+      {"id": "zwei", "name": "Zweispaltig", "info": "Für A4-Fachbücher und Magazinseiten."},
+      {"id": "rand", "name": "Mit Randspalte", "info": "Schmale Außenspalte für Boxen, Icons und Notizen."}]},
+    {"id": "aufzaehlung", "name": "Aufzählungen", "warum": "Aufzählungszeichen sind ein kleines, oft wiederholtes Markenelement.", "optionen": [
+      {"id": "punkt", "name": "Punkt", "info": "Neutral."},
+      {"id": "seil", "name": "Seil-Motiv", "info": "Aus deinem Workbook-Standard: ein Seil verbindet die Schritte."},
+      {"id": "kreis", "name": "Nummernkreise", "info": "Für Abläufe und Schritte."},
+      {"id": "haken", "name": "Häkchen", "info": "Für Checklisten zum Abhaken."}]},
+    {"id": "bildposition", "name": "Bilder: Einbindung", "warum": "Die Einbindung entscheidet, ob ein Bild illustriert (klein, umflossen) oder die Botschaft trägt (groß, volle Breite).", "optionen": [
+      {"id": "breit", "name": "Volle Textbreite", "info": "Bild über die ganze Textbreite."},
+      {"id": "rechts", "name": "Rechts umflossen", "info": "Text läuft links am Bild vorbei."},
+      {"id": "links", "name": "Links umflossen", "info": "Text läuft rechts am Bild vorbei."},
+      {"id": "angeschnitten", "name": "Bis zum Rand", "info": "Bild läuft über den Seitenrand hinaus (Beschnitt nötig)."}]},
+    {"id": "bildrand", "name": "Bilder: Rand", "warum": "Der Rand gibt den Bildern eine gemeinsame Handschrift. Alle Bilder eines Buchs sollten denselben Rand haben.", "optionen": [
+      {"id": "ohne", "name": "Ohne Rand", "info": "Klar und modern."},
+      {"id": "fein", "name": "Feiner Rahmen", "info": "Dünne Linie in der Akzentfarbe."},
+      {"id": "fest", "name": "Fester Rahmen", "info": "Kräftiger Rahmen in der Hauptfarbe."},
+      {"id": "weich", "name": "Weicher Rand", "info": "Bild läuft weich ins Papier aus. Emotional, für Geschichten."},
+      {"id": "rund", "name": "Abgerundet", "info": "Freundlich, nahbar."},
+      {"id": "polaroid", "name": "Polaroid", "info": "Weißer Rand, leicht gedreht. Persönlich, für Fallbeispiele."},
+      {"id": "schatten", "name": "Schatten", "info": "Bild hebt sich leicht vom Papier ab."}]},
+    {"id": "bildunterschrift", "name": "Bildunterschrift", "warum": "Bildunterschriften werden oft zuerst gelesen. Eine gute erklärt, was man sehen soll.", "optionen": [
+      {"id": "keine", "name": "Keine", "info": "Bild spricht für sich."},
+      {"id": "unten", "name": "Darunter", "info": "Kursiv, klein, unter dem Bild."},
+      {"id": "nummeriert", "name": "Abb. 1.2", "info": "Mit Nummer, für Verweise im Text."}]},
+    {"id": "tabelle", "name": "Tabellen-Raster", "warum": "Ein einheitliches Raster für alle Tabellen macht Zahlen vergleichbar und das Buch ruhig.", "optionen": [
+      {"id": "linien", "name": "Nur Querlinien", "info": "Ruhig und modern, der Standard für Sachbücher."},
+      {"id": "kopf", "name": "Farbiger Kopf", "info": "Tabellenkopf in der Hauptfarbe, Zeilen mit Querlinien."},
+      {"id": "zebra", "name": "Zebrastreifen", "info": "Abwechselnd getönte Zeilen, gut bei breiten Tabellen."},
+      {"id": "gitter", "name": "Volles Gitter", "info": "Alle Linien. Für Arbeitstabellen zum Ausfüllen."},
+      {"id": "schreib", "name": "Arbeitstabelle", "info": "Hohe Zeilen mit Platz für Handschrift."}]},
+    {"id": "flipchart", "name": "Flipchart", "warum": "Das Flipchart ist dein Hauptmedium für Praxisimpulse. Es zeigt Struktur auf einen Blick, wie im Seminar.", "optionen": [
+      {"id": "aus", "name": "Nicht verwenden", "info": ""},
+      {"id": "breit", "name": "Volle Breite", "info": "Flipchart als zentrales Element der Seite."},
+      {"id": "zweidrittel", "name": "2/3 + Schritt heute", "info": "Wie der Tagesimpuls: Flipchart links, rechts „Dein Schritt heute“."},
+      {"id": "rand", "name": "Klein am Rand", "info": "Als Erinnerung neben dem Text."}]},
+    {"id": "skizze", "name": "Skizzen & Illustrationen", "warum": "Ein durchgehender Zeichenstil macht aus vielen Bildern eine Bildwelt.", "optionen": [
+      {"id": "foto", "name": "Fotorealistisch", "info": "Für Emotion und Nähe."},
+      {"id": "linie", "name": "Linienzeichnung", "info": "Klar, zeitlos, gut druckbar."},
+      {"id": "marker", "name": "Marker / Flipchart", "info": "Wie mit dem Stift am Flipchart gezeichnet."},
+      {"id": "comic", "name": "Comic", "info": "Für Sketche und emotionale Einstiege."}]},
+    {"id": "boxstil", "name": "Stil der Boxen", "warum": "Alle Boxen teilen einen Grundstil und unterscheiden sich nur durch Farbe und Symbol. So bleibt die Seite ruhig.", "optionen": [
+      {"id": "flaeche", "name": "Farbfläche", "info": "Getönte Fläche, wie dein Lotsentipp."},
+      {"id": "rahmen", "name": "Rahmen", "info": "Feiner Rahmen, weißer Grund."},
+      {"id": "balken", "name": "Balken links", "info": "Farbiger Balken am linken Rand."},
+      {"id": "postit", "name": "Post-it", "info": "Leicht gedreht, wie ein Haftzettel. Sparsam einsetzen."}]}
+  ],
+  "boxen": [
+    {"id": "tipp", "name": "Lotsentipp / Tippbox", "symbol": "★", "farbe": 4, "beispiel": "Halte nach einer Antwort kurz die Pause aus. Oft kommt genau dann der entscheidende Gedanke.", "warum": "Persönlicher Praxishinweis, der den Text nicht wiederholt."},
+    {"id": "ki", "name": "KI-Box", "symbol": "✦", "farbe": 3, "beispiel": "Prompt: „Du bist mein kritischer Sparringspartner. Frage zuerst nach fehlenden Angaben …“", "warum": "Überträgt den Inhalt in ein KI-Werkzeug, mit Prüfhinweis."},
+    {"id": "experte", "name": "Expertentipp", "symbol": "◆", "farbe": 1, "beispiel": "Eigene Einschätzung, klar als Meinung gekennzeichnet, kein erfundenes Zitat.", "warum": "Bringt Erfahrung ein, getrennt von belegtem Wissen."},
+    {"id": "merke", "name": "Merkkasten", "symbol": "!", "farbe": 0, "beispiel": "Zwei Ohren, ein Mund: erst fragen, dann zuhören, dann anbieten.", "warum": "Der Kern für Überflieger."},
+    {"id": "achtung", "name": "Stolperstelle", "symbol": "⚠", "farbe": 2, "beispiel": "Wer zu früh präsentiert, redet am Bedarf vorbei.", "warum": "Typische Fehler, bevor der Leser sie macht."},
+    {"id": "studie", "name": "Aus der Forschung", "symbol": "§", "farbe": 0, "beispiel": "Quelle, Jahr, Art der Studie und ihre Grenzen.", "warum": "Belegtes Wissen sichtbar von Praxis trennen."},
+    {"id": "uebung", "name": "Übung", "symbol": "▶", "farbe": 2, "beispiel": "15 Minuten zu zweit: Nutzen erklären, Preis nennen, Pause halten.", "warum": "Macht aus Lesen Handeln."},
+    {"id": "frage", "name": "Reflexionsfrage", "symbol": "?", "farbe": 1, "beispiel": "Welche der vier Fragen stellst du bisher zu selten?", "warum": "Überträgt den Inhalt auf das eigene Leben."},
+    {"id": "affirmation", "name": "Affirmation", "symbol": "❝", "farbe": 1, "beispiel": "Ich vertrete einen Preis, den ich erklären und überprüfen kann.", "warum": "Ein Merksatz zum Mitnehmen, oft auf Karten und Kalendern wiederverwendet."},
+    {"id": "qr", "name": "QR / Download", "symbol": "⌘", "farbe": 0, "beispiel": "Platzhalter: QR erst mit echtem Ziel einsetzen.", "warum": "Verbindet Buch und digitale Inhalte."}
+  ],
+  "sketch": {
+    "formen": [
+      {"id": "dialog", "name": "Dialog-Sketch", "info": "Kurzes Theaterstück: Figuren, Regieanweisungen, Pointe."},
+      {"id": "comic", "name": "Comic-Strip", "info": "3–4 Bilder mit Sprechblasen."},
+      {"id": "vorher", "name": "Vorher / Nachher", "info": "Dieselbe Szene zweimal: so nicht, so besser."}
+    ],
+    "warum": "Humor öffnet Türen. Ein Sketch zeigt den typischen Fehler so, dass der Leser über sich selbst lachen kann, ohne sich angegriffen zu fühlen."
+  }
+}
