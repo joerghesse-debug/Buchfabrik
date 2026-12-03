@@ -1,0 +1,25 @@
+{
+  "_quelle": "Übergabe Content-System und Workbook-Standard, Abschnitt 4 (Jörg Hesse, 03.12.2026)",
+  "blattarten": [
+    {"id": "einstieg", "nr": 1, "name": "Einstiegsimpuls", "zweck": "Bedeutung erkennen",
+     "elemente": ["Kurze emotionale Geschichte oder Comic-Szene", "Thema und Relevanz", "Ziel", "Nutzen", "Folgen des Nicht-Handelns", "Erster konkreter Schritt", "Vorher-Nachher", "Affirmation (optional)", "Lotsentipp"],
+     "warum": "Wer die Bedeutung nicht spürt, liest nicht weiter. Der Einstieg holt den Leser emotional ab, bevor Wissen kommt."},
+    {"id": "wissen", "nr": 2, "name": "Wissensimpuls", "zweck": "Verstehen",
+     "elemente": ["Leitfrage", "Verständliche Erklärung", "Einordnung", "Praxisbeispiel", "Wissenschaftliche Grundlagen und Quellen", "Vertiefung (Fachbuch, Video, Link)", "Lotsentipp"],
+     "regeln": ["Forschung, Expertenmodell und Praxisempfehlung klar trennen", "Keine erfundenen Studien, Zitate oder Scheingenauigkeit"],
+     "warum": "Belegtes Wissen schafft Vertrauen und unterscheidet ein Fachprodukt von einer Meinung."},
+    {"id": "praxis", "nr": 3, "name": "Praxisimpuls", "zweck": "Anwenden",
+     "elemente": ["Typische Situation", "Klare Vorgehensweise / Prozess", "Konkrete Formulierungen", "Stolperstellen", "Nächster Schritt", "Flipchart als Hauptmedium", "Affirmation als Merksatz", "Lotsentipp"],
+     "warum": "Erst die Anwendung macht aus Wissen ein Ergebnis."},
+    {"id": "uebung", "nr": 4, "name": "Übungsblatt", "zweck": "Trainieren",
+     "elemente": ["Trainingsziel", "Dauer", "Material oder Sozialform", "Ablauf", "Beobachtung und Feedback", "Auswertung mit Abhakfeldern", "Transferfrage", "Termin"],
+     "warum": "Training unter Anleitung baut Sicherheit auf, bevor es ernst wird."},
+    {"id": "arbeit", "nr": 5, "name": "Arbeitsblatt", "zweck": "Eigene Ergebnisse erarbeiten",
+     "elemente": ["Klare Aufgabe", "Schreib- und Eingabefelder", "Tabellen oder Lückentexte", "Platz für Handschrift", "Eigene Entscheidung", "Nächster Schritt und Termin"],
+     "warum": "Hier entsteht das persönliche Ergebnis des Lesers, der Teil, den er behält."},
+    {"id": "ki", "nr": 6, "name": "KI-Impuls", "zweck": "Mit einem Prompt arbeiten",
+     "elemente": ["Ziel und gewünschtes Ergebnis", "Benötigte Angaben", "Hinweise zur Verwendung", "Tipps zur Anpassung", "Lesbarer Musterprompt", "Download / QR (nur mit echtem Ziel)", "Hinweis auf Prüfung der KI-Ausgabe", "Lotsentipp"],
+     "warum": "Der Leser nimmt ein sofort nutzbares Werkzeug mit und lernt, KI-Ergebnisse kritisch zu prüfen."}
+  ],
+  "auswahlregel": "Nicht jedes Thema braucht alle sechs Blätter. Auswahl je Thema; auf Wunsch alle."
+}

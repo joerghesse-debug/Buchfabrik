@@ -1,111 +1,103 @@
-# Buchfabrik – Grundkonzept v0.1
+# Buchfabrik – Grundkonzept v0.2
 
-Eine mandantenfähige Plattform, in der ein Team aus KI-Agenten ein Sachbuch von der ersten Idee bis zur druckfertigen PDF begleitet. Der Autor entscheidet, die Agenten liefern Vorschläge, prüfen und erklären.
+Eine mandantenfähige Plattform, in der ein Team aus KI-Agenten aus **einer Wissensbasis viele Produkte** macht: Impulsbücher, Sachbücher, Workbooks, Kartenspiele, Kalender, Planspiele, Promptbooks, Musik und Kurse. Von der ersten Idee bis zur Druckdatei und zur Vermarktung. Der Mensch entscheidet, die Agenten schlagen vor, prüfen und erklären.
+
+Neu in v0.2: Hierarchie Mandant → Projekt → Produkte, Produkttypen und Formate, die sechs Blattarten aus dem Workbook-Standard, Wettbewerbs- und Titelrecherche, Vermarktungsteam. Grundlage: `material/8x8/`.
 
 ## Leitprinzipien
 
-1. **Der Autor bleibt Autor.** Jeder Agent schlägt vor, der Mensch gibt frei. Keine Phase wird ohne Freigabe abgeschlossen („Gate“).
-2. **Jede Entscheidung erklärt sich selbst.** Zu jeder Einstellung gibt es drei Ebenen: *Was ist das?* – *Warum ist das wichtig?* – *Was empfehlen Profis?* Der Mentor-Agent beantwortet Rückfragen im Kontext des eigenen Buchs.
-3. **Alles ist nachvollziehbar.** Jede Tatsachenbehauptung hängt an einer Quelle in der Faktenbank. Jede Textversion wird gespeichert.
-4. **Der Stil gehört dem Autor.** Ein Stilprofil (aus Vorgaben + eigenen Textproben) steuert den Schreiber; ein eigener Agent prüft auf typische KI-Muster.
-5. **Mandantenfähig von Tag 1.** Jede Tabelle trägt `tenant_id`, Datenbank erzwingt Trennung (Row-Level Security).
+1. **Der Autor bleibt Autor.** Keine Phase wird ohne Freigabe abgeschlossen.
+2. **Jede Entscheidung erklärt sich selbst:** *Was ist das?* – *Warum ist das wichtig?* – *Profi-Tipp.*
+3. **Einmal erarbeiten, vielfach nutzen.** Kernaussagen, Geschichten, Modelle, Übungen und Quellen liegen in der Wissensbasis des Projekts und speisen alle Produkte.
+4. **Nichts erfinden.** Keine erfundenen Studien, Zitate, Marktpreise, Downloadziele oder QR-Codes.
+5. **Die Marke ist verbindlich.** Brand-Kit und freigegebene Vorlagen gelten; keine eigenmächtige Neugestaltung. Personen werden immer vom Originalfoto aus dargestellt.
+6. **Mandantenfähig von Tag 1.** Jede Tabelle trägt `tenant_id`, die Datenbank erzwingt die Trennung.
 
-## Der Weg eines Buchs: 12 Phasen
+## Die Hierarchie
 
-| # | Phase | Ergebnis (Gate) | Hauptagent |
-|---|-------|-----------------|-----------|
-| 0 | Autorenprofil & Stil | Stilprofil, Textproben, No-Go-Liste | Stil-Coach |
-| 1 | Idee & Positionierung | Kernidee in einem Satz, Problem, Versprechen | Programmleitung |
-| 2 | Zielgruppe | 1–2 Leser-Personas mit Vorwissen, Schmerz, Wunsch | Zielgruppen-Analyst |
-| 3 | Ziel & Nutzen | Transformation „Vorher → Nachher“, 3–5 Lernziele | Programmleitung |
-| 4 | Markt & Wettbewerb | Vergleichstitel, Lücke, Alleinstellung | Marktanalyst |
-| 5 | Titel & Untertitel | Arbeitstitel + Varianten mit Bewertung | Titel-Werkstatt |
-| 6 | Umfang & Architektur | Seiten/Wörter, Kapitelzahl, z. B. 8×8-Raster | Strukturarchitekt |
-| 7 | Recherche | Quellensammlung, Faktenbank, Zitate, Statistiken | Rechercheur + Faktenprüfer |
-| 8 | Kapitelbaupläne | Pro Kapitel ein Muster + Bausteine + Kernaussage | Strukturarchitekt |
-| 9 | Schreiben | Rohfassung je Abschnitt im Stilprofil | Autor-Agent + Stilwächter |
-| 10 | Lektorat (läuft parallel ab Phase 9) | Inhalts-, Stil-, Korrektorat, Faktencheck | Lektorat-Team |
-| 11 | Gestaltung | Cover, Innenlayout, Grafiken, Infografiken | Grafik-Team |
-| 12 | Satz & Herstellung | Druck-PDF Innenteil + Umschlag, E-Book | Setzer + Herstellung |
-| 13 | Veröffentlichung | ISBN/Selbstverlag, Impressum, Metadaten, Klappentext | Verlagsrecht & Metadaten, Marketing |
+```
+Mandant  (wer bin ich, was tue ich, Ziele, Zielgruppen, Brand-Kit, Stilprofile)
+ └─ Projekt  (Themenwelt, z. B. „8×8-ResonanzSystem“, mit Modulen und Wissensbasis)
+     └─ Produkte  (Impulsbuch 1–8, Workbook 1–8, Fachbuch, Promptbook, Planspiel,
+                   3 Kartenspiele, Kalender, Musik-Album, Online-Kurs …)
+```
 
-Phasen 0–6 sind bewusst „langsam“: Fehler in Positionierung und Struktur kosten später das Zehnfache.
+**Beispiel ResonanzSystem:** 8 Module (Anker, Kompass, Sextant, Segel, Fernrohr, Schatzplan, Leuchtturm, Hafen) → je ein Impulsbuch nach 8×8 (8 Kapitel × 8 Seiten = 64 Seiten) und je ein Workbook in den sechs Blattarten; darüber Fachbuch, Promptbook, Spiele, Kalender, Kurs.
 
-## Das Agententeam (Verlag in Rollen)
+## Der Ablauf
 
-**Steuerung**
-- **Verlagsleitung (Orchestrator)** – kennt den Projektstand, verteilt Aufgaben, hält Gates ein.
-- **Mentor** – die Erklärfunktion; beantwortet „Warum?“ und schlägt Lernschritte vor.
+**A. Mandant einrichten (einmalig)**
+1. Vorstellung: Wer bin ich, was biete ich an, für wen?
+2. Ziele: Sichtbarkeit, Kundengewinnung, Expertenstatus, Zusatzumsatz …
+3. Brand-Kit: Farben, Schriften, Logos, Originalfotos, Signaturelemente (z. B. „Lotsentipp“), Regeln
+4. Stilprofil: Ansprache, Ton, Textproben, No-Go-Liste
 
-**Konzeption**
-- **Programmleitung** – Idee, Versprechen, Nutzen.
-- **Zielgruppen-Analyst** – Personas, Sprache der Leser, Einwände.
-- **Marktanalyst** – Vergleichstitel, Bestsellerlisten, Lücken.
-- **Titel-Werkstatt** – Titel/Untertitel, Prüfung auf Verwechslung und Suchbarkeit.
-- **Strukturarchitekt** – Umfang, Kapitelarchitektur, Kapitelmuster.
+**B. Projekt anlegen**
+5. Themenwelt und Idee, Module (z. B. 8×8)
+6. Zielgruppe, optional DISG-Varianten (als Arbeitshypothese, nicht als Schublade)
+7. Wettbewerbsanalyse für die ganze Themenwelt
+8. Wissensbasis aufbauen: Recherche, Faktenprüfung, Kernaussagen, Geschichten, Modelle, Übungen
+9. Produktfamilie planen: welche Produkte, in welcher Reihenfolge, Produkttreppe mit Preisen
 
-**Inhalt**
-- **Rechercheur** – Webanalyse, Studien, Statistiken, legt Quellen in die Faktenbank.
-- **Faktenprüfer** – prüft jede Behauptung gegen Quellen, markiert Unbelegtes.
-- **Autor-Agent (Ghostwriter)** – schreibt im Stilprofil, Abschnitt für Abschnitt.
-- **Stilwächter** – erkennt KI-typische Muster (Floskeln, Dreierlisten, gleichförmige Satzlängen, „In der heutigen schnelllebigen Welt …“) und schreibt um.
+**C. Je Produkt**
+10. Produkttyp wählen (Sachbuch, Roman, Workbook, Kartenspiel, Kalender …) → die Phasen passen sich an
+11. Format und Umfang (DIN A4, A5, 13,5×21,5 … oder Kartenformat), Seiten- bzw. Kartenzahl
+12. Titel → **Titel- und Markenrecherche** (ist der Titel noch frei?)
+13. Struktur: Kapitelmuster, Blattarten, Rahmenseiten
+14. Schreiben / Erstellen im Stilprofil, Stilwächter gegen KI-Klang
+15. Lektorat parallel: Inhalt, Stil, Korrektur, Fakten, Rechte
+16. Gestaltung nach Brand-Kit: Cover, Layout, Illustration, Infografik
+17. Satz und Herstellung: Druck-PDF, Rückenbreite, Beschnitt, Druckerei-Profil, Endkontrolle
+18. Veröffentlichung: mit ISBN (eigene oder Dienstleister) oder Selbstverlag ohne ISBN, Impressum, Metadaten
 
-**Lektorat**
-- **Inhaltslektor** – roter Faden, Logik, Leserführung, Kapitelversprechen eingelöst?
-- **Stillektor** – Rhythmus, Verständlichkeit, Konsistenz mit dem Stilprofil.
-- **Korrektor** – Rechtschreibung, Grammatik, Duden-Regeln, einheitliche Schreibweisen.
-- **Rechte & Recht** – Zitatrecht, Bildrechte, Markennamen, Haftungshinweise.
+**D. Vermarktung (je Projekt und Produkt)**
+19. Vermarktungsplan: Produkttreppe, Kanäle, Zeitplan
+20. Verkaufstexte, Shop- und Amazon-Listing, Launch, Social Media aus Tagesimpulsen, Newsletter-Strecken, Presse
 
-**Gestaltung & Herstellung**
-- **Art Director / Covergestalter** – Coverkonzepte, Typografie, Farbwelt passend zur Zielgruppe.
-- **Infografiker** – Abbildungen, Modelle, Tabellen, Checklisten.
-- **Setzer** – Satzspiegel, Schriften, Silbentrennung, Hurenkinder/Schusterjungen.
-- **Herstellung / Druckvorstufe** – Format, Papier, Rücken­breite, Beschnitt, PDF/X, Druckerei-Angebote.
+## Produkttypen und Formate
 
-**Veröffentlichung**
-- **Verlagsrecht & Metadaten** – ISBN, Impressum, Pflichtexemplar, VLB-Metadaten, Kategorien.
-- **Marketing** – Klappentext, Autorenvita, Leseprobe, Pressetext.
+Hinterlegt in `config/produkttypen.json` und `config/formate.json`. Jeder Produkttyp bringt Standardstruktur, passende Formate, Richtpreisspanne, Rolle in der Produkttreppe und Besonderheiten mit, z. B.:
 
-## Kapitelstruktur: Muster + Bausteine
+| Typ | Standard | Typische Formate |
+|---|---|---|
+| Impulsbuch | 8 × 8 = 64 Seiten | A5, 13,5×21,5, 12,5×19, A6 |
+| Sachbuch / Ratgeber | 120–260 Seiten | 13,5×21,5, A5, 15,5×22, 17×24 |
+| Fachbuch | 200–400 Seiten | 17×24, 15,5×22, A4 |
+| Mehrautorenbuch | 8–24 Beiträge | A5, 15,5×22, 17×24 |
+| Roman | 200–450 Seiten | 12,5×19, 13,5×21,5 |
+| Workbook | sechs Blattarten | A4, A5, A4 quer |
+| Kartenspiel | 32–110 Karten | Poker 63×88, Tarot 70×120, A7 |
+| Planspiel | Spielplan, Karten, Regeln, Box | 50×50, 60×84 cm |
+| Kalender | Jahr / Woche / Tag | A3, A4, Tisch A5 quer, Abreiß A6 |
+| Musik-Album | 12 Titel | CD, digital |
+| Online-Kurs | 8 Module | digital |
 
-Zwei Ebenen, frei kombinierbar und filterbar:
+Warum 64 Seiten so gut passen: Im Offsetdruck werden Bücher meist in Bogen zu 16 Seiten gedruckt. 64 Seiten sind genau 4 Bogen. Die Seitenzahl sollte immer durch 4 teilbar sein, besser durch 8 oder 16. Die genauen Vorgaben kommen aus dem Druckerei-Profil.
 
-- **Kapitelmuster** (deine bis zu 25 Anregungen): legt die Dramaturgie eines Kapitels fest, z. B. „Problem → Ursache → Lösung → Umsetzung“.
-- **Bausteine**: einzelne Elemente, die in Kapitel eingesetzt werden: Einstiegsgeschichte, Fallbeispiel, Studie, Übung, Checkliste, Merkkasten, Reflexionsfragen, Zusammenfassung, Ausblick …
+## Die sechs Blattarten (Workbook-Standard)
 
-Filter: Ziel des Kapitels (informieren / überzeugen / befähigen / inspirieren), Lesertyp (Einsteiger / Fortgeschrittene), Position im Buch (Einstieg / Mitte / Abschluss), Umfang.
+Einstiegsimpuls, Wissensimpuls, Praxisimpuls, Übungsblatt, Arbeitsblatt, KI-Impuls. Details in `config/blattarten.json`. Sie dienen auch als Seiten- und Kapitelmuster in Impulsbüchern.
 
-Jedes Muster trägt: Beschreibung, Abfolge der Bausteine, *Wann einsetzen*, *Wann nicht*, Beispiel. Siehe `config/kapitelmuster.json` – die Platzhalter werden durch deine 25 Muster ersetzt.
+## Das Agententeam
 
-## Schreibstil ohne KI-Klang
+Neun Abteilungen, über 40 Rollen, siehe `config/agenten.json`:
+Steuerung · Markt & Recherche (u. a. **Wettbewerbsanalyst**, **Titel- und Markenrecherche**) · Konzeption (u. a. Didaktik-Designer, Spielentwickler, Dramaturg) · Inhalt (u. a. Prompt-Ingenieur, Songwriter) · Lektorat · Gestaltung & Herstellung (u. a. Illustrator, Endkontrolle) · Verlag & Vertrieb · **Vermarktung** (Marketingleitung, Positionierung & Preis, Verkaufstexter, Shop-/Amazon-Optimierer, Launch, Social Media, Funnel & E-Mail, Presse).
 
-Stilprofil = Auswahlvorgaben + Textproben:
-- Ansprache (Du/Sie/wir), Tonalität (sachlich, warm, provokant, humorvoll), Satzlänge, Fachsprache-Grad, Erzählanteil, Humor, regionale Färbung.
-- 3–5 eigene Textproben, aus denen Merkmale abgeleitet werden (typische Wendungen, Rhythmus).
-- No-Go-Liste: verbotene Floskeln, Füllwörter, Anglizismen nach Wunsch.
-
-Der Stilwächter misst u. a. Satzlängen-Varianz, Floskel-Treffer, Wiederholungen und gleichförmige Absatzanfänge und gibt einen „Natürlichkeits-Score“ mit konkreten Stellen zurück.
-
-## Druck & Veröffentlichung
-
-- **Mit ISBN**: Eigene ISBN (in Deutschland über die MVB/ISBN-Agentur) oder Dienstleister-ISBN (BoD, tredition, KDP u. a.). Metadaten fürs VLB, Pflichtexemplar an die Deutsche Nationalbibliothek.
-- **Ohne ISBN**: Selbstverlag für Direktverkauf, Seminare, Coaching-Kunden. Kein Buchhandelsvertrieb, Impressum trotzdem nötig.
-- **Ausgabe**: Innenteil-PDF und Umschlag-PDF (mit errechneter Rückenbreite) nach Vorgaben der gewählten Druckerei, zusätzlich EPUB.
-
-Die genauen Anforderungen (PDF/X-Version, Beschnitt, Farbprofil) werden je Druckerei als Profil hinterlegt.
+Die Titel- und Markenrecherche liefert eine Ersteinschätzung (Buchhandel, Amazon, Titelschutzanzeiger, DPMA, EUIPO). Sie ersetzt keine anwaltliche Prüfung. Das sagt die Software auch ausdrücklich.
 
 ## Technische Architektur (Vorschlag)
 
-- **Frontend**: Next.js (React, TypeScript), Editor auf Basis von TipTap.
-- **Backend**: Node/TypeScript, PostgreSQL mit Row-Level Security pro Mandant (z. B. über Supabase), Job-Queue für lange Agentenläufe.
-- **KI**: Claude-API; stärkstes Modell für Schreiben und Lektorat, kleinere Modelle für Prüfungen und Zusammenfassungen. Websuche-Tool für Recherche.
-- **Satz**: Typst oder LaTeX als Satz-Engine (Vorlagen je Buchformat), Konvertierung nach Druckerei-Spezifikation.
-- **Mandanten & Abrechnung**: Mandant → Nutzer → Projekte, Rollen (Inhaber, Autor, Lektor, Leser), Tarife über Stripe.
+- **Frontend:** Next.js (React, TypeScript), Editor auf Basis von TipTap
+- **Backend:** PostgreSQL mit Row-Level Security je Mandant, Job-Queue für lange Agentenläufe, Dateiablage für Logos, Fotos, Bilder
+- **KI:** Claude-API; stärkstes Modell für Schreiben und Lektorat, kleinere für Prüfungen. Websuche für Recherche. Bildgenerierung und Musik (z. B. Suno) über austauschbare Anbindungen
+- **Satz:** Vorlagen je Produkttyp und Format, Typst oder LaTeX als Satz-Engine, Ausgabe nach Druckerei-Profil
+- **Abrechnung:** Tarife je Mandant, Verbrauch je Agentenlauf
 
 ## Umsetzung in Etappen
 
-1. **Fundament** (jetzt): Konzept, Datenmodell, Agenten- und Phasen-Definitionen, Kapitelmuster, Klick-Prototyp.
-2. **MVP 1 – Konzeption**: Phasen 0–6 lauffähig mit echten Agenten, Erklärfunktion, Export als Exposé.
-3. **MVP 2 – Schreiben**: Recherche, Faktenbank, Kapitelbaupläne, Autor-Agent, Stilwächter, Lektorat.
-4. **MVP 3 – Herstellung**: Satzvorlagen, Cover, Druck-PDF, ISBN-/Selbstverlags-Assistent.
-5. **Produkt**: Mandantenverwaltung, Tarife, Onboarding, Lernpfad für Autoren.
+1. **Fundament** ✅ Konzept, Datenmodell, Produkttypen, Formate, Agenten, Blattarten, Prototyp
+2. **MVP 1 – Mandant & Projekt:** Onboarding, Brand-Kit, Projekt mit Modulen, Wissensbasis, Produktfamilie planen
+3. **MVP 2 – Erstes Produkt:** Impulsbuch 8×8 und Workbook vollständig von Idee bis Druck-PDF
+4. **MVP 3 – Markt & Vermarktung:** Wettbewerbs- und Titelrecherche, Vermarktungsplan, Verkaufstexte
+5. **MVP 4 – Weitere Produkttypen:** Kartenspiel, Kalender, Promptbook, danach Planspiel, Musik, Kurs
+6. **Produkt:** Mandantenverwaltung, Tarife, Lernpfad für Autoren

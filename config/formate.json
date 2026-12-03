@@ -1,0 +1,31 @@
+{
+  "_hinweis": "Gängige Formate in mm (Breite × Höhe, Endformat ohne Beschnitt). Verfügbarkeit, Beschnittzugabe und Mindest-/Höchstseitenzahl hängen von der Druckerei bzw. dem Dienstleister ab und werden dort als Druckerei-Profil hinterlegt.",
+  "formate": [
+    {"id": "a4", "name": "DIN A4", "b": 210, "h": 297, "fuer": ["workbook", "fachbuch", "promptbook"], "warum": "Viel Platz für Arbeitsfelder, Tabellen und Handschrift; abheftbar."},
+    {"id": "a4quer", "name": "DIN A4 quer", "b": 297, "h": 210, "fuer": ["workbook"], "warum": "Für Präsentations- und Flipchart-lastige Inhalte."},
+    {"id": "190x270", "name": "19 × 27 cm", "b": 190, "h": 270, "fuer": ["fachbuch", "workbook"], "warum": "Großzügig wie A4, wirkt aber hochwertiger als ein Ordnerblatt."},
+    {"id": "170x240", "name": "17 × 24 cm", "b": 170, "h": 240, "fuer": ["fachbuch", "sachbuch"], "warum": "Klassisches Fach- und Lehrbuchformat, Platz für Grafiken."},
+    {"id": "155x220", "name": "15,5 × 22 cm", "b": 155, "h": 220, "fuer": ["sachbuch", "herausgeberband"], "warum": "Hochwertiges Sachbuchformat zwischen A5 und 17×24."},
+    {"id": "a5", "name": "DIN A5", "b": 148, "h": 210, "fuer": ["impulsbuch", "sachbuch", "workbook", "promptbook"], "warum": "Der Allrounder: handlich, günstig, bei fast allen Druckereien verfügbar."},
+    {"id": "135x215", "name": "13,5 × 21,5 cm", "b": 135, "h": 215, "fuer": ["sachbuch", "impulsbuch", "belletristik"], "warum": "Typisches Ratgeber-Format im Buchhandel, etwas schlanker als A5."},
+    {"id": "125x190", "name": "12,5 × 19 cm", "b": 125, "h": 190, "fuer": ["belletristik", "impulsbuch"], "warum": "Taschenbuch-Gefühl, ideal zum Mitnehmen."},
+    {"id": "a6", "name": "DIN A6", "b": 105, "h": 148, "fuer": ["impulsbuch", "postkarten"], "warum": "Hosentaschenformat, Postkartengröße."},
+    {"id": "quadrat210", "name": "21 × 21 cm quadratisch", "b": 210, "h": 210, "fuer": ["workbook", "sachbuch"], "warum": "Auffällig, gut für bildstarke Bücher."},
+    {"id": "us6x9", "name": "6 × 9 Zoll (15,24 × 22,86 cm)", "b": 152, "h": 229, "fuer": ["sachbuch"], "warum": "Standard bei Amazon KDP für Sachbücher."},
+    {"id": "poker", "name": "Spielkarte Poker", "b": 63, "h": 88, "fuer": ["kartenspiel", "planspiel"], "warum": "Standardgröße, passt in übliche Kartenhüllen."},
+    {"id": "tarot", "name": "Tarot-/Impulskarte", "b": 70, "h": 120, "fuer": ["kartenspiel"], "warum": "Mehr Platz für Text und Bild, typisch für Coaching-Karten."},
+    {"id": "a7", "name": "DIN A7", "b": 74, "h": 105, "fuer": ["kartenspiel"], "warum": "Größere Karte mit viel Text."},
+    {"id": "quadrat70", "name": "Karte 70 × 70 mm", "b": 70, "h": 70, "fuer": ["kartenspiel"], "warum": "Modern, gut für Symbole und kurze Fragen."},
+    {"id": "quadrat148", "name": "Karte 148 × 148 mm", "b": 148, "h": 148, "fuer": ["postkarten"], "warum": "Quadratische Postkarte."},
+    {"id": "spielplan500", "name": "Spielplan 50 × 50 cm (gefalzt)", "b": 500, "h": 500, "fuer": ["planspiel"], "warum": "Klassisches Brettspielmaß für Tischrunden."},
+    {"id": "spielplan600", "name": "Spielplan 60 × 84 cm (Workshop)", "b": 600, "h": 840, "fuer": ["planspiel"], "warum": "Für Gruppen im Seminarraum."},
+    {"id": "a3hoch", "name": "Wandkalender DIN A3", "b": 297, "h": 420, "fuer": ["kalender"], "warum": "Gut sichtbar im Büro."},
+    {"id": "a4hoch", "name": "Wandkalender / Blatt DIN A4 hoch", "b": 210, "h": 297, "fuer": ["kalender", "tagesimpuls"], "warum": "Günstig, auch zum Selbstdrucken."},
+    {"id": "a5tisch", "name": "Tischkalender A5 quer", "b": 210, "h": 148, "fuer": ["kalender"], "warum": "Steht direkt am Arbeitsplatz."},
+    {"id": "a6abreiss", "name": "Abreißkalender A6", "b": 105, "h": 148, "fuer": ["kalender"], "warum": "Ein Impuls pro Tag (aus der Übergabe: Datum/Wochentag oben, Inhalt und Woche unten)."},
+    {"id": "cd", "name": "CD mit Booklet 12 × 12 cm", "b": 120, "h": 120, "fuer": ["musik"], "warum": "Physisches Album, z. B. als Seminargeschenk."},
+    {"id": "digital", "name": "Digital", "fuer": ["musik", "kurs", "promptbook"], "warum": "Ohne Druck, sofort lieferbar."},
+    {"id": "pdf", "name": "PDF / E-Book", "fuer": ["promptbook", "workbook", "sachbuch"], "warum": "Kostenloser Versand, kopierbare Prompts und Links."},
+    {"id": "social", "name": "Social Media (1080 × 1350 px)", "fuer": ["tagesimpuls"], "warum": "Hochformat für Instagram und LinkedIn."}
+  ]
+}

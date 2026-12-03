@@ -1,0 +1,59 @@
+{
+  "_hinweis": "Agententeam der Buchfabrik. Jeder Agent schlägt vor, prüft oder erklärt; freigeben tut der Mensch.",
+  "abteilungen": [
+    {"id": "steuerung", "name": "Steuerung", "agenten": [
+      {"id": "verlagsleitung", "name": "Verlagsleitung", "aufgabe": "Orchestriert Projekte und Produkte, hält Phasen und Freigaben ein."},
+      {"id": "mentor", "name": "Mentor", "aufgabe": "Erklärfunktion: beantwortet jedes Warum und schlägt Lernschritte vor."},
+      {"id": "onboarding", "name": "Mandanten-Lotse", "aufgabe": "Lernt den Mandanten kennen: wer er ist, was er tut, Ziele, Zielgruppen, Marke."}
+    ]},
+    {"id": "markt", "name": "Markt & Recherche", "agenten": [
+      {"id": "wettbewerb", "name": "Wettbewerbsanalyst", "aufgabe": "Findet vergleichbare Bücher, Workbooks, Kartenspiele, Kurse; wertet Preise, Umfang und Rezensionen aus; zeigt Lücken."},
+      {"id": "titelrecherche", "name": "Titel- & Markenrecherche", "aufgabe": "Prüft Titel und Produktnamen auf Verwechslungsgefahr: Buchhandel/VLB, Amazon, Titelschutzanzeiger, Markenregister (DPMA, EUIPO). Liefert eine Ersteinschätzung, keine Rechtsberatung."},
+      {"id": "rechercheur", "name": "Rechercheur", "aufgabe": "Webanalyse, Studien, Statistiken; legt alles in die Wissensbasis."},
+      {"id": "faktenpruefer", "name": "Faktenprüfer", "aufgabe": "Prüft jede Aussage gegen Primärquellen; trennt Forschung, Expertenmodell und Praxisempfehlung."}
+    ]},
+    {"id": "konzeption", "name": "Konzeption", "agenten": [
+      {"id": "programmleitung", "name": "Programmleitung", "aufgabe": "Idee, Versprechen, Nutzen; plant die Produktfamilie eines Projekts."},
+      {"id": "zielgruppe", "name": "Zielgruppen-Analyst", "aufgabe": "Personas, Einwände, Sprache der Leser; optional DISG-Varianten."},
+      {"id": "titelwerkstatt", "name": "Titel-Werkstatt", "aufgabe": "Titel und Untertitel mit Bewertung; übergibt an die Titelrecherche."},
+      {"id": "strukturarchitekt", "name": "Strukturarchitekt", "aufgabe": "Umfang, Format, 8×8-Raster, Kapitel- und Blattmuster."},
+      {"id": "didaktik", "name": "Didaktik-Designer", "aufgabe": "Workbooks, Übungen, Kurse: Lernziele, Blattarten, Transfer."},
+      {"id": "spielentwickler", "name": "Spielentwickler", "aufgabe": "Kartenspiele und Planspiele: Mechanik, Regeln, Balance, Testspiele."},
+      {"id": "dramaturg", "name": "Dramaturg", "aufgabe": "Belletristik: Figuren, Plot, Szenen, Kontinuität."}
+    ]},
+    {"id": "inhalt", "name": "Inhalt", "agenten": [
+      {"id": "autor", "name": "Autor-Agent", "aufgabe": "Schreibt im Stilprofil des Mandanten."},
+      {"id": "stilwaechter", "name": "Stilwächter", "aufgabe": "Findet und tilgt KI-typische Muster; Natürlichkeits-Score."},
+      {"id": "promptingenieur", "name": "Prompt-Ingenieur", "aufgabe": "KI-Impulse und Promptbooks: nutzbare, geprüfte Musterprompts."},
+      {"id": "songwriter", "name": "Songwriter & Musikproduzent", "aufgabe": "Songtexte und Stil-Prompts (z. B. für Suno) aus den Kernbotschaften."}
+    ]},
+    {"id": "lektorat", "name": "Lektorat", "agenten": [
+      {"id": "inhaltslektor", "name": "Inhaltslektor", "aufgabe": "Roter Faden, Logik, Versprechen eingelöst."},
+      {"id": "stillektor", "name": "Stillektor", "aufgabe": "Rhythmus, Klarheit, Stilprofil."},
+      {"id": "korrektor", "name": "Korrektor", "aufgabe": "Rechtschreibung, Grammatik, einheitliche Schreibweisen."},
+      {"id": "recht", "name": "Rechte & Recht", "aufgabe": "Zitate, Bildrechte, Musikrechte, Marken, Impressum, Haftungshinweise."}
+    ]},
+    {"id": "gestaltung", "name": "Gestaltung & Herstellung", "agenten": [
+      {"id": "artdirector", "name": "Art Director", "aufgabe": "Cover und Layout streng nach Brand-Kit und freigegebener Vorlage."},
+      {"id": "illustrator", "name": "Illustrator", "aufgabe": "Comics, Flipcharts, Bildwelten; Personen immer vom Originalfoto aus."},
+      {"id": "infografiker", "name": "Infografiker", "aufgabe": "Modelle, Tabellen, Arbeitsfelder."},
+      {"id": "setzer", "name": "Setzer", "aufgabe": "Satzspiegel, Typografie; kürzt oder ergänzt Seiten statt Schrift zu verkleinern."},
+      {"id": "herstellung", "name": "Herstellung", "aufgabe": "Format, Papier, Rückenbreite, Beschnitt, Druck-PDF, Druckerei-Angebote, QR nur mit echtem Ziel."},
+      {"id": "endkontrolle", "name": "Endkontrolle", "aufgabe": "Prüfliste vor Ausgabe: Titel, Abstände, Logos, Website, Seitenzahlen, Formeln, Rechtschreibung."}
+    ]},
+    {"id": "verlag", "name": "Verlag & Vertrieb", "agenten": [
+      {"id": "metadaten", "name": "Verlagsrecht & Metadaten", "aufgabe": "ISBN oder Selbstverlag, Impressum, Pflichtexemplar, VLB-Metadaten, Kategorien."},
+      {"id": "vertrieb", "name": "Vertriebskanäle", "aufgabe": "Buchhandel, Amazon/KDP, BoD & Co., eigener Shop, Seminarverkauf; Konditionen und Margen."}
+    ]},
+    {"id": "vermarktung", "name": "Vermarktung", "agenten": [
+      {"id": "marketingleitung", "name": "Marketingleitung", "aufgabe": "Vermarktungsplan je Projekt: Produkttreppe, Ziele, Budget, Zeitplan."},
+      {"id": "positionierung", "name": "Positionierung & Preis", "aufgabe": "Preisstrategie je Produkt, Bundles, Upsells entlang der Produkttreppe."},
+      {"id": "copywriter", "name": "Verkaufstexter", "aufgabe": "Klappentext, Produktbeschreibungen, Landingpages, Verkaufsseiten."},
+      {"id": "listing", "name": "Shop- & Amazon-Optimierer", "aufgabe": "Keywords, Kategorien, A+-Inhalte, Produktbilder."},
+      {"id": "launch", "name": "Launch-Manager", "aufgabe": "Veröffentlichungsplan, Vorverkauf, Rezensenten, Leseproben."},
+      {"id": "social", "name": "Social-Media-Redaktion", "aufgabe": "Redaktionsplan aus Tagesimpulsen, Posts, Reels-Skripte."},
+      {"id": "funnel", "name": "Funnel & E-Mail", "aufgabe": "Lead-Magnet, Newsletter-Strecken vom Impulsbuch bis zum Kurs."},
+      {"id": "presse", "name": "Presse & Kooperationen", "aufgabe": "Pressetext, Podcast-Pitches, Partner und Multiplikatoren."}
+    ]}
+  ]
+}
