@@ -1,0 +1,252 @@
+<title>Buchfabrik Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-work: ein Arbeitsplatz, ruhig und klar
+   IDEA ein Lotsenbuch: vier Etappen (Mandant, Marke, Projekt, Produktfamilie), daneben das Agentenpult
+   PICTURE die Produkttreppe des Projekts, live aus den angelegten Produkten
+   COLOUR Navy, Gold, Koralle, Elfenbein, Hellblau
+   TYPE Manrope + Source Sans 3
+   LAYOUT Navy-Kopf mit Etappen; darunter Formular links, Agentenpult rechts; Phone gestapelt */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1420);--ink:light-dark(#0D1B2A,#eef2f7);--mute:light-dark(#4f5b6a,#9fb0c3);--line:light-dark(#d6dde6,#26374f);--panel:light-dark(#F7F4EE,#12202f);--sky:light-dark(#E6EEF6,#16263a);--navy:#0D1B2A;--gold:#C89A27;--coral:#FF6B4A;--field:light-dark(#fff,#0f1b29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:clamp(24px,3vw,30px)}h3{font-size:18px}
+p{margin:.35em 0}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 1.6rem);padding-bottom:0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px}
+.save{font-size:14px;color:#c9d4e2}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:18px}
+.steps button{background:#16293f;color:#c9d4e2;border:0;border-top:4px solid transparent;padding:10px 10px 12px;text-align:left;font:600 15px "Source Sans 3",sans-serif;cursor:pointer;min-height:44px;border-radius:6px 6px 0 0}
+.steps button b{display:block;font:800 20px Manrope,sans-serif;color:var(--gold)}
+.steps button[aria-current=true]{background:var(--bg);color:var(--ink);border-top-color:var(--coral)}
+.steps button.done b::after{content:" ✓";color:var(--gold);font-size:15px}
+main{padding-block:28px 56px}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:start}
+.lead{color:var(--mute);margin:6px 0 18px;max-width:62ch}
+.f{margin-bottom:16px}
+.f label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;margin-bottom:5px}
+.q{border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:99px;width:28px;height:28px;font:700 14px Manrope,sans-serif;cursor:pointer;flex:none}
+.q[aria-expanded=true]{background:var(--coral);border-color:var(--coral);color:#fff}
+.help{background:var(--sky);border-left:4px solid var(--coral);padding:8px 12px;border-radius:0 8px 8px 0;font-size:15px;margin:0 0 8px}
+input,textarea,select{width:100%;font:16px "Source Sans 3",sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--coral);outline-offset:1px}
+.checks{display:flex;flex-wrap:wrap;gap:6px}
+.checks label{display:flex;align-items:center;gap:6px;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:44px;margin:0;cursor:pointer}
+.checks input{width:18px;height:18px;min-height:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:10px}
+.btn{font:600 16px "Source Sans 3",sans-serif;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer;border:1px solid var(--navy);background:var(--navy);color:#fff}
+.btn.sec{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.btn.coral{background:var(--coral);border-color:var(--coral)}
+.btn:disabled{opacity:.5;cursor:default}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pult{background:var(--panel);border-radius:12px;padding:18px;position:sticky;top:12px}
+.pult h3{display:flex;align-items:center;gap:8px}
+.pult h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.out{background:var(--bg);border-radius:8px;padding:12px;margin-top:10px;font-size:15px;white-space:pre-wrap;max-height:460px;overflow:auto}
+.out:empty{display:none}
+.muted{color:var(--mute);font-size:14px}
+.sw{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr) 36px;gap:8px;align-items:center;margin-bottom:8px}
+.sw input[type=color]{padding:2px;width:44px;height:44px}
+.x{background:none;border:0;color:var(--mute);font-size:22px;cursor:pointer;min-height:44px}
+.prev{border:1px solid var(--line);border-radius:6px;padding:14px;background:#fff;color:#0D1B2A;margin-top:10px}
+.prev .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--c2)}
+.prev .hd b{font:800 18px Manrope,sans-serif;color:var(--c1)}
+.prev .hd span{background:var(--c1);color:#fff;font-size:12px;padding:2px 8px;border-radius:3px}
+.prev h4{color:var(--c3);margin:10px 0 2px;font:700 15px Manrope,sans-serif}
+.prev .tip{background:var(--c5);padding:8px;border-radius:4px;font-size:14px;margin-top:10px}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mods div{display:flex;gap:4px;align-items:center}
+.mods em{font-style:normal;color:var(--gold);font-weight:700;width:24px}
+.stair{display:flex;align-items:flex-end;gap:5px;border-bottom:2px solid var(--gold);margin:14px 0 6px;min-height:40px}
+.stair div{flex:1 1 0;background:var(--navy);color:#fff;border-top:4px solid var(--gold);border-radius:5px 5px 0 0;padding:8px 6px;font-size:13px;line-height:1.25}
+.stair b{display:block;color:var(--gold);font:800 14px Manrope,sans-serif;white-space:nowrap}
+.tbl{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;color:var(--mute);font-weight:600;font-size:14px;padding:6px;border-bottom:2px solid var(--line)}
+td{padding:4px;border-bottom:1px solid var(--line);vertical-align:middle}
+td input,td select{min-height:40px;padding:6px 8px;font-size:15px}
+.sugg{border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:8px;background:var(--bg)}
+.sugg b{display:block}
+.notice{background:var(--sky);border-radius:8px;padding:10px 12px;font-size:15px;margin-bottom:16px}
+.nav{display:flex;justify-content:space-between;gap:8px;margin-top:24px;flex-wrap:wrap}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.pult{position:static}}
+@media(max-width:600px){.steps button{font-size:13px;padding:8px 6px}.steps button span{display:none}
+.stack thead{display:none}.stack tr{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-items:center;gap:8px}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px}}
+</style>
+
+<header class="pad"><div class="wrap">
+  <div class="top"><h1>Buchfabrik Studio</h1><div class="save" id="save">Lädt …</div></div>
+  <nav class="steps" id="steps"></nav>
+</div></header>
+
+<main class="pad"><div class="wrap">
+  <div id="notice"></div>
+  <div class="grid"><section id="form"></section><aside class="pult" id="pult"></aside></div>
+</div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,9);
+
+const ZIELE=['Sichtbarkeit & Expertenstatus','Neue Kunden gewinnen','Zusatzumsatz mit Produkten','Seminare & Vorträge füllen','Wissen weitergeben','Lizenz- und Partnergeschäft'];
+const TYPEN={impuls:['Impulsbuch (8×8)',['DIN A5','13,5 × 21,5','12,5 × 19','DIN A6'],7.9],sach:['Sachbuch',['13,5 × 21,5','DIN A5','15,5 × 22','17 × 24'],19.9],fach:['Fachbuch',['17 × 24','15,5 × 22','DIN A4'],39.9],mehr:['Mehrautorenbuch',['DIN A5','15,5 × 22','17 × 24'],24.9],roman:['Roman / Business-Fabel',['12,5 × 19','13,5 × 21,5'],16.9],work:['Workbook',['DIN A4','DIN A5','A4 quer'],19.9],prompt:['Promptbook',['DIN A5','DIN A4','PDF'],24.9],karten:['Kartenspiel',['Poker 63 × 88','Tarot 70 × 120','DIN A7','70 × 70'],19.9],plan:['Planspiel',['Spielplan 50 × 50','Spielplan 60 × 84'],149],post:['Affirmationskarten',['DIN A6','14,8 × 14,8'],9.9],kal:['Kalender',['Wand A3','Wand A4','Tisch A5 quer','Abreiß A6'],19.9],musik:['Musik-Album',['CD','Digital'],14.9],kurs:['Online-Kurs',['Digital'],297],tages:['Tagesimpulse',['A4 hoch','Social 1080 × 1350'],0]};
+
+const HELP={
+name:'Dein Name oder Firmenname erscheint später in Impressum, Autorenprofil und auf dem Cover.',
+wer:'Die Agenten schreiben nur dann glaubwürdig in deinem Namen, wenn sie wissen, wofür du stehst. Erfahrung, Haltung und Geschichte machen deine Bücher unverwechselbar.',
+angebot:'Bücher und Produkte sollen zu deinem Angebot führen. Wer dein Angebot kennt, kann die Produkttreppe so bauen, dass sie dort endet.',
+zielgruppen:'Je genauer du weißt, für wen du schreibst, desto treffender werden Beispiele, Sprache und Preise.',
+ziele:'Ziele entscheiden über Produkte: Sichtbarkeit braucht günstige Einstiegsprodukte, Umsatz braucht eine Treppe nach oben.',
+claim:'Ein Kernsatz, den Leser über dich weitererzählen können. Er taucht auf Covern, Rückseiten und Profilen auf.',
+farben:'Feste Farben mit fester Rolle sorgen dafür, dass jedes Produkt sofort als deins erkannt wird, vom Kalender bis zum Planspiel.',
+schriften:'Zwei Schriften genügen: eine für Überschriften, eine für Fließtext. Mehr wirkt schnell unruhig.',
+signatur:'Ein wiederkehrendes Element, etwa „Jörgs Lotsentipp“, gibt allen Produkten eine persönliche Stimme und macht sie zur Familie.',
+regeln:'Regeln schützen deine Marke vor gut gemeinten Veränderungen durch Agenten oder Grafiker. Was hier steht, ist verbindlich.',
+pname:'Ein Projekt ist eine Themenwelt. Alle Produkte darin teilen Wissensbasis, Marke und Zielgruppe.',
+idee:'Die Kernidee in einem Satz: Wem hilft das Projekt wobei? Wenn du sie nicht in einem Satz sagen kannst, kann es dein Leser auch nicht weitererzählen.',
+module:'Module gliedern die Themenwelt. Beim 8×8-System bekommt jedes Modul ein eigenes Impulsbuch und Workbook.',
+leser:'Eine konkrete Person mit Situation, Vorwissen und Einwänden. Für sie schreibst du, nicht für alle.',
+disg:'Optional: Inhalte in DISG-Varianten aufbereiten. Das ist eine Arbeitshilfe, keine Schublade für Menschen.',
+familie:'Die Produktfamilie legt fest, was aus der Wissensbasis entsteht und in welcher Reihenfolge. Günstige Einstiege bauen Vertrauen auf, höherpreisige Produkte begleiten die Umsetzung.'};
+
+let S={mandant:{name:'',wer:'',angebot:'',zielgruppen:'',ziele:[],website:'',claim:''},brand:{farben:[],schrift1:'',schrift2:'',signatur:'',regeln:''},projekte:[],aktiv:null,step:0};
+let db=null,col=null,open=null,saveT=null,busy=false;
+const P=()=>S.projekte.find(p=>p.id===S.aktiv);
+
+function setSave(t){$('save').textContent=t}
+function persist(){clearTimeout(saveT);if(!col){setSave('Nicht gespeichert (Speicher nicht verfügbar)');return}setSave('Speichert …');saveT=setTimeout(async()=>{try{await col.doc('stand').set({mandant:S.mandant,brand:S.brand,projekte:S.projekte,aktiv:S.aktiv,step:S.step});setSave('Gespeichert ✓')}catch(e){setSave('Speichern fehlgeschlagen')}},700)}
+
+function fld(key,label,html){return `<div class="f"><label><span>${label}</span><button class="q" data-h="${key}" aria-expanded="${open===key}" aria-label="Warum?">?</button></label>${open===key?`<p class="help">${HELP[key]}</p>`:''}${html}</div>`}
+const inp=(path,val,ph='')=>`<input id="i-${path.replace(/\W/g,'_')}" data-p="${path}" value="${esc(val)}" placeholder="${esc(ph)}">`;
+const ta=(path,val,ph='')=>`<textarea id="i-${path.replace(/\W/g,'_')}" data-p="${path}" placeholder="${esc(ph)}">${esc(val)}</textarea>`;
+
+const STEPS=[['Mandant','Wer bist du?'],['Marke','Brand-Kit'],['Projekt','Themenwelt'],['Produkte','Produktfamilie']];
+function done(i){const m=S.mandant,b=S.brand,p=P();return [m.name&&m.wer,b.farben.length>0,p&&p.name&&p.idee,p&&p.produkte.length>0][i]}
+function steps(){$('steps').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-current="${i===S.step}" class="${done(i)?'done':''}"><b>${i+1}</b>${s[0]}<span> · ${s[1]}</span></button>`).join('')}
+
+function viewMandant(){const m=S.mandant;return `<h2>Wer bist du?</h2><p class="lead">Der Mandanten-Lotse lernt dich kennen. Alles, was du hier einträgst, nutzen die Agenten in jedem Projekt.</p>
+${fld('name','Name / Firma',inp('mandant.name',m.name,'z. B. Jörg Hesse'))}
+${fld('wer','Wer bin ich, wofür stehe ich?',ta('mandant.wer',m.wer,'Rolle, Erfahrung, Haltung, Geschichte'))}
+${fld('angebot','Was biete ich an?',ta('mandant.angebot',m.angebot,'Coaching, Seminare, Beratung …'))}
+${fld('zielgruppen','Für wen arbeite ich?',ta('mandant.zielgruppen',m.zielgruppen,'Branchen, Rollen, Situationen'))}
+${fld('ziele','Was sollen meine Produkte erreichen?',`<div class="checks">${ZIELE.map((z,i)=>`<label><input type="checkbox" id="z${i}" data-z="${esc(z)}" ${m.ziele.includes(z)?'checked':''}>${z}</label>`).join('')}</div>`)}
+<div class="row">${fld('claim','Kernsatz / Claim',inp('mandant.claim',m.claim,'z. B. Experte für volle Auftragsbücher'))}<div class="f"><label>Website</label>${inp('mandant.website',m.website,'www.…')}</div></div>`}
+
+function viewBrand(){const b=S.brand,c=b.farben;const g=i=>(c[i]&&c[i].hex)||['#0D1B2A','#C89A27','#FF6B4A','#E6EEF6','#F7F4EE'][i];
+return `<h2>Dein Brand-Kit</h2><p class="lead">Farben, Schriften und Signaturelemente. Alle Gestaltungsagenten halten sich verbindlich daran.</p>
+${fld('farben','Farben mit Rolle',`${c.map((f,i)=>`<div class="sw"><input type="color" id="c${i}" data-c="${i}" data-k="hex" value="${esc(f.hex)}" aria-label="Farbe"><input id="cn${i}" data-c="${i}" data-k="name" value="${esc(f.name)}" placeholder="Name"><input id="cr${i}" data-c="${i}" data-k="rolle" value="${esc(f.rolle)}" placeholder="Rolle, z. B. Text"><button class="x" data-cdel="${i}" aria-label="Entfernen">×</button></div>`).join('')}<button class="btn sec" data-act="addColor">+ Farbe</button>`)}
+${fld('schriften','Schriften',`<div class="row">${inp('brand.schrift1',b.schrift1,'Überschriften, z. B. Manrope')}${inp('brand.schrift2',b.schrift2,'Fließtext, z. B. Source Sans 3')}</div>`)}
+${fld('signatur','Signaturelement',inp('brand.signatur',b.signatur,'z. B. Jörgs Lotsentipp'))}
+${fld('regeln','Verbindliche Regeln',ta('brand.regeln',b.regeln,'Eine Regel pro Zeile'))}
+<h3 style="margin-top:8px">Vorschau Workbook-Kopf</h3>
+<div class="prev" style="--c1:${esc(g(0))};--c2:${esc(g(1))};--c3:${esc(g(2))};--c5:${esc(g(4))}"><div class="hd"><b>Dein Preis. Dein klarer Kurs.</b><span>Einstiegsimpuls</span></div><h4>Worum es geht</h4><p style="margin:0;font-size:14px">Beispieltext in der Fließtextschrift deiner Marke.</p><div class="tip"><b>${esc(b.signatur||'Signaturelement')}</b> · persönlicher Praxishinweis</div></div>`}
+
+function viewProjekt(){const p=P();
+const list=`<div class="f"><label>Projekte</label><div class="bar">${S.projekte.map(x=>`<button class="btn ${x.id===S.aktiv?'':'sec'}" data-proj="${x.id}">${esc(x.name||'Ohne Namen')}</button>`).join('')}<button class="btn sec" data-act="newProj">+ Neues Projekt</button></div></div>`;
+if(!p)return `<h2>Projekt anlegen</h2><p class="lead">Ein Projekt ist eine Themenwelt mit eigener Wissensbasis. Daraus entstehen später viele Produkte.</p>${list}`;
+return `<h2>Projekt: ${esc(p.name||'Neues Projekt')}</h2><p class="lead">Themenwelt, Module und Zielgruppe. Diese Angaben speisen alle Produkte des Projekts.</p>${list}
+${fld('pname','Projektname',inp('p.name',p.name,'z. B. 8×8-ResonanzSystem'))}
+${fld('idee','Kernidee in einem Satz',ta('p.idee',p.idee,'Dieses Projekt hilft [Zielgruppe], [Problem] zu lösen, indem [Ansatz].'))}
+${fld('module','Module',`<div class="mods">${p.module.map((m,i)=>`<div><em>${String(i+1).padStart(2,'0')}</em><input id="m${i}" data-m="${i}" value="${esc(m)}" aria-label="Modul ${i+1}"></div>`).join('')}</div><div class="bar"><button class="btn sec" data-act="addMod">+ Modul</button>${p.module.length?'<button class="btn sec" data-act="delMod">− Letztes</button>':''}</div>`)}
+${fld('leser','Leser-Persona',ta('p.leser',p.leser,'Wer ist dein typischer Leser? Situation, Vorwissen, Wunsch, Einwände'))}
+${fld('disg','DISG-Varianten',`<select id="disg" data-p="p.disg">${['keine','D – dominant','I – initiativ','S – stetig','G – gewissenhaft','alle vier Varianten'].map(o=>`<option ${p.disg===o?'selected':''}>${o}</option>`).join('')}</select>`)}`}
+
+function stair(p){const lv=[...new Set(p.produkte.map(x=>+x.preis||0))].sort((a,b)=>a-b);if(!lv.length)return '';
+return `<div class="stair">${lv.map((v,i)=>{const n=p.produkte.filter(x=>(+x.preis||0)===v);return `<div style="height:${50+i*(110/Math.max(lv.length-1,1))}px"><b>${v?v.toFixed(2).replace('.',',')+' €':'kostenlos'}</b>${n.length}× ${esc(TYPEN[n[0].typ]?.[0]||'')}${n.length>1&&new Set(n.map(x=>x.typ)).size>1?' u. a.':''}</div>`}).join('')}</div><p class="muted">Produkttreppe nach Preis, live aus der Tabelle.</p>`}
+function viewProdukte(){const p=P();if(!p)return `<h2>Produktfamilie</h2><p class="lead">Lege zuerst ein Projekt an.</p><button class="btn" data-step="2">Zum Projekt</button>`;
+return `<h2>Produktfamilie: ${esc(p.name)}</h2><p class="lead">Was soll aus diesem Projekt entstehen? Lass dir von der Programmleitung eine Familie vorschlagen oder lege selbst an.</p>
+${fld('familie','Schnellstart',`<div class="bar"><button class="btn sec" data-act="perMod">Je Modul: Impulsbuch + Workbook</button><button class="btn sec" data-act="addProd">+ Einzelnes Produkt</button></div>`)}
+${stair(p)}
+${p.produkte.length?`<div class="tbl"><table class="stack"><thead><tr><th>Typ</th><th>Arbeitstitel</th><th>Modul</th><th>Format</th><th>Preis €</th><th></th></tr></thead><tbody>${p.produkte.map((x,i)=>`<tr><td data-l="Typ"><select id="pt${i}" data-pr="${i}" data-k="typ">${Object.entries(TYPEN).map(([k,t])=>`<option value="${k}" ${x.typ===k?'selected':''}>${t[0]}</option>`).join('')}</select></td><td data-l="Titel"><input id="pn${i}" data-pr="${i}" data-k="titel" value="${esc(x.titel)}"></td><td data-l="Modul"><select id="pm${i}" data-pr="${i}" data-k="modul"><option value="">–</option>${p.module.map(m=>`<option ${x.modul===m?'selected':''}>${esc(m)}</option>`).join('')}</select></td><td data-l="Format"><select id="pf${i}" data-pr="${i}" data-k="format">${(TYPEN[x.typ]?.[1]||[]).map(f=>`<option ${x.format===f?'selected':''}>${f}</option>`).join('')}</select></td><td data-l="Preis"><input id="pp${i}" data-pr="${i}" data-k="preis" inputmode="decimal" value="${esc(x.preis)}" style="width:6em"></td><td><button class="x" data-pdel="${i}" aria-label="Entfernen">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">Noch keine Produkte.</p>'}`}
+
+const AG=[
+['Mandanten-Lotse','Schärft dein Profil und stellt die Fragen, die noch fehlen.','lotse'],
+['Art Director','Prüft dein Brand-Kit auf Lesbarkeit, Druck und Wiedererkennung.','art'],
+['Programmleitung','Schärft die Kernidee und prüft Module und Persona.','prog'],
+['Programmleitung','Schlägt eine Produktfamilie mit Produkttreppe vor.','fam']];
+let agentOut='',sugg=[],mentorOut='';
+function pult(){const a=AG[S.step];$('pult').innerHTML=`<h3>${a[0]}</h3><p class="muted">${a[1]}</p><div class="bar"><button class="btn coral" data-act="agent" ${busy?'disabled':''}>${busy?'Arbeitet …':'Agent fragen'}</button></div>
+<div class="out" id="aout">${esc(agentOut)}</div>${sugg.length?`<div>${sugg.map((s,i)=>`<div class="sugg"><b>${esc(s.titel)}</b><span class="muted">${esc(TYPEN[s.typ]?.[0]||s.typ)} · ${esc(s.format||'')} · ${s.preis?esc(s.preis)+' €':'kostenlos'}${s.modul?' · '+esc(s.modul):''}</span><p style="font-size:14px;margin:4px 0 0">${esc(s.begruendung)}</p></div>`).join('')}<div class="bar"><button class="btn" data-act="takeSugg">Alle übernehmen</button><button class="btn sec" data-act="dropSugg">Verwerfen</button></div></div>`:''}
+<h3 style="margin-top:20px">Mentor</h3><p class="muted">Frag, warum etwas wichtig ist oder wie Profis es machen.</p><div class="bar" style="flex-wrap:nowrap"><input id="mq" placeholder="Deine Frage …"><button class="btn sec" data-act="mentor" ${busy?'disabled':''}>Fragen</button></div><div class="out" id="mout">${esc(mentorOut)}</div>`}
+
+function render(){notice();steps();$('form').innerHTML=[viewMandant,viewBrand,viewProjekt,viewProdukte][S.step]()+`<div class="nav">${S.step?`<button class="btn sec" data-step="${S.step-1}">← Zurück</button>`:'<span></span>'}${S.step<3?`<button class="btn" data-step="${S.step+1}">Weiter →</button>`:''}</div>`;pult()}
+
+function setPath(path,v){const [o,k]=path.split('.');if(o==='p'){P()[k]=v}else S[o][k]=v}
+$('form').addEventListener('input',e=>{const t=e.target,p=P();
+if(t.dataset.p)setPath(t.dataset.p,t.value);
+else if(t.dataset.z){const z=S.mandant.ziele;t.checked?z.push(t.dataset.z):z.splice(z.indexOf(t.dataset.z),1)}
+else if(t.dataset.c){S.brand.farben[+t.dataset.c][t.dataset.k]=t.value}
+else if(t.dataset.m){p.module[+t.dataset.m]=t.value}
+else if(t.dataset.pr){const x=p.produkte[+t.dataset.pr];x[t.dataset.k]=t.value;if(t.dataset.k==='typ'){x.format=TYPEN[t.value][1][0];x.preis=TYPEN[t.value][2];rerender()}}
+persist();steps()});
+$('form').addEventListener('change',e=>{if(e.target.dataset.k==='preis'||e.target.type==='color')rerender()});
+function rerender(){const y=scrollY;render();scrollTo(0,y)}
+
+function newProd(typ,modul,titel){return{id:uid(),typ,modul:modul||'',titel:titel||'',format:TYPEN[typ][1][0],preis:TYPEN[typ][2]}}
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,p=P();
+if(d.step!==undefined){S.step=+d.step;agentOut='';sugg=[];render();scrollTo(0,0);persist();return}
+if(d.h){open=open===d.h?null:d.h;rerender();return}
+if(d.cdel){S.brand.farben.splice(+d.cdel,1)}
+else if(d.proj){S.aktiv=d.proj}
+else if(d.pdel){p.produkte.splice(+d.pdel,1)}
+else switch(d.act){
+case 'addColor':S.brand.farben.push({hex:'#888888',name:'',rolle:''});break;
+case 'newProj':{const n={id:uid(),name:'',idee:'',module:[],leser:'',disg:'keine',produkte:[]};S.projekte.push(n);S.aktiv=n.id;break}
+case 'addMod':p.module.push('');break;
+case 'delMod':p.module.pop();break;
+case 'addProd':p.produkte.push(newProd('impuls'));break;
+case 'perMod':p.module.filter(Boolean).forEach(m=>{p.produkte.push(newProd('impuls',m,'Impulsbuch '+m));p.produkte.push(newProd('work',m,'Workbook '+m))});break;
+case 'takeSugg':sugg.forEach(s=>{const t=TYPEN[s.typ]?s.typ:'sach';const x=newProd(t,s.modul,s.titel);if(TYPEN[t][1].includes(s.format))x.format=s.format;if(s.preis!==undefined&&!isNaN(+s.preis))x.preis=+s.preis;p.produkte.push(x)});sugg=[];agentOut='Übernommen. Du kannst alles in der Tabelle anpassen.';break;
+case 'dropSugg':sugg=[];agentOut='';break;
+case 'agent':return runAgent();
+case 'mentor':return runMentor();
+case 'tpl':return loadTemplate();
+default:return}
+persist();rerender()});
+
+let sample=null;
+function ctx(){const p=P();return `MANDANT: ${JSON.stringify(S.mandant)}\nBRAND-KIT: ${JSON.stringify(S.brand)}\nAKTIVES PROJEKT: ${JSON.stringify(p?{name:p.name,idee:p.idee,module:p.module,leser:p.leser,disg:p.disg,produkte:p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis}))}:null)}`}
+const RULES='Du arbeitest als Agent in der „Buchfabrik“, einer Software, die aus einer Wissensbasis Bücher, Workbooks, Kartenspiele, Kalender und weitere Produkte macht. Antworte auf Deutsch, klar, konkret, ohne Floskeln. Erfinde keine Studien, Zahlen, Marktpreise oder Zitate. Wo du etwas nicht wissen kannst (z. B. ob ein Titel frei ist oder echte Marktpreise), sag das ausdrücklich.';
+async function runAgent(){if(!sample){agentOut='Die Agenten sind in dieser Ansicht nicht verfügbar.';return pult()}
+busy=true;agentOut='Denkt nach …';sugg=[];pult();const out=()=>$('aout');
+try{
+if(S.step===3){const r=await sample.json(`${RULES}\n\nRolle: Programmleitung. Schlage für das aktive Projekt eine Produktfamilie vor (8–20 Produkte), die eine sinnvolle Produkttreppe vom kostenlosen oder günstigen Einstieg bis zum Premiumprodukt bildet. Berücksichtige vorhandene Produkte und schlage nur Ergänzungen vor. Erlaubte typ-Werte: ${Object.entries(TYPEN).map(([k,t])=>k+' ('+t[0]+', Formate: '+t[1].join(' / ')+')').join('; ')}. Preise sind Richtwerte in Euro brutto als Zahl.\n\n${ctx()}\n\nAntwort NUR als JSON: {"einordnung":"2-3 Sätze zur Strategie","produkte":[{"typ":"…","titel":"Arbeitstitel","modul":"Modulname oder leer","format":"eines der Formate des Typs","preis":0,"begruendung":"ein Satz"}]}`);
+agentOut=r.einordnung||'';sugg=Array.isArray(r.produkte)?r.produkte:[];}
+else{const task=[
+'Rolle: Mandanten-Lotse. Fasse das Profil in einem prägnanten Absatz zusammen (so, wie ein Autorenprofil auf einer Buchrückseite klingen könnte), nenne die erkennbare Positionierung in einem Satz und stelle danach genau 3 Rückfragen, die das Profil am stärksten verbessern würden. Fehlen Angaben, sag welche.',
+'Rolle: Art Director. Prüfe das Brand-Kit: Kontraste für Text auf Weiß und Farbflächen, Eignung für Druck, klare Rollen je Farbe, Schriftwahl, Signaturelement. Gib höchstens 6 konkrete Hinweise, nummeriert, und markiere, was schon gut ist.',
+'Rolle: Programmleitung. Bewerte die Kernidee (verständlich in einem Satz? Nutzen klar?), schlage 2 geschärfte Formulierungen vor, prüfe ob die Module eine logische Reihenfolge haben, und nenne 3 Fragen zur Leser-Persona, die noch offen sind.'][S.step];
+const r=await sample(`${RULES}\n\n${task}\n\n${ctx()}`,{onText:({text})=>{agentOut=text;if(out())out().textContent=text}});agentOut=r.text}
+}catch(err){agentOut=err&&err.code==='not_granted'?'Du hast den Agenten keinen Zugriff erlaubt. Du kannst trotzdem alles von Hand ausfüllen.':'Der Agent konnte gerade nicht antworten'+(err&&err.code==='rate_limited'?' (zu viele Anfragen, bitte kurz warten).':'.');if(err&&err.text)agentOut=err.text}
+busy=false;pult()}
+async function runMentor(){const q=$('mq').value.trim();if(!q||!sample)return;busy=true;mentorOut='Denkt nach …';pult();
+try{const r=await sample(`${RULES}\n\nRolle: Mentor. Der Nutzer ist gerade im Schritt „${STEPS[S.step][0]} – ${STEPS[S.step][1]}“. Beantworte seine Frage verständlich in höchstens 150 Wörtern, mit einem konkreten Tipp, wie Profis es machen, bezogen auf seine Angaben.\n\n${ctx()}\n\nFRAGE: ${q}`,{onText:({text})=>{mentorOut=text;const o=$('mout');if(o)o.textContent=text}});mentorOut=r.text}catch(err){mentorOut='Der Mentor konnte gerade nicht antworten.'}
+busy=false;pult()}
+
+function loadTemplate(){
+S.mandant={name:'Jörg Hesse',wer:'Vertriebstrainer, Strategiecoach und Lotse.',angebot:'Vertriebstraining, Strategiecoaching, 8×8-ResonanzSystem',zielgruppen:'',ziele:['Sichtbarkeit & Expertenstatus','Neue Kunden gewinnen','Zusatzumsatz mit Produkten'],website:'www.joerghesse.de',claim:'Experte für volle Auftragsbücher mit Wunschkunden'};
+S.brand={farben:[{hex:'#0D1B2A',name:'Dunkelblau',rolle:'Text und Orientierung'},{hex:'#C89A27',name:'Gold',rolle:'Akzent, Linien'},{hex:'#FF6B4A',name:'Koralle',rolle:'Struktur, Zwischenüberschriften'},{hex:'#E6EEF6',name:'Hellblau',rolle:'Flächen'},{hex:'#F7F4EE',name:'Elfenbein',rolle:'Tippfelder'}],schrift1:'Manrope',schrift2:'Source Sans 3',signatur:'Jörgs Lotsentipp',regeln:'Weißer Hintergrund auf Innenseiten\nPorträts immer vom Originalfoto aus\nText nicht verkleinern, lieber kürzen oder Folgeseite\nQR-Codes nur mit echtem Ziel\nLogo Variante 2 links, Kontakt mittig, 8×8-Logo rechts im Fuß'};
+const n={id:uid(),name:'8×8-ResonanzSystem',idee:'',module:['Anker','Kompass','Sextant','Segel','Fernrohr','Schatzplan','Leuchtturm','Hafen'],leser:'',disg:'keine',produkte:[]};S.projekte.push(n);S.aktiv=n.id;
+persist();render()}
+
+function notice(){const empty=!S.mandant.name&&!S.projekte.length;$('notice').innerHTML=empty?`<div class="notice">Neu hier? Du kannst mit leeren Feldern starten oder die Angaben aus deiner Übergabe (ResonanzSystem, Brand-Kit) als Ausgangspunkt laden. <button class="btn sec" data-act="tpl" style="margin-left:6px">ResonanzSystem-Beispiel laden</button></div>`:''}
+
+render();
+(async()=>{const timer=setTimeout(()=>setSave('Speicher antwortet nicht. Eingaben bleiben nur in dieser Ansicht.'),10000);
+try{[db,sample]=await Promise.all([claude.use('db'),claude.use('sample')]);const user=await claude.use('user');
+const id=user?await user.id():null;
+if(db&&id){col=db.collection('data/users/'+id);const snap=await col.doc('stand').get();clearTimeout(timer);
+const d=snap&&snap.exists?JSON.parse(JSON.stringify(snap.data())):null;if(d&&d.mandant){S={...S,...d};S.brand.farben=S.brand.farben||[];}setSave(d&&d.mandant?'Gespeichert ✓':'Bereit');render()}
+else{clearTimeout(timer);setSave('Nicht angemeldet: Eingaben werden nicht gespeichert.')}}
+catch(e){clearTimeout(timer);setSave('Speicher nicht verfügbar.')}})();
+}
+</script>
