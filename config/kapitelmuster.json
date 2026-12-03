@@ -1,0 +1,67 @@
+{
+  "_hinweis": "Platzhalter-Muster. Werden durch die bis zu 25 Kapitelmuster des Autors ersetzt bzw. ergänzt.",
+  "filter": {
+    "ziel": ["informieren", "ueberzeugen", "befaehigen", "inspirieren"],
+    "leser": ["einsteiger", "fortgeschritten"],
+    "position": ["einstieg", "mitte", "abschluss"]
+  },
+  "bausteine": [
+    {"id": "geschichte", "name": "Einstiegsgeschichte", "warum": "Geschichten öffnen Aufmerksamkeit, bevor Fakten kommen."},
+    {"id": "frage", "name": "Leitfrage", "warum": "Eine offene Frage gibt dem Kapitel eine Richtung, die der Leser beantwortet haben will."},
+    {"id": "problem", "name": "Problembeschreibung", "warum": "Leser lesen weiter, wenn sie sich im Problem wiedererkennen."},
+    {"id": "ursache", "name": "Ursachenanalyse", "warum": "Wer die Ursache versteht, akzeptiert die Lösung leichter."},
+    {"id": "modell", "name": "Modell / Grafik", "warum": "Ein Modell macht Wissen merkbar und zitierfähig."},
+    {"id": "studie", "name": "Studie / Zahl", "warum": "Belege stärken Glaubwürdigkeit, besonders bei skeptischen Lesern."},
+    {"id": "fall", "name": "Fallbeispiel", "warum": "Zeigt, dass es in der Praxis funktioniert."},
+    {"id": "schritte", "name": "Schritt-für-Schritt-Anleitung", "warum": "Macht aus Verständnis Handlung."},
+    {"id": "uebung", "name": "Übung", "warum": "Leser, die etwas tun, behalten mehr."},
+    {"id": "checkliste", "name": "Checkliste", "warum": "Schnell wiederverwendbar, oft der meistfotografierte Teil eines Sachbuchs."},
+    {"id": "merkkasten", "name": "Merkkasten", "warum": "Für Überflieger: der Kern auf einen Blick."},
+    {"id": "fehler", "name": "Typische Fehler", "warum": "Leser lernen aus Fehlern anderer gern, ohne sie selbst zu machen."},
+    {"id": "reflexion", "name": "Reflexionsfragen", "warum": "Überträgt den Inhalt auf das eigene Leben."},
+    {"id": "zusammenfassung", "name": "Zusammenfassung", "warum": "Sichert das Gelernte und hilft beim Wiederfinden."},
+    {"id": "bruecke", "name": "Brücke zum nächsten Kapitel", "warum": "Hält den Lesefluss über das Kapitelende hinaus."}
+  ],
+  "muster": [
+    {
+      "id": "problem-loesung",
+      "name": "Problem – Ursache – Lösung",
+      "ablauf": ["geschichte", "problem", "ursache", "modell", "schritte", "zusammenfassung", "bruecke"],
+      "ziel": ["befaehigen", "ueberzeugen"], "leser": ["einsteiger", "fortgeschritten"], "position": ["mitte"],
+      "wann": "Wenn das Kapitel ein konkretes Problem der Leser löst.",
+      "wannNicht": "Für reine Hintergrund- oder Inspirationskapitel."
+    },
+    {
+      "id": "geschichte-lehre",
+      "name": "Geschichte – Erkenntnis – Übertragung",
+      "ablauf": ["geschichte", "frage", "merkkasten", "reflexion", "bruecke"],
+      "ziel": ["inspirieren"], "leser": ["einsteiger"], "position": ["einstieg", "abschluss"],
+      "wann": "Zum Einstieg ins Buch oder für Haltungs- und Motivationsthemen.",
+      "wannNicht": "Wenn Leser schnelle Anleitungen erwarten."
+    },
+    {
+      "id": "mythos-fakt",
+      "name": "Mythos – Fakten – neue Sicht",
+      "ablauf": ["frage", "problem", "studie", "fall", "merkkasten", "zusammenfassung"],
+      "ziel": ["ueberzeugen", "informieren"], "leser": ["fortgeschritten"], "position": ["einstieg", "mitte"],
+      "wann": "Wenn verbreitete Irrtümer dem Ziel des Buchs im Weg stehen.",
+      "wannNicht": "Wenn es keine belastbaren Quellen gegen den Mythos gibt."
+    },
+    {
+      "id": "werkstatt",
+      "name": "Werkstatt-Kapitel",
+      "ablauf": ["frage", "modell", "schritte", "uebung", "fehler", "checkliste"],
+      "ziel": ["befaehigen"], "leser": ["einsteiger", "fortgeschritten"], "position": ["mitte"],
+      "wann": "Für Methoden, die der Leser direkt anwenden soll.",
+      "wannNicht": "Für Kapitel, die erst Verständnis aufbauen müssen."
+    },
+    {
+      "id": "fallstudie",
+      "name": "Fallstudie im Längsschnitt",
+      "ablauf": ["geschichte", "problem", "fall", "ursache", "fehler", "merkkasten", "reflexion"],
+      "ziel": ["ueberzeugen", "befaehigen"], "leser": ["fortgeschritten"], "position": ["mitte", "abschluss"],
+      "wann": "Wenn ein echtes Beispiel die Methode vollständig zeigt.",
+      "wannNicht": "Wenn kein freigegebenes Praxisbeispiel vorliegt."
+    }
+  ]
+}

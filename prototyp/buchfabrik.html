@@ -1,0 +1,148 @@
+<title>Buchfabrik Prototyp</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-work: ein Werkzeug für Autoren, ruhig und genau
+   IDEA das Bücherregal eines Verlags: jede Phase ist ein Buchrücken, das aktuelle Buch ist herausgezogen
+   PICTURE Regal mit 14 Buchrücken in Abteilungsfarben, darunter die aufgeschlagene Phase
+   COLOUR weiß / tiefe Tinte, Verlagsrot als Akzent, Abteilungsfarben für die Rücken
+   TYPE Literata (Buchschrift) + Inter
+   LAYOUT Titel oben, Regal volle Breite, Phase darunter in zwei Spalten; Phone: gestapelt */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#16171d,#ecebe6);--mute:light-dark(#5b5d68,#a3a4ad);--line:light-dark(#e2e2e6,#2c2e37);--panel:light-dark(#f5f5f7,#1b1d24);--red:light-dark(#c8102e,#ff5a6e);--k:#2f4bb8;--i:#1d8a6b;--l:#b5651d;--g:#7a3fa8;--v:#c8102e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:8px}h3{font-size:22px}
+p{margin:.4em 0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin-top:10px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:end}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.shelf{display:flex;align-items:flex-end;gap:4px;margin-top:26px;padding:0 6px;border-bottom:10px solid var(--ink);min-height:230px;overflow-x:auto;scrollbar-width:none}
+.spine{flex:1 0 46px;border:0;border-radius:3px 3px 0 0;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:10px 0 12px;font:600 13px Inter,sans-serif;transition:transform .25s;position:relative}
+.spine::before{content:"";position:absolute;left:0;right:0;top:16%;height:3px;background:rgba(255,255,255,.45)}
+.spine::after{content:"";position:absolute;left:0;right:0;bottom:16%;height:3px;background:rgba(255,255,255,.45)}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:14px;padding:6px 0}
+.spine b{font:700 16px Literata,serif}
+.spine:hover{transform:translateY(-6px)}
+.spine.on{transform:translateY(-22px);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}
+.spine:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.phase{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:30px}
+.kicker{font-size:14px;color:var(--mute)}
+.result{margin-top:14px;padding:14px 16px;border-left:4px solid var(--c,var(--k));background:var(--panel)}
+.agents{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px;background:var(--bg)}
+.explain{background:var(--panel);border-radius:10px;padding:18px}
+.tabs{display:flex;gap:4px;margin-bottom:12px;flex-wrap:wrap}
+.tabs button,.filters button{font:500 15px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true],.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nav{display:flex;gap:8px;margin-top:16px}
+.alt{background:var(--panel)}
+.filters{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0}
+.filters div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.filters small{width:100%;color:var(--mute);font-size:13px}
+.kb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:start}
+.plist{display:grid;gap:8px}
+.pat{text-align:left;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;min-height:44px}
+.pat strong{font-family:Literata,serif;font-size:18px;display:block}
+.pat.on{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--red)}
+.pat small{color:var(--mute)}
+.flow{list-style:none;margin:14px 0 0;padding:0;counter-reset:s}
+.flow li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.flow li::before{content:counter(s);font:700 22px Literata,serif;color:var(--red)}
+.flow b{display:block}.flow span{color:var(--mute);font-size:15px}
+.when{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;font-size:15px}
+.when div{padding:12px;border-radius:8px;background:var(--panel)}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 28px;margin-top:18px}
+.team h3{font-size:19px;padding-bottom:6px;border-bottom:3px solid var(--c)}
+.team ul{margin:8px 0 0;padding:0;list-style:none;font-size:15px}
+.team li{padding:6px 0;border-bottom:1px solid var(--line)}
+.team li b{display:block;font-weight:600}
+.team li span{color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+@media(max-width:760px){.phase,.kb{grid-template-columns:1fr}.shelf{min-height:200px}.spine{flex-basis:38px}.spine span{font-size:12px}}
+@media(max-width:420px){.when{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.spine{transition:none}}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div><h1>Buchfabrik</h1><p class="lead">Vom ersten Gedanken bis zur Druckdatei: 14 Phasen, ein Agententeam, und zu jeder Entscheidung die Erklärung, warum sie zählt.</p></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="shelf" id="shelf" role="tablist" aria-label="Phasen"></div>
+  <div class="phase" id="phase"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Kapitel-Baukasten</h2>
+  <p class="lead">Wähle Ziel, Lesertyp und Position im Buch. Die passenden Kapitelmuster bleiben übrig, jedes mit seinem Ablauf und der Begründung je Baustein.</p>
+  <div class="filters" id="filters"></div>
+  <div class="kb"><div class="plist" id="plist"></div><div id="pdetail"></div></div>
+  <p class="note">Fünf Beispielmuster als Platzhalter. Hier kommen deine bis zu 25 Kapitelmuster hinein.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Das Verlagsteam</h2>
+  <p class="lead">20 Rollen in sechs Abteilungen. Jeder Agent schlägt vor, prüft oder erklärt, freigeben tust du.</p>
+  <div class="team" id="team"></div>
+</div></section>
+
+<script>
+{
+const D={k:['Konzeption','var(--k)'],i:['Inhalt','var(--i)'],l:['Lektorat','var(--l)'],g:['Gestaltung & Satz','var(--g)'],v:['Veröffentlichung','var(--v)']};
+const P=[
+['k','Stil & Profil','Stilprofil, 3–5 Textproben, No-Go-Liste',['Stil-Coach','Mentor'],'Wie du schreibst: Ansprache, Tonalität, Satzlänge, Humor, dazu eigene Textproben.','Ohne Stilprofil schreibt jede KI im gleichen glatten Ton. Deine Proben sind der Fingerabdruck, an dem sich der Schreiber orientiert.','Nimm Texte, die du gern geschrieben hast, nicht die förmlichsten. Ein Newsletter verrät deine Stimme besser als ein Fachartikel.'],
+['k','Idee','Kernidee in einem Satz, Problem, Versprechen',['Programmleitung'],'Die Idee in einem Satz: Wem hilft das Buch wobei?','Wenn du die Idee nicht in einem Satz sagen kannst, kann es dein Leser auch nicht weitererzählen. Empfehlungen sind der stärkste Verkaufsweg eines Sachbuchs.','Formel: „Dieses Buch hilft [Zielgruppe], [Problem] zu lösen, indem [Ansatz].“'],
+['k','Zielgruppe','1–2 Personas mit Vorwissen, Schmerz, Wunsch',['Zielgruppen-Analyst'],'Ein konkreter Mensch, für den du schreibst, mit Alter, Situation, Vorwissen und Einwänden.','Ein Buch für alle erreicht niemanden. Die Persona entscheidet über Wortwahl, Beispiele und wie viel du voraussetzen darfst.','Schreib für eine echte Person, die du kennst. Frag sie später, ob sie sich wiedererkennt.'],
+['k','Ziel & Nutzen','Vorher → Nachher, 3–5 Lernziele',['Programmleitung'],'Was der Leser nach dem Buch kann, weiß oder anders macht.','Die Lernziele werden später zu Kapiteln. Was keinem Ziel dient, fliegt raus, und das Buch bleibt schlank.','Formuliere Ziele als Verben: „kann eine Jahresplanung aufstellen“, nicht „kennt Planung“.'],
+['k','Markt','Vergleichstitel, Lücke, Alleinstellung',['Marktanalyst','Rechercheur'],'Welche Bücher es schon gibt, was Leser dort loben und vermissen.','Die Kritiken der Konkurrenz sind die ehrlichste Marktforschung. Dort steht, was dein Buch besser machen muss.','Lies die 3-Sterne-Bewertungen. Sie sind ausgewogener als die 1er und die 5er.'],
+['k','Titel','Arbeitstitel + Varianten mit Bewertung',['Titel-Werkstatt','Marketing'],'Titel und Untertitel, bewertet nach Klarheit, Neugier, Suchbarkeit und Verwechslungsgefahr.','Der Titel entscheidet in Sekunden, ob jemand das Buch umdreht. Der Untertitel verspricht den Nutzen.','Haupttitel darf neugierig machen, der Untertitel muss erklären.'],
+['k','Architektur','Umfang, Kapitelzahl, Raster (z. B. 8×8)',['Strukturarchitekt'],'Wie viele Seiten, Kapitel und Abschnitte das Buch bekommt.','Ein festes Raster gibt Rhythmus und macht das Schreiben planbar: jeder Abschnitt hat ein Wortziel.','Ein Ratgeber mit 160–220 Seiten liest sich in einem Wochenende, das kommt vielen Lesern entgegen.'],
+['i','Recherche','Quellen, Faktenbank, Zitate, Zahlen',['Rechercheur','Faktenprüfer'],'Webanalyse, Studien und Statistiken, jede Aussage mit Quelle in der Faktenbank.','Eine falsche Zahl beschädigt das Vertrauen ins ganze Buch. Die Faktenbank macht jede Behauptung prüfbar.','Primärquellen schlagen Zeitungsartikel über Studien.'],
+['i','Kapitelpläne','Muster, Bausteine, Kernaussage je Kapitel',['Strukturarchitekt','Mentor'],'Für jedes Kapitel ein Muster und eine Kernaussage in einem Satz.','Kapitel mit klarer Dramaturgie lesen sich leicht. Abwechselnde Muster verhindern Eintönigkeit.','Nicht mehr als zwei gleiche Muster hintereinander.'],
+['i','Schreiben','Rohfassung je Abschnitt im eigenen Stil',['Autor-Agent','Stilwächter'],'Der Autor-Agent schreibt Abschnitt für Abschnitt, du überarbeitest und gibst frei.','Kleine Einheiten halten die Qualität hoch und du behältst die Kontrolle über jeden Absatz.','Lies jeden Abschnitt laut. Was beim Sprechen holpert, holpert beim Lesen auch.'],
+['l','Lektorat','Inhalt, Stil, Korrektur, Faktencheck',['Inhaltslektor','Stillektor','Korrektor','Rechte & Recht'],'Vier Prüfungen laufen parallel zum Schreiben, mit Anmerkungen direkt am Text.','Früh gefundene Probleme kosten einen Absatz, spät gefundene ein Kapitel.','Erst Inhalt, dann Stil, ganz zuletzt Korrektur. Sonst korrigierst du Sätze, die später gestrichen werden.'],
+['g','Gestaltung','Cover, Innenlayout, Grafiken',['Art Director','Infografiker'],'Coverkonzepte, Schriften, Farbwelt und Abbildungen.','Ein Sachbuch wird nach dem Cover gekauft und nach dem Innenteil weiterempfohlen.','Prüfe das Cover als Briefmarke: Es muss auch in Daumennagelgröße im Onlineshop funktionieren.'],
+['g','Satz & Druck','Druck-PDF Innenteil + Umschlag, E-Book',['Setzer','Herstellung'],'Satzspiegel, Format, Papier, Rückenbreite, Beschnitt, Druckprofil.','Die Druckerei lehnt Dateien ab, die ihre Vorgaben nicht treffen. Hier entsteht die Datei, die ohne Rückfrage durchgeht.','Bestelle immer ein Probeexemplar, bevor du die Auflage freigibst.'],
+['v','Veröffentlichung','ISBN oder Selbstverlag, Impressum, Metadaten',['Verlagsrecht & Metadaten','Marketing'],'Mit ISBN in den Buchhandel oder ohne ISBN für Direktverkauf und Seminare.','Die ISBN öffnet den Buchhandel, ist aber für Bücher, die du selbst verkaufst, nicht nötig.','Ein Impressum brauchst du in beiden Fällen.']
+];
+const TEAM={'Steuerung':['var(--ink)',[['Verlagsleitung','hält Phasen und Freigaben zusammen'],['Mentor','erklärt jede Entscheidung']]],
+'Konzeption':['var(--k)',[['Programmleitung','Idee, Versprechen, Nutzen'],['Zielgruppen-Analyst','Personas und Einwände'],['Marktanalyst','Vergleichstitel und Lücken'],['Titel-Werkstatt','Titel mit Bewertung'],['Strukturarchitekt','Umfang und Kapitelmuster']]],
+'Inhalt':['var(--i)',[['Rechercheur','Webanalyse und Faktenbank'],['Faktenprüfer','jede Aussage belegt'],['Autor-Agent','schreibt in deinem Stil'],['Stilwächter','findet und tilgt KI-Klang']]],
+'Lektorat':['var(--l)',[['Inhaltslektor','roter Faden und Logik'],['Stillektor','Rhythmus und Klarheit'],['Korrektor','Rechtschreibung und Grammatik'],['Rechte & Recht','Zitate, Bilder, Marken']]],
+'Gestaltung & Satz':['var(--g)',[['Art Director','Cover und Farbwelt'],['Infografiker','Modelle und Abbildungen'],['Setzer','Satzspiegel und Typografie'],['Herstellung','Druckerei-Vorgaben und PDF']]],
+'Veröffentlichung':['var(--v)',[['Verlagsrecht & Metadaten','ISBN, Impressum, VLB'],['Marketing','Klappentext und Leseprobe']]]};
+const B={geschichte:['Einstiegsgeschichte','öffnet Aufmerksamkeit, bevor Fakten kommen'],frage:['Leitfrage','gibt dem Kapitel eine Richtung'],problem:['Problem','der Leser erkennt sich wieder'],ursache:['Ursache','wer die Ursache versteht, akzeptiert die Lösung'],modell:['Modell / Grafik','macht Wissen merkbar'],studie:['Studie / Zahl','Belege überzeugen Skeptiker'],fall:['Fallbeispiel','zeigt, dass es in der Praxis wirkt'],schritte:['Schritt für Schritt','macht aus Verständnis Handlung'],uebung:['Übung','wer etwas tut, behält mehr'],checkliste:['Checkliste','schnell wiederverwendbar'],merkkasten:['Merkkasten','der Kern auf einen Blick'],fehler:['Typische Fehler','aus Fehlern anderer lernen'],reflexion:['Reflexionsfragen','überträgt auf das eigene Leben'],zusammenfassung:['Zusammenfassung','sichert das Gelernte'],bruecke:['Brücke','hält den Lesefluss']};
+const M=[
+['Problem – Ursache – Lösung',['geschichte','problem','ursache','modell','schritte','zusammenfassung','bruecke'],['befähigen','überzeugen'],['Einsteiger','Fortgeschrittene'],['Mitte'],'Das Kapitel löst ein konkretes Problem der Leser.','Reine Hintergrund- oder Inspirationskapitel.'],
+['Geschichte – Erkenntnis – Übertragung',['geschichte','frage','merkkasten','reflexion','bruecke'],['inspirieren'],['Einsteiger'],['Einstieg','Abschluss'],'Einstieg ins Buch, Haltungs- und Motivationsthemen.','Leser erwarten schnelle Anleitungen.'],
+['Mythos – Fakten – neue Sicht',['frage','problem','studie','fall','merkkasten','zusammenfassung'],['überzeugen','informieren'],['Fortgeschrittene'],['Einstieg','Mitte'],'Verbreitete Irrtümer stehen dem Buchziel im Weg.','Es fehlen belastbare Quellen gegen den Mythos.'],
+['Werkstatt-Kapitel',['frage','modell','schritte','uebung','fehler','checkliste'],['befähigen'],['Einsteiger','Fortgeschrittene'],['Mitte'],'Eine Methode, die der Leser direkt anwenden soll.','Das Kapitel muss erst Verständnis aufbauen.'],
+['Fallstudie im Längsschnitt',['geschichte','problem','fall','ursache','fehler','merkkasten','reflexion'],['überzeugen','befähigen'],['Fortgeschrittene'],['Mitte','Abschluss'],'Ein echtes Beispiel zeigt die Methode vollständig.','Kein freigegebenes Praxisbeispiel vorhanden.']];
+const $=id=>document.getElementById(id);
+let cur=0,tab=0,f=[null,null,null],sel=0;
+$('legend').innerHTML=Object.values(D).map(d=>`<span><i style="background:${d[1]}"></i>${d[0]}</span>`).join('');
+const H=[150,182,170,196,160,206,176,188,164,200,180,192,158,174];
+function shelf(){$('shelf').innerHTML=P.map((p,n)=>`<button class="spine${n===cur?' on':''}" role="tab" aria-selected="${n===cur}" style="background:${D[p[0]][1]};height:${H[n]}px" data-n="${n}"><b>${n}</b><span>${p[1]}</span></button>`).join('')}
+function phase(){const p=P[cur],c=D[p[0]][1],T=['Was ist das?','Warum zählt es?','Profi-Tipp'];
+$('phase').innerHTML=`<div><div class="kicker">Phase ${cur} von ${P.length-1} · ${D[p[0]][0]}</div><h2>${p[1]}</h2><div class="result" style="--c:${c}"><div class="kicker">Ergebnis, das du freigibst</div><strong>${p[2]}</strong></div><div class="agents">${p[3].map(a=>`<span class="chip">${a}</span>`).join('')}</div><div class="nav"><div class="tabs"><button data-go="-1" ${cur?'':'disabled'}>← Zurück</button><button data-go="1" ${cur<P.length-1?'':'disabled'}>Weiter →</button></div></div></div>
+<div class="explain"><div class="tabs">${T.map((t,i)=>`<button data-t="${i}" aria-pressed="${i===tab}">${t}</button>`).join('')}</div><p>${p[4+tab]}</p></div>`}
+$('shelf').addEventListener('click',e=>{const b=e.target.closest('.spine');if(b){cur=+b.dataset.n;shelf();phase()}});
+$('phase').addEventListener('click',e=>{const t=e.target.closest('[data-t]'),g=e.target.closest('[data-go]');if(t){tab=+t.dataset.t;phase()}if(g){cur=Math.max(0,Math.min(P.length-1,cur+ +g.dataset.go));shelf();phase()}});
+const F=[['Ziel',['informieren','überzeugen','befähigen','inspirieren'],2],['Leser',['Einsteiger','Fortgeschrittene'],3],['Position',['Einstieg','Mitte','Abschluss'],4]];
+function filters(){$('filters').innerHTML=F.map((g,i)=>`<div><small>${g[0]}</small>${g[1].map(v=>`<button data-f="${i}" data-v="${v}" aria-pressed="${f[i]===v}">${v}</button>`).join('')}</div>`).join('')}
+function pats(){const L=M.map((m,i)=>[m,i]).filter(([m])=>F.every((g,i)=>!f[i]||m[g[2]].includes(f[i])));
+if(!L.some(([,i])=>i===sel)&&L.length)sel=L[0][1];
+$('plist').innerHTML=L.length?L.map(([m,i])=>`<button class="pat${i===sel?' on':''}" data-p="${i}"><strong>${m[0]}</strong><small>${m[1].length} Bausteine · ${m[2].join(', ')}</small></button>`).join(''):'<p>Kein Muster passt zu dieser Kombination. Nimm einen Filter zurück.</p>';
+const m=M[sel];$('pdetail').innerHTML=L.length?`<h3>${m[0]}</h3><ol class="flow">${m[1].map(b=>`<li><div><b>${B[b][0]}</b><span>${B[b][1]}</span></div></li>`).join('')}</ol><div class="when"><div><strong>Wann einsetzen</strong><br>${m[5]}</div><div><strong>Wann nicht</strong><br>${m[6]}</div></div>`:''}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const i=+b.dataset.f;f[i]=f[i]===b.dataset.v?null:b.dataset.v;filters();pats()});
+$('plist').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){sel=+b.dataset.p;pats()}});
+$('team').innerHTML=Object.entries(TEAM).map(([k,[c,l]])=>`<div style="--c:${c}"><h3>${k}</h3><ul>${l.map(a=>`<li><b>${a[0]}</b><span>${a[1]}</span></li>`).join('')}</ul></div>`).join('');
+shelf();phase();filters();pats();
+}
+</script>
