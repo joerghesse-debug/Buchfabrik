@@ -173,6 +173,14 @@ td input,td select{min-height:40px;padding:6px 8px;font-size:15px}
 .rb{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.rb span{font-size:13px;border-radius:99px;padding:3px 10px;border:1px solid var(--line)}.rb span.ok{background:var(--navy);color:#fff;border-color:var(--navy)}
 .kaps{display:grid;gap:6px}.kaps button{text-align:left;border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:8px;padding:8px 10px;cursor:pointer;font:inherit;font-size:15px;min-height:44px}
 .kaps button[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 4px 0 0 var(--gold)}.kaps small{display:block;color:var(--mute)}.kaps .done::after{content:" · Exposé ✓";color:var(--gold);font-weight:600}
+.micw{position:relative}.micw>input,.micw>textarea{padding-right:46px}
+.mic{position:absolute;right:4px;top:4px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center}
+.mic svg{width:20px;height:20px}.mic:hover{background:var(--sky)}
+.mic.on{background:var(--coral);color:#fff;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--coral) 30%,transparent)}}
+@media(prefers-reduced-motion:reduce){.mic.on{animation:none}}
+.partial{font-size:14px;color:var(--coral);margin-top:4px;font-style:italic}
+.tip{font-size:14px;color:#c9d4e2;margin:10px 0 0}
 @media(max-width:860px){.grid{grid-template-columns:1fr}.pult{position:static}.grid.gest .pult{order:-1}}
 @media(max-width:600px){.steps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(86px,1fr);overflow-x:auto;scrollbar-width:none;margin-right:calc(-1*max(5vw,16px))}.steps button{font-size:13px;padding:8px 6px}.steps button span{display:none}
 .stack thead{display:none}.stack tr{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-items:center;gap:8px}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px}}
@@ -180,6 +188,7 @@ td input,td select{min-height:40px;padding:6px 8px;font-size:15px}
 
 <header class="pad"><div class="wrap">
   <div class="top"><h1>Buchfabrik Studio</h1><div class="save" id="save">Lädt …</div></div>
+  <p class="tip" id="dtip" hidden>Tipp zum Sprechen: Tippe in ein Feld und dann auf das Mikrofon unten auf deiner Tastatur. Das diktiert direkt ins Feld.</p>
   <nav class="steps" id="steps"></nav>
 </div></header>
 
@@ -356,6 +365,20 @@ ${fld('klib','Kapitelbausteine',`<div class="opt"><button data-kph="" aria-press
 <div class="lib">${lib.map(b=>`<button data-kadd="${b.nr}"><em>${b.nr}</em><span><b>${esc(b.name)}</b><small>${esc(b.aufgabe)}</small></span><i>${b.phase}${used.has(b.nr)?' ✓':''}</i></button>`).join('')}</div>`)}
 ${fld('kkap','Kapitel',`<div class="kaps">${kaps.map((u,i)=>`<button data-kk="${i}" aria-pressed="${kap.k===i}" class="${x.exposes[u.nr]?'done':''}"><b>${esc(u.nr)} ${esc(u.titel)}</b>${u.leitfrage?`<small>${esc(u.leitfrage)}</small>`:''}</button>`).join('')}</div><p class="info">Wähle ein Kapitel und lass rechts den Kapitel-Architekten das Exposé schreiben.</p>`)}`}
 
+let dict=null,dTarget=null,dState='idle';
+const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+function addMics(){if(!dict)return;document.querySelectorAll('main input:not([type]),main textarea').forEach(el=>{if(!el.id||el.parentElement.classList.contains('micw'))return;const w=document.createElement('span');w.className='micw';w.style.display='block';w.style.flex='1';el.replaceWith(w);w.appendChild(el);const b=document.createElement('button');b.type='button';b.className='mic'+(dTarget===el.id&&dState!=='idle'?' on':'');b.dataset.mic=el.id;b.setAttribute('aria-label','Diktieren');b.innerHTML=MIC;w.appendChild(b)})}
+function micClick(id){if(!dict)return;
+if(dState!=='idle'&&dTarget===id){dict.stop().catch(()=>{});return}
+if(dState!=='idle'){dict.stop().catch(()=>{})}
+dTarget=id;dict.start({language:'de'}).catch(e=>{const c=e&&e.code;if(c==='unavailable'||c==='not_granted'){dict=null;render()}});}
+function appendTo(id,t){const el=document.getElementById(id);if(!el||!t)return;const v=el.value;el.value=v+(v&&!/\s$/.test(v)?' ':'')+t.trim();el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}))}
+function showPartial(t){document.querySelectorAll('.partial').forEach(x=>x.remove());const el=dTarget&&document.getElementById(dTarget);if(!el||!t)return;const p=document.createElement('div');p.className='partial';p.textContent=t;el.parentElement.after(p)}
+function wireDict(d){dict=d;if(!d)return;
+d.onPartial(({text})=>showPartial(text));
+d.onFinal(({text})=>{showPartial('');appendTo(dTarget,text)});
+d.onState(({state,reason})=>{dState=state;document.querySelectorAll('.mic').forEach(b=>b.classList.toggle('on',state!=='idle'&&b.dataset.mic===dTarget));if(state==='idle'){showPartial('');if(reason==='unavailable'||reason==='not_granted'){dict=null;render()}}});render()}
+
 const AG=[
 ['Mandanten-Lotse','Schärft dein Profil und stellt die Fragen, die noch fehlen.','lotse'],
 ['Art Director','Prüft dein Brand-Kit auf Lesbarkeit, Druck und Wiedererkennung.','art'],
@@ -365,11 +388,11 @@ const AG=[
 ['Kapitel-Architekt','Schreibt ein Seiten-Exposé für das gewählte Kapitel: was auf jede der 8 Seiten kommt.','kap']];
 let agentOut='',sugg=[],mentorOut='';
 function savedExpose(){if(S.step!==5)return '';const p=P(),x=p&&p.produkte.find(b=>b.id===kap.pid);if(!x||!x.exposes)return '';const m=modOf(p,x),nr=m?m.unterthemen[kap.k].nr:String(kap.k+1);return x.exposes[nr]||''}
-function pult(){const a=AG[S.step];$('pult').innerHTML=(S.step===2?pagePreview():'')+`<h3>${a[0]}</h3><p class="muted">${a[1]}</p><div class="bar"><button class="btn coral" data-act="agent" ${busy?'disabled':''}>${busy?'Arbeitet …':'Agent fragen'}</button></div>
+function pult(){setTimeout(addMics,0);const a=AG[S.step];$('pult').innerHTML=(S.step===2?pagePreview():'')+`<h3>${a[0]}</h3><p class="muted">${a[1]}</p><div class="bar"><button class="btn coral" data-act="agent" ${busy?'disabled':''}>${busy?'Arbeitet …':'Agent fragen'}</button></div>
 <div class="out" id="aout">${esc(agentOut||savedExpose())}</div>${sugg.length?`<div>${sugg.map((s,i)=>`<div class="sugg"><b>${esc(s.titel)}</b><span class="muted">${esc(TYPEN[s.typ]?.[0]||s.typ)} · ${esc(s.format||'')} · ${s.preis?esc(s.preis)+' €':'kostenlos'}${s.modul?' · '+esc(s.modul):''}</span><p style="font-size:14px;margin:4px 0 0">${esc(s.begruendung)}</p></div>`).join('')}<div class="bar"><button class="btn" data-act="takeSugg">Alle übernehmen</button><button class="btn sec" data-act="dropSugg">Verwerfen</button></div></div>`:''}
 <h3 style="margin-top:20px">Mentor</h3><p class="muted">Frag, warum etwas wichtig ist oder wie Profis es machen.</p><div class="bar" style="flex-wrap:nowrap"><input id="mq" placeholder="Deine Frage …"><button class="btn sec" data-act="mentor" ${busy?'disabled':''}>Fragen</button></div><div class="out" id="mout">${esc(mentorOut)}</div>`}
 
-function render(){notice();steps();document.querySelector('.grid').classList.toggle('gest',S.step===2);$('form').innerHTML=[viewMandant,viewBrand,viewGestaltung,viewProjekt,viewProdukte,viewKapitel][S.step]()+`<div class="nav">${S.step?`<button class="btn sec" data-step="${S.step-1}">← Zurück</button>`:'<span></span>'}${S.step<5?`<button class="btn" data-step="${S.step+1}">Weiter →</button>`:''}</div>`;pult();requestAnimationFrame(checkOver)}
+function render(){notice();steps();document.querySelector('.grid').classList.toggle('gest',S.step===2);$('form').innerHTML=[viewMandant,viewBrand,viewGestaltung,viewProjekt,viewProdukte,viewKapitel][S.step]()+`<div class="nav">${S.step?`<button class="btn sec" data-step="${S.step-1}">← Zurück</button>`:'<span></span>'}${S.step<5?`<button class="btn" data-step="${S.step+1}">Weiter →</button>`:''}</div>`;pult();addMics();requestAnimationFrame(checkOver)}
 
 function setPath(path,v){const [o,k]=path.split('.');if(o==='p'){P()[k]=v}else S[o][k]=v}
 $('form').addEventListener('input',e=>{const t=e.target,p=P();
@@ -388,7 +411,7 @@ function rerender(){const y=scrollY;render();scrollTo(0,y)}
 new ResizeObserver(()=>checkOver()).observe(document.body);
 
 function newProd(typ,modul,titel){return{id:uid(),typ,modul:modul||'',titel:titel||'',format:TYPEN[typ][1][0],preis:TYPEN[typ][2]}}
-document.addEventListener('click',async e=>{const pr=e.target.closest('[data-kp]');if(pr&&!e.target.closest('button')){kap.page=+pr.dataset.kp;return rerender()}const b=e.target.closest('button');if(!b)return;const d=b.dataset,p=P();
+document.addEventListener('click',async e=>{const mb=e.target.closest('[data-mic]');if(mb){micClick(mb.dataset.mic);return}const pr=e.target.closest('[data-kp]');if(pr&&!e.target.closest('button')){kap.page=+pr.dataset.kp;return rerender()}const b=e.target.closest('button');if(!b)return;const d=b.dataset,p=P();
 if(d.step!==undefined){S.step=+d.step;agentOut='';sugg=[];render();scrollTo(0,0);persist();return}
 if(d.h){open=open===d.h?null:d.h;rerender();return}
 if(d.kv){const x=p.produkte.find(b=>b.id===kap.pid),v=KB.seitenplaene.find(q=>q.id===d.kv);x.plan={vorlage:v.id,seiten:JSON.parse(JSON.stringify(v.seiten))}}
@@ -453,6 +476,7 @@ function notice(){const empty=!S.mandant.name&&!S.projekte.length;$('notice').in
 
 render();
 (async()=>{const timer=setTimeout(()=>setSave('Speicher antwortet nicht. Eingaben bleiben nur in dieser Ansicht.'),10000);
+claude.use('dictation').then(d=>{wireDict(d);if(!d&&navigator.maxTouchPoints>0)$('dtip').hidden=false}).catch(()=>{});
 try{[db,sample]=await Promise.all([claude.use('db'),claude.use('sample')]);const user=await claude.use('user');
 const id=user?await user.id():null;
 if(db&&id){col=db.collection('data/users/'+id);const snap=await col.doc('stand').get();clearTimeout(timer);
