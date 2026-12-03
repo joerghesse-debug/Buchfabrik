@@ -1,0 +1,52 @@
+{
+  "_quelle": "Kapitelwerkstatt_64_Unterthemen.pdf (Jörg Hesse, 03.12.2026). Die 23 Bausteine sind laut Quelle eine neu konsolidierte Arbeitsliste aus mehreren Entwicklungsständen.",
+  "phasen": [
+    {"id": "I", "name": "Resonanz und Relevanz", "inhalt": "Kapitelüberschrift und Kernthese, emotionales Kapitelbild, Themenöffner, Einstiegsimpuls, Resonanzgeschichte, Resonanzfragen und Selbstcheck."},
+    {"id": "II", "name": "Orientierung und Zielklärung", "inhalt": "Kapitelversprechen und Kapitelnavigator."},
+    {"id": "III", "name": "Wissen und Umsetzung", "inhalt": "Acht Lösungsbausteine, persönlicher Expertenimpuls, KI-Modul und anlassbezogener Rahmencheck."},
+    {"id": "IV", "name": "Transfer und Selbstwirksamkeit", "inhalt": "Fortgeführte Erfolgsgeschichte, Kapitelkompass, Wiederholung und Vernetzung."},
+    {"id": "V", "name": "Abschluss und Weiterführung", "inhalt": "Vertiefungsmöglichkeiten, professionelle Unterstützung und Überleitung zum nächsten Erfolgsfeld."}
+  ],
+  "bausteine": [
+    {"nr": 1, "phase": "I", "name": "Kapitelauftakt mit Leitbild", "kurz": "Auftakt", "aufgabe": "Modulsymbol, Titel, Leitfrage und eine nautische Situation eröffnen das Thema."},
+    {"nr": 2, "phase": "I", "name": "Themenöffner oder Weckruf", "kurz": "Weckruf", "aufgabe": "Eine Frage oder ein kurzer Satz erzeugt Spannung: „Wer stopft das Leck, während alle schöpfen?“"},
+    {"nr": 3, "phase": "I", "name": "Resonanzmoment und Einstiegsgeschichte", "kurz": "Geschichte", "aufgabe": "Konkrete Person, Ausgangslage, Fehlentscheidung und spürbare Folge. Verdichtete Fälle entsprechend kennzeichnen."},
+    {"nr": 4, "phase": "I", "name": "Deutung der Metapher", "kurz": "Metapher", "aufgabe": "Zeigen, was Anker, Wind, Leck oder Hafen für genau diese unternehmerische Entscheidung bedeuten."},
+    {"nr": 5, "phase": "II", "name": "Kapitelversprechen und Relevanzdreieck", "kurz": "Versprechen", "aufgabe": "Ziel, Nutzen und Preis des Nichtstuns erläutern. Eine Lernfrage benennt die Veränderung."},
+    {"nr": 6, "phase": "II", "name": "Kapitelnavigator", "kurz": "Navigator", "aufgabe": "Die acht Inhaltsfelder und ihren Zusammenhang vorab sichtbar machen."},
+    {"nr": 7, "phase": "I", "name": "Leitfragen und Selbstcheck", "kurz": "Selbstcheck", "aufgabe": "Ist-Wert durch eine Beobachtung begründen. Soll-Wert und persönliche Bedeutung getrennt eintragen."},
+    {"nr": 8, "phase": "I", "name": "Resonanzrad und Engpass", "kurz": "Resonanzrad", "aufgabe": "Die Einschätzungen der acht Felder vergleichen. Einen Engpass als prüfbare Vermutung wählen."},
+    {"nr": 9, "phase": "III", "name": "Goldener Leitsatz oder Slogan", "kurz": "Leitsatz", "aufgabe": "Die eine Botschaft so verdichten, dass der Leser sie aus dem Gedächtnis wiedergeben kann."},
+    {"nr": 10, "phase": "III", "name": "Wissensimpuls", "kurz": "Wissen", "aufgabe": "Begriffe und Wirkzusammenhänge erklären. Ein Gegenbeispiel verdeutlicht die Grenze."},
+    {"nr": 11, "phase": "III", "name": "Wissenschaftsanker und Quellen", "kurz": "Forschung", "aufgabe": "Passenden Befund, untersuchte Gruppe und Aussagegrenze benennen. Praxisregel und Forschungsbefund kenntlich machen."},
+    {"nr": 12, "phase": "III", "name": "Navigationsprinzip und Flipchart", "kurz": "Flipchart", "aufgabe": "Die Lösung sichtbar machen, etwa als Prozess, Matrix, Rad oder Entscheidungsbaum."},
+    {"nr": 13, "phase": "IV", "name": "Praxisfall mit Vorher und Nachher", "kurz": "Praxisfall", "aufgabe": "Die Einstiegssituation nach der veränderten Handlung erneut betrachten. Woran erkennt man die Wirkung?"},
+    {"nr": 14, "phase": "IV", "name": "Blockaden und typische Fehler", "kurz": "Blockaden", "aufgabe": "Häufige Hürden sammeln, Ursachen prüfen und jeweils eine realistische Gegenmaßnahme anbieten."},
+    {"nr": 15, "phase": "III", "name": "Sketch oder Karikatur", "kurz": "Sketch", "aufgabe": "Eine glaubwürdige Fehlannahme und einen Wendepunkt auf ein bis drei Panels verteilen."},
+    {"nr": 16, "phase": "IV", "name": "Drei erste Schritte", "kurz": "3 Schritte", "aufgabe": "Start, Zeitpunkt und sichtbares Ergebnis konkretisieren. Bei Zeitmangel den ersten Schritt verkleinern."},
+    {"nr": 17, "phase": "IV", "name": "Mutprobe oder Transferexperiment", "kurz": "Mutprobe", "aufgabe": "Die neue Verhaltensweise in echten Gesprächen ausprobieren und Beobachtung festhalten."},
+    {"nr": 18, "phase": "IV", "name": "Übungsblatt, Arbeitsblatt oder Logbuch", "kurz": "Arbeitsblatt", "aufgabe": "Fähigkeit üben, eigene Daten erarbeiten oder Verlauf dokumentieren. Jede Blattart verlangt eine andere Aufgabe."},
+    {"nr": 19, "phase": "III", "name": "Lotsentipp oder Expertenbeitrag", "kurz": "Lotsentipp", "aufgabe": "Erfahrungshebel mit Originalfoto. In einer Expertenedition kann ein Gast seine eigene fachliche Praxis einbringen."},
+    {"nr": 20, "phase": "IV", "name": "Affirmation oder Tagesimpuls", "kurz": "Affirmation", "aufgabe": "Eine glaubwürdige Ich-Aussage und eine kleine Handlung in den Alltag übersetzen."},
+    {"nr": 21, "phase": "III", "name": "KI-Impuls und Rahmencheck", "kurz": "KI-Impuls", "aufgabe": "Im Workbook einen Musterprompt mit Ziel, Eingaben, Ergebnis und Prüffrage anbieten. Im Buch KI und Recht als Bonusbereiche führen."},
+    {"nr": 22, "phase": "IV", "name": "Kurscheck, Abruf und Termin", "kurz": "Kurscheck", "aufgabe": "Kernaussage erinnern, Selbsteinschätzung begründen, Entscheidung und Prüftermin festhalten."},
+    {"nr": 23, "phase": "V", "name": "Weiterführung und Übergabe", "kurz": "Übergabe", "aufgabe": "Vertiefung, Quellen, Workbook oder Masterclass anbieten. Das konkrete Ergebnis an das nächste Kapitel übergeben."}
+  ],
+  "resonanzbogen": [
+    {"nr": 1, "name": "Der Resonanzmoment", "funktion": "Fühlen und wiedererkennen", "baustein": 3},
+    {"nr": 2, "name": "Das Relevanzdreieck", "funktion": "Verstehen, warum es zählt", "baustein": 5},
+    {"nr": 3, "name": "Der goldene Leitsatz", "funktion": "Die eine Botschaft behalten", "baustein": 9},
+    {"nr": 4, "name": "Der Wissenschaftsanker", "funktion": "Verstehen, warum es funktioniert", "baustein": 11},
+    {"nr": 5, "name": "Das Navigationsprinzip", "funktion": "Die Lösung sehen und verstehen", "baustein": 12},
+    {"nr": 6, "name": "Die ersten drei Schritte", "funktion": "Vom Wissen ins Tun kommen", "baustein": 16},
+    {"nr": 7, "name": "Der Lotsenimpuls / Expertenimpuls", "funktion": "Von Erfahrung profitieren", "baustein": 19},
+    {"nr": 8, "name": "Der Kurscheck", "funktion": "Entscheiden und Wirkung sichern", "baustein": 22}
+  ],
+  "pruefung18": ["Kapitelüberschrift", "starker Themenöffner", "Einstiegsimpuls", "Resonanzgeschichte: Problem", "Resonanzfragen und Selbstcheck", "Kapitelversprechen", "Science Nuggets", "konkrete Praxistipps", "8×8-Mutprobe", "persönlicher Expertenimpuls", "8×8-Merksatz", "KI-Modul", "Rahmencheck, sofern relevant", "fortgeführte Erfolgsgeschichte", "Kapitelkompass", "Vertiefungsmöglichkeiten", "Orientierung zu professioneller Unterstützung", "Überleitung zum nächsten Kapitel"],
+  "seitenplaene": [
+    {"id": "minibuch", "name": "Minibuch (Okt/Nov)", "info": "Geschichte, Nutzen, Wissenschaft, Praxistransfer, Sketch, Flipchart, Workbook-Brücke und Lotsentipp mit Affirmation.", "seiten": [[1, 3], [5, 9], [10, 11], [12], [13, 14], [15], [16, 18], [19, 20]]},
+    {"id": "resonanzbogen", "name": "ResonanzBogen (Aug)", "info": "Die acht Vermittlungsfunktionen des finalen ResonanzBogens, eine pro Seite.", "seiten": [[3], [5], [9], [11], [12], [16], [19], [22]]},
+    {"id": "mai", "name": "Mai-Format", "info": "Nautische Einstiegsgeschichte, Deutung, acht Felder, Leitfragen, Selbstcheck, Blockaden, Arbeitsseite, Umsetzung mit Merksatz und Übergang.", "seiten": [[1, 3], [4], [6], [7], [8], [14], [18], [16, 9, 23]]},
+    {"id": "werkstatt", "name": "Werkstatt / Workbook-nah", "info": "Weniger Erzählung, mehr Arbeit: Weckruf, Wissen, Forschung, Flipchart, Mutprobe, Arbeitsblatt, KI-Impuls, Kurscheck.", "seiten": [[2, 3], [10], [11], [12], [17], [18], [21], [22]]}
+  ]
+}

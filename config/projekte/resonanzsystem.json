@@ -1,0 +1,2658 @@
+{
+ "_quelle": "Resonanzsystem_Projektuebergabe.pdf und Kapitelwerkstatt_64_Unterthemen.pdf (Jörg Hesse, 03.12.2026). Für Anker und Kompass gibt es laut Übergabe noch keinen abgeschlossenen Detailkatalog; dort stehen Inhaltsgrenzen statt Bausteinen.",
+ "name": "8×8-ResonanzSystem",
+ "claim": "Volle Auftragsbücher mit Wunschkunden durch NachfrageSog.",
+ "motto": "Spüren, was stimmt. Klären, was zählt. Tun, was wirkt.",
+ "rollen": "Jörg ist der Lotse. Der Kunde ist Kapitän und entscheidet selbst über Kurs und Tempo.",
+ "struktur": "8 Module × 8 Unterthemen = 64 Arbeitsfelder; je 8 Vertiefungen = 512 mögliche Detailplätze (384 benannt für Module 3–8).",
+ "figuren": {
+  "kapitaen": "Drahtiges kupferbraunes Haar, lange runde Nase, lebendige Augen, marineblauer Rock mit goldenen Details, weißes Hemd.",
+  "kapitaenin": "Kupferrote Locken, weiße Ankermütze, goldene Creolen, blau-weiß gestreiftes Oberteil."
+ },
+ "lehrmodelle": [
+  "Vorstellungskraft · Willenskraft · Tatkraft",
+  "Bedürfnis → Bedarf → Nachfrage",
+  "Problemlösungs- und Beziehungskompetenz (Matrix 0–100 %)",
+  "A → B mit C ohne D (Positionierung in Kundensprache)",
+  "DISG, VAKOG, Fragetechnik",
+  "10+1, Touchpoints und Vertriebstagebuch"
+ ],
+ "kapitaensaufgaben": [
+  "Reise planen",
+  "Position und Kurs bestimmen",
+  "Besatzung führen",
+  "Einsatzbereitschaft sichern",
+  "Gefahren voraussehen",
+  "kritisch entscheiden",
+  "das Schiff vertreten",
+  "die Reise auswerten"
+ ],
+ "sketchregie": "Eine Szene zeigt eine Fehlannahme und einen beobachtbaren Wendepunkt (z. B. Kapitän schöpft Wasser, Kapitänin zeigt auf das Leck). Ein bis drei Panels genügen. Für A5 Sprechtext separat setzen.",
+ "buchsatz_a5": {
+  "format": "148 × 210 mm",
+  "raender_mm": {
+   "innen": 20,
+   "aussen": 16,
+   "oben": 27,
+   "unten": 25
+  },
+  "satzspiegel": "112 × 158 mm",
+  "lesetext": "11/14 pt",
+  "schriften": {
+   "cover_navigation": "Manrope",
+   "lesetext_titel": "Source Serif 4",
+   "tabellen_labels": "Source Sans 3"
+  },
+  "umfang": "64 Hauptinhaltsseiten plus Umschlag, Titelei, Vorwort, Verzeichnisse, Quellen"
+ },
+ "module": [
+  {
+   "nr": 1,
+   "name": "Anker",
+   "begriff": "Persönlichkeit & Werte",
+   "leitfrage": "Was passt wirklich zu mir?",
+   "triade": "Identität · Stärken · Selbstwert",
+   "leitsatz": "Der Erfolg beginnt in dir.",
+   "arbeitsergebnis": "Ankerprofil mit acht belegten Kernaussagen, Ressourcen und priorisiertem Entwicklungsfeld. Übergabe an den Kompass.",
+   "beispiel": "Ein Dienstleister verschiebt das Preisgespräch. Er prüft an einer konkreten Situation, ob ihm Erfahrung, ein glaubwürdiger Wertbeleg oder die innere Erlaubnis fehlt, seinen Preis zu nennen.",
+   "ratgeberfigur": "Arvid · Bootsbau und Technik",
+   "tier": "Tilda · Schildkröte",
+   "unterthemen": [
+    {
+     "nr": "1.1",
+     "titel": "Standort und Lebensbalance",
+     "leitfrage": "Wo stehe ich heute wirklich?",
+     "kernfunktion": "Lebenssituation, Ressourcen, Belastungen und Veränderungsbedarf realistisch erkennen.",
+     "ergebnis": "Welche persönliche Kraft und Kapazität bringe ich in meine Kundengewinnung ein?",
+     "inhalte": "Lebensbereiche, Belastungen, Unterstützung, Energiebilanz, Spielraum.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.2",
+     "titel": "Identität und Werte",
+     "leitfrage": "Wer bin ich und wofür stehe ich?",
+     "kernfunktion": "Einen klaren persönlichen Bezugspunkt für Rollen, Entscheidungen und Verhalten klären.",
+     "ergebnis": "Wer bin ich als Unternehmer, Berater und Verkäufer?",
+     "inhalte": "Rollen und Rollenkonflikte, Wertkonflikte, Grundsätze, Fremderwartungen.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.3",
+     "titel": "Motivation und inneres Warum",
+     "leitfrage": "Warum will ich wirklich etwas verändern?",
+     "kernfunktion": "Bedeutung, Beweggründe und tragfähige Motivation verstehen.",
+     "ergebnis": "Warum will ich gerade diese Kunden und diese unternehmerische Entwicklung?",
+     "inhalte": "Beweggründe, Sinn, persönliche Bedeutung und Tragfähigkeit des Ziels.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.4",
+     "titel": "Persönlichkeit und Verhaltensmuster",
+     "leitfrage": "Wie ticke ich?",
+     "kernfunktion": "Typische Muster verstehen und situationsgerechter einsetzen.",
+     "ergebnis": "Wie kommuniziere, entscheide und reagiere ich im Kundenkontakt?",
+     "inhalte": "Bevorzugte Gesprächs- und Entscheidungsmuster, Verhalten unter Druck.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.5",
+     "titel": "Stärken, Talente und Kompetenzen",
+     "leitfrage": "Was kann ich und was steckt noch in mir?",
+     "kernfunktion": "Vorhandenes und entwickelbares Können erkennen und nutzbar machen.",
+     "ergebnis": "Welche fachlichen und vertrieblichen Fähigkeiten kann ich belegen?",
+     "inhalte": "Stärkenbelege, Talent und erlernbare Kompetenz, Entwicklungsbedarf.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.6",
+     "titel": "Selbstwirksamkeit und innere Stabilität",
+     "leitfrage": "Was traue ich mir zu und wie sicher stehe ich zu mir selbst?",
+     "kernfunktion": "Realistisches Zutrauen, Selbstakzeptanz und Umgang mit Rückschlägen stärken.",
+     "ergebnis": "Was traue ich mir bei Akquise, Sichtbarkeit und Preisgesprächen zu?",
+     "inhalte": "Erfolgserfahrungen, Umgang mit Rückschlägen, Selbstakzeptanz.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.7",
+     "titel": "Blockaden und hinderliche Muster",
+     "leitfrage": "Was hält mich zurück oder noch am bisherigen Platz fest?",
+     "kernfunktion": "Veränderungshemmnisse erkennen, ihre Funktion verstehen und Handlungsspielraum erweitern.",
+     "ergebnis": "Welche inneren Muster behindern mich bei Verkauf und Sichtbarkeit?",
+     "inhalte": "Überzeugungen, Vermeidungsverhalten, hilfreiche Schutzfunktion.",
+     "bausteine": []
+    },
+    {
+     "nr": "1.8",
+     "titel": "Selbstführung und Verantwortung",
+     "leitfrage": "Was nehme ich selbst in die Hand?",
+     "kernfunktion": "Den beeinflussbaren Handlungsspielraum, persönliche Grenzen und grundsätzliche Selbststeuerung klären.",
+     "ergebnis": "Welche Verantwortung und Grenzen übernehme ich in meinem Vertriebsverhalten?",
+     "inhalte": "Einflussbereich, persönliche Grenzen, Verantwortung und Hilfe organisieren.",
+     "bausteine": []
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "Kompass",
+   "begriff": "Ziele & Ausrichtung",
+   "leitfrage": "Wohin will ich?",
+   "triade": "Ziele · Fokus · Kurs",
+   "leitsatz": "Wer keinen Kurs setzt, wird von jedem Wind gelenkt.",
+   "arbeitsergebnis": "Unternehmens-Kursbild mit Mission, Zielkundenwahl, Strategie und messbaren Meilensteinen. Übergabe zur Marktprüfung.",
+   "beispiel": "Eine Beratung mit zehn Leistungen wählt für die nächsten zwölf Monate eine Kundengruppe, beschreibt deren wichtigsten Engpass und legt einen wirtschaftlichen Zielwert fest.",
+   "ratgeberfigur": "Konrad · Steuermann und Kursberater",
+   "tier": "Nele · Zugvogel",
+   "unterthemen": [
+    {
+     "nr": "2.1",
+     "titel": "Mission",
+     "leitfrage": "Wofür existiert mein Unternehmen und welchen Beitrag will es leisten?",
+     "kernfunktion": "Verdichtet Sinn, Auftrag und Daseinsberechtigung.",
+     "ergebnis": "Prägnante Mission als Entscheidungsfilter.",
+     "inhalte": "Unternehmenszweck; relevante Probleme; beabsichtigter Kundennutzen; Beitrag; Anspruch an Wirkung; handlungsleitender Auftrag; klare Nicht-Aufgaben.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.2",
+     "titel": "Erfolgsbild",
+     "leitfrage": "Woran erkenne ich persönlich und wirtschaftlich, dass die Reise gelungen ist?",
+     "kernfunktion": "Verbindet Lebensqualität, Wirkung, Kundenwert und wirtschaftlichen Erfolg.",
+     "ergebnis": "Mehrdimensionales persönliches Erfolgsbild.",
+     "inhalte": "Gewinn und Einkommen; Stabilität; Freiheit und Zeit; Freude und Sinn; Kundenwirkung; Beziehungen; Reputation; Wachstum oder bewusste Größe; gesellschaftlicher Beitrag.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.3",
+     "titel": "Vision",
+     "leitfrage": "Welches attraktive Zukunftsbild zieht mich, mein Team und passende Kunden an?",
+     "kernfunktion": "Schafft langfristige Orientierung und emotionale Zugkraft.",
+     "ergebnis": "Konkretes, erzählbares Zukunftsbild.",
+     "inhalte": "Drei- bis Fünfjahresbild; Unternehmensgröße; Bedeutung; Kundenerlebnis; gewünschte Unternehmerrolle; Arbeitsweise; Kultur; Zukunftsszene; qualitative Meilensteine.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.4",
+     "titel": "Wunschkunden",
+     "leitfrage": "Mit welchen Kunden will und kann ich besonders wirksam, gern und wirtschaftlich arbeiten?",
+     "kernfunktion": "Wählt die strategische Wunschkundenhypothese einschließlich Ausschlusskriterien.",
+     "ergebnis": "Wunschkundenbild plus Anti-Wunschkunden-Kriterien.",
+     "inhalte": "Kundengruppen; gemeinsame Merkmale; Aufgaben und Probleme als Hypothese; Nutzenpotenzial; persönliche Passung; wirtschaftliche Attraktivität als Annahme; bevorzugte Zusammenarbeit; Nicht-Kunden.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.5",
+     "titel": "Geschäftsmodell",
+     "leitfrage": "Wie soll mein Unternehmen grundsätzlich Wert schaffen, liefern und verdienen?",
+     "kernfunktion": "Entscheidet die gewünschte Logik von Leistung, Erlös, Ressourcen und Kundennutzen.",
+     "ergebnis": "Gewählte Geschäftsmodellhypothese.",
+     "inhalte": "Wertversprechen; Leistungsfelder; Leistungserbringung; Erlösmodelle; Kosten- und Ertragslogik; Standardisierung; Skalierbarkeit oder bewusste Begrenzung; Partner; notwendige Schlüsselressourcen auf Soll-Ebene.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.6",
+     "titel": "Strategie",
+     "leitfrage": "Welche übergeordneten Entscheidungen bringen mich von heute zum gewünschten Erfolgsbild?",
+     "kernfunktion": "Wählt Spielfeld, Prioritäten, Verzicht und zentrale Hebel.",
+     "ergebnis": "Klarer strategischer Kurs mit bewussten Nicht-Zielen.",
+     "inhalte": "Strategische Optionen; Spielfeld; gewünschte Position; Differenzierungsbasis; Schwerpunkt; Prioritäten; Szenarien; Entscheidungskriterien; Leitplanken; bewusster Verzicht.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.7",
+     "titel": "Zielstruktur",
+     "leitfrage": "Wie ordne ich langfristige, mittelfristige und kurzfristige Ziele widerspruchsfrei?",
+     "kernfunktion": "Verbindet Vision, Strategie, Ergebnis-, Prozess- und Lernziele.",
+     "ergebnis": "Konsistente Zielarchitektur.",
+     "inhalte": "Unternehmensgröße; Unternehmerrolle; Team und externe Partner; Verantwortlichkeiten; Kernkompetenzen; Prozesse und Systeme; Entscheidungswege; physischer oder digitaler Standort; Arbeits- und Führungskultur.",
+     "bausteine": []
+    },
+    {
+     "nr": "2.8",
+     "titel": "Ziele",
+     "leitfrage": "Welche konkreten Ergebnisse will ich bis wann erreichen?",
+     "kernfunktion": "Formuliert priorisierte, realistische und überprüfbare Ziele.",
+     "ergebnis": "Verbindlicher Zielkatalog mit Zeithorizont und Maßstab.",
+     "inhalte": "Ein-, Drei- und Fünfjahresziele; wirtschaftliche Zielgrößen; Kunden- und Wirkungsziele; Strukturziele; persönliche Unternehmerziele; strategische Meilensteine; Validierungsziele für zentrale Annahmen.",
+     "bausteine": []
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "name": "Sextant",
+   "begriff": "Standort & Engpass",
+   "leitfrage": "Wo stehe ich gerade?",
+   "triade": "Zielkunde · Angebot · Positionierung",
+   "leitsatz": "Positionierung heißt: klarer werden, nicht lauter.",
+   "arbeitsergebnis": "Marktgestütztes Positionsprofil, tragfähiges Angebotsportfolio, Preislogik und Differenzierung.",
+   "beispiel": "Eine Firma vergleicht fünf gewonnene und fünf verlorene Angebote. Sie trennt vermutete Kaufgründe von Aussagen der Kunden und schärft ihr Leistungsbild.",
+   "ratgeberfigur": "Severin · Hochseenavigator",
+   "tier": "Oskar · Oktopus",
+   "unterthemen": [
+    {
+     "nr": "3.1",
+     "titel": "Ist-Stand",
+     "leitfrage": "Wie sieht die belegte Ausgangslage meines Unternehmens heute aus?",
+     "kernfunktion": "Erfasst Zahlen, Kapazitäten, Engpässe, Kundenstruktur und Leistungsfähigkeit.",
+     "ergebnis": "Evidenzbasiertes Unternehmens- und Ausgangsprofil.",
+     "bausteine": [
+      {
+       "nr": "3.1.1",
+       "titel": "Stichtag und Datenbasis",
+       "kern": "Standortbestimmung auf einen klaren Zeitpunkt beziehen und Zahlen, Beobachtungen, Kundenfeedback sowie Annahmen getrennt kennzeichnen."
+      },
+      {
+       "nr": "3.1.2",
+       "titel": "Geschäftsmodellrealität",
+       "kern": "Prüfen, womit das Unternehmen heute tatsächlich Wert schafft, liefert und Geld verdient – unabhängig vom gewünschten Zukunftsbild."
+      },
+      {
+       "nr": "3.1.3",
+       "titel": "Kunden- und Umsatzmix",
+       "kern": "Kundengruppen, Erlösquellen, Abhängigkeiten, Wiederkäufe und unprofitable Bindungen als Ausgangslage sichtbar machen."
+      },
+      {
+       "nr": "3.1.4",
+       "titel": "Angebots- und Auftragslage",
+       "kern": "Aktive, selten verkaufte, stark nachgefragte und veraltete Angebote sowie gegenwärtigen Auftragsbestand erfassen."
+      },
+      {
+       "nr": "3.1.5",
+       "titel": "Ressourcen und Lieferfähigkeit",
+       "kern": "Kapazität, Kompetenzen, Partner, Systeme, Zeit, Budget und Qualitätsgrenzen für reale Leistungserbringung prüfen."
+      },
+      {
+       "nr": "3.1.6",
+       "titel": "Marktfeedback und Resonanz",
+       "kern": "Anfragen, Kaufgründe, Absagen, Beschwerden, Empfehlungen und wiederkehrende Kundenfragen als externe Standortsignale auswerten."
+      },
+      {
+       "nr": "3.1.7",
+       "titel": "Systeme und Marktdokumente",
+       "kern": "Vorhandene Angebotsübersichten, Preislisten, Website, Referenzen, Präsentationen, CRM, Corporate Design und Verkaufsunterlagen inventarisieren."
+      },
+      {
+       "nr": "3.1.8",
+       "titel": "Standorturteil und Kernengpass",
+       "kern": "Die wichtigsten Abweichungen zwischen gewünschtem Kurs und belegbarer Realität verdichten und den gegenwärtigen Hauptengpass benennen."
+      }
+     ]
+    },
+    {
+     "nr": "3.2",
+     "titel": "Angebotsportfolio",
+     "leitfrage": "Welche Leistungen bilden eine klare, kaufbare und entwicklungsfähige Angebotswelt?",
+     "kernfunktion": "Ordnet Einstiegs-, Kern-, Folge- und Premiumangebote sowie ihren Wertzusammenhang.",
+     "ergebnis": "Angebotskarte und Produkt-/ Leistungsfunnel.",
+     "bausteine": [
+      {
+       "nr": "3.2.1",
+       "titel": "Angebotsinventar",
+       "kern": "Alle Produkte, Dienstleistungen, Pakete, Formate, Laufzeiten und Zusatzleistungen mit Status, Zielgruppe und Ergebnis erfassen."
+      },
+      {
+       "nr": "3.2.2",
+       "titel": "Problem- und Zielgruppenpassung",
+       "kern": "Jedes Angebot einem klaren Wunschkundensegment, Anlass, Engpass und angestrebten Ergebnis zuordnen."
+      },
+      {
+       "nr": "3.2.3",
+       "titel": "Einstiegsangebote",
+       "kern": "Kostenlose oder niedrigschwellige Angebote definieren, die einen echten ersten Wert liefern und eine passende nächste Entscheidung ermöglichen."
+      },
+      {
+       "nr": "3.2.4",
+       "titel": "Kernangebote",
+       "kern": "Die zentralen Leistungen bestimmen, mit denen der wichtigste Kundennutzen und der wirtschaftliche Schwerpunkt erzeugt werden."
+      },
+      {
+       "nr": "3.2.5",
+       "titel": "Premium- und Individualangebote",
+       "kern": "Vertiefende, beschleunigende oder individuelle Leistungen mit klarer Mehrwert- und Kapazitätslogik gestalten."
+      },
+      {
+       "nr": "3.2.6",
+       "titel": "Folge- und Kontinuitätsangebote",
+       "kern": "Weiterführung, Wartung, Begleitung, Wiederkauf, Mitgliedschaft, Cross-Selling oder nächste Entwicklungsstufen aus realem Bedarf ableiten."
+      },
+      {
+       "nr": "3.2.7",
+       "titel": "Angebotsfunnel und Werttreppe",
+       "kern": "Einstieg, Kern, Premium und Folge zu einem verständlichen Kundenweg verbinden, ohne jeden Kunden künstlich durch dieselbe Leiter zu zwingen."
+      },
+      {
+       "nr": "3.2.8",
+       "titel": "Portfoliobereinigung und Entscheidung",
+       "kern": "Angebote beibehalten, bündeln, schärfen, testen, neu bepreisen, ergänzen oder beenden und die Folgen für Kapazität und Positionierung dokumentieren."
+      }
+     ]
+    },
+    {
+     "nr": "3.3",
+     "titel": "Nutzen und Ergebnis",
+     "leitfrage": "Welches überprüfbare Ergebnis erzeugt jedes Angebot für den Kunden?",
+     "kernfunktion": "Trennt Merkmale, Leistung, Nutzen, Wirkung und Ergebnisversprechen.",
+     "ergebnis": "Belegte Nutzen- und Ergebniskette je Angebot.",
+     "bausteine": [
+      {
+       "nr": "3.3.1",
+       "titel": "Kundenausgangslage",
+       "kern": "Konkrete Situation, Aufgabe, Engpass, bisherigen Lösungsweg und relevante Folgen aus Kundensicht beschreiben."
+      },
+      {
+       "nr": "3.3.2",
+       "titel": "Gewünschtes Ergebnis",
+       "kern": "Beobachtbare Veränderung, Erfolgskriterien und realistischen Zeithorizont der Leistung klären."
+      },
+      {
+       "nr": "3.3.3",
+       "titel": "Funktionaler Nutzen",
+       "kern": "Zeitgewinn, Qualität, Sicherheit, Leistung, Einfachheit, Kostenwirkung oder Risikoreduktion konkret benennen."
+      },
+      {
+       "nr": "3.3.4",
+       "titel": "Emotionaler und sozialer Nutzen",
+       "kern": "Entlastung, Zuversicht, Anerkennung, Zugehörigkeit, Kontrolle oder Identitätswirkung prüfen, ohne Gefühle zu versprechen."
+      },
+      {
+       "nr": "3.3.5",
+       "titel": "Wirkmechanismus und Eigenbeitrag",
+       "kern": "Erklären, wodurch die Leistung wirkt, welche Voraussetzungen gelten und welchen Beitrag Kunde oder Partner leisten müssen."
+      },
+      {
+       "nr": "3.3.6",
+       "titel": "Belege und Wertnachweise",
+       "kern": "Referenzen, Fälle, Daten, Demonstrationen, Zertifikate, Prototypen und nachvollziehbare Erfahrungen nach Aussagekraft ordnen."
+      },
+      {
+       "nr": "3.3.7",
+       "titel": "Aufwand, Risiko und Nebenwirkung",
+       "kern": "Geld, Zeit, Energie, Veränderungsaufwand, Unsicherheit und mögliche Nachteile aus Kundensicht transparent berücksichtigen."
+      },
+      {
+       "nr": "3.3.8",
+       "titel": "Ergebnisversprechen und Grenze",
+       "kern": "Ein konkretes, relevantes und glaubwürdiges Leistungsversprechen formulieren, das Beitrag und Grenzen offenlegt und keine Erfolgsgarantie erfindet."
+      }
+     ]
+    },
+    {
+     "nr": "3.4",
+     "titel": "Preis und Wirtschaftlichkeit",
+     "leitfrage": "Sind Preis, Marge, Kapazität und Kundenwert wirtschaftlich tragfähig?",
+     "kernfunktion": "Prüft Preissystem, Kosten, Deckungsbeitrag, Zahlungslogik und Lieferfähigkeit.",
+     "ergebnis": "Preis- und Wirtschaftlichkeitsmodell mit Kapazitätsgrenzen.",
+     "bausteine": [
+      {
+       "nr": "3.4.1",
+       "titel": "Kosten- und Kapazitätsuntergrenze",
+       "kern": "Direkte und indirekte Kosten, Zeitbedarf, Lieferkapazität, Risiko und Mindestmarge als Preisuntergrenze verstehen."
+      },
+      {
+       "nr": "3.4.2",
+       "titel": "Wert und Zahlungsbereitschaft",
+       "kern": "Kundennutzen, Alternativkosten, Budgetlogik, Investitionsbereitschaft und Preiswahrnehmung im Segment prüfen."
+      },
+      {
+       "nr": "3.4.3",
+       "titel": "Preisstrategie",
+       "kern": "Premium-, Markt-, Penetrations-, Paket-, Nutzungs-, Abonnement- oder individuelle Preislogik bewusst zur Positionierung wählen."
+      },
+      {
+       "nr": "3.4.4",
+       "titel": "Pakete und Wahlarchitektur",
+       "kern": "Leistungsstufen, Optionen und Vergleichbarkeit so gestalten, dass Unterschiede verständlich und Entscheidungen fair möglich werden."
+      },
+      {
+       "nr": "3.4.5",
+       "titel": "Preisliste und Transparenz",
+       "kern": "Verbindliche Preise, Ab-Preise, Kalkulationsregeln oder Angebotslogiken intern eindeutig und extern angemessen transparent dokumentieren."
+      },
+      {
+       "nr": "3.4.6",
+       "titel": "Konditionen und Preisdisziplin",
+       "kern": "Zahlungsziele, Raten, Laufzeiten, Rabatte, Boni, Storno, Anpassungen und Verhandlungsspielräume vorab festlegen."
+      },
+      {
+       "nr": "3.4.7",
+       "titel": "Zielumsatz rückwärts rechnen",
+       "kern": "Umsatzziel aus dem KOMPASS auf Preis- und Angebotsmix, benötigte Verkäufe, Kapazität und plausible Funnelannahmen zurückrechnen."
+      },
+      {
+       "nr": "3.4.8",
+       "titel": "Soll-Plausibilität und Entscheidung",
+       "kern": "Prüfen, ob Preis, Absatzmenge, Lieferfähigkeit und Marktbereitschaft zusammenpassen und welche Annahme zuerst getestet werden muss."
+      }
+     ]
+    },
+    {
+     "nr": "3.5",
+     "titel": "Marktbedarf",
+     "leitfrage": "Gibt es im gewählten Segment ausreichend belegten Bedarf und Nachfragepotenzial?",
+     "kernfunktion": "Prüft Marktgröße, Veränderungsdruck, Trends, Zahlungsfähigkeit und Investitionssignale.",
+     "ergebnis": "Marktbedarfs- und Nachfrageevidenz.",
+     "bausteine": [
+      {
+       "nr": "3.5.1",
+       "titel": "Wunschkundensegment validieren",
+       "kern": "Die im KOMPASS gewählte Zielgruppe anhand realer Fälle, Merkmale, Erreichbarkeit und wirtschaftlicher Passung überprüfen."
+      },
+      {
+       "nr": "3.5.2",
+       "titel": "Problemintensität und Häufigkeit",
+       "kern": "Ermitteln, wie relevant, häufig, teuer, riskant oder emotional bedeutsam der Engpass im Segment tatsächlich ist."
+      },
+      {
+       "nr": "3.5.3",
+       "titel": "Kaufanlass und Timing",
+       "kern": "Ereignisse, Fristen, Veränderungen und Situationen erkennen, in denen aus allgemeinem Interesse konkrete Handlungsbereitschaft wird."
+      },
+      {
+       "nr": "3.5.4",
+       "titel": "Veränderungs- und Investitionsbereitschaft",
+       "kern": "Prüfen, ob Wunsch, Priorität sowie Einsatz von Geld, Zeit, Energie und internen Ressourcen realistisch zusammenkommen."
+      },
+      {
+       "nr": "3.5.5",
+       "titel": "Marktgröße und Erreichbarkeit",
+       "kern": "Anzahl passender Kunden, regionale oder digitale Zugänglichkeit, Konzentration und realistisch erreichbaren Anteil abschätzen."
+      },
+      {
+       "nr": "3.5.6",
+       "titel": "Trends und Rahmenbedingungen",
+       "kern": "Technologische, wirtschaftliche, gesellschaftliche, ökologische, politische und rechtliche Veränderungen als Chance oder Risiko beobachten."
+      },
+      {
+       "nr": "3.5.7",
+       "titel": "Nachfragesignale und Tests",
+       "kern": "Suchverhalten, Anfragen, Interviews, Vorverkäufe, Pilotangebote, Reaktionen und tatsächliche Käufe als unterschiedlich starke Evidenz nutzen."
+      },
+      {
+       "nr": "3.5.8",
+       "titel": "Marktattraktivitätsurteil",
+       "kern": "Bedarf, Zahlungsbereitschaft, Wachstum, Erreichbarkeit, Wettbewerb, Risiko und eigene Lieferfähigkeit zu einem begründeten Go, Test, Fokuswechsel oder Nein verdichten."
+      }
+     ]
+    },
+    {
+     "nr": "3.6",
+     "titel": "Wettbewerb und Alternativen",
+     "leitfrage": "Welche direkten, indirekten und völlig anderen Lösungen konkurrieren um die Kundenentscheidung?",
+     "kernfunktion": "Analysiert Mitbewerber, Substitute, Eigenleistung, Verschieben und Nichtstun.",
+     "ergebnis": "Wettbewerbs- und Substitutionskarte.",
+     "bausteine": [
+      {
+       "nr": "3.6.1",
+       "titel": "Direkte Mitbewerber",
+       "kern": "Anbieter erfassen, die für denselben Wunschkunden ein sehr ähnliches Ergebnis mit vergleichbarer Leistung anstreben."
+      },
+      {
+       "nr": "3.6.2",
+       "titel": "Indirekte Mitbewerber",
+       "kern": "Andere Kategorien und Geschäftsmodelle erfassen, die denselben Bedarf mit einem abweichenden Leistungsweg bearbeiten."
+      },
+      {
+       "nr": "3.6.3",
+       "titel": "Substitute und Ersatzlösungen",
+       "kern": "Völlig andere Produkte, Technologien oder Verhaltensweisen prüfen, die den Kundennutzen ersetzen können – wie Margarine statt Butter."
+      },
+      {
+       "nr": "3.6.4",
+       "titel": "Selbermachen, intern lösen oder nichts tun",
+       "kern": "Eigenleistung, interne Mitarbeitende, vorhandene Werkzeuge, Aufschieben und Nicht-Kauf als reale Alternativen zum Auftrag behandeln."
+      },
+      {
+       "nr": "3.6.5",
+       "titel": "Angebote, Preise und Versprechen vergleichen",
+       "kern": "Öffentlich zugängliche Leistungsstruktur, Preislogik, Zielgruppenansprache, Belege, Zugangswege und Bedingungen systematisch gegenüberstellen."
+      },
+      {
+       "nr": "3.6.6",
+       "titel": "Stärken und Schwächen der Alternativen",
+       "kern": "Vor- und Nachteile aus Sicht des Wunschkunden sowie typische Kauf- und Ablehnungsgründe belegen, statt Konkurrenten reflexhaft abzuwerten."
+      },
+      {
+       "nr": "3.6.7",
+       "titel": "Marktkräfte und Eintrittsrisiken",
+       "kern": "Neue Anbieter, Verhandlungsmacht von Kunden und Lieferanten, Zugangsbarrieren, Plattformen, KI und technologische Verschiebungen beobachten."
+      },
+      {
+       "nr": "3.6.8",
+       "titel": "Wettbewerbs- und Substitutionskarte",
+       "kern": "Relevante Alternativen nach Ergebnis, Preis, Bequemlichkeit, Risiko, Vertrauen und Wechselaufwand kartieren und strategische Folgen ableiten."
+      }
+     ]
+    },
+    {
+     "nr": "3.7",
+     "titel": "Differenzierung",
+     "leitfrage": "Was kann das Unternehmen für Wunschkunden relevant besser, anders oder glaubwürdiger leisten?",
+     "kernfunktion": "Verdichtet relative Stärken, Belege und schwer kopierbare Vorteile.",
+     "ergebnis": "Belegtes Differenzierungsprofil.",
+     "bausteine": [
+      {
+       "nr": "3.7.1",
+       "titel": "Eigene Stärken und Fähigkeiten",
+       "kern": "Kompetenzen, Erfahrung, Beziehungen, Prozesse, Technologie, Geschwindigkeit, Nähe und besondere Ressourcen aus ANKER und Unternehmensrealität bündeln."
+      },
+      {
+       "nr": "3.7.2",
+       "titel": "Eigene Schwächen und Lücken",
+       "kern": "Begrenzungen, fehlende Belege, Abhängigkeiten, Qualitätsrisiken, Kapazitäts- und Kompetenzlücken ohne Selbstabwertung benennen."
+      },
+      {
+       "nr": "3.7.3",
+       "titel": "Marktchancen",
+       "kern": "Ungedeckte Bedürfnisse, unzufriedene Segmente, neue Technologien, Partnerschaften, regionale Nischen und veränderte Erwartungen priorisieren."
+      },
+      {
+       "nr": "3.7.4",
+       "titel": "Marktrisiken",
+       "kern": "Substitute, Preisdruck, neue Regeln, Abhängigkeiten, sinkende Zahlungsbereitschaft und strukturelle Verschiebungen bewerten."
+      },
+      {
+       "nr": "3.7.5",
+       "titel": "Relatives Stärkenprofil",
+       "kern": "Eigene Leistung und wichtigste Alternativen anhand weniger kundenrelevanter Kriterien mit Evidenz statt Eigenlob vergleichen."
+      },
+      {
+       "nr": "3.7.6",
+       "titel": "Gleichwertigkeit und Unterschied",
+       "kern": "Notwendige Branchenstandards beziehungsweise Points of Parity von echten kundenrelevanten Unterschieden beziehungsweise Points of Difference trennen."
+      },
+      {
+       "nr": "3.7.7",
+       "titel": "Beweisbarkeit und Verteidigungsfähigkeit",
+       "kern": "Prüfen, ob Vorteile sichtbar, nachweisbar, lieferbar, schwer kopierbar oder durch Marke, Daten, Beziehungen, Prozesse und Lernen ausbaubar sind."
+      },
+      {
+       "nr": "3.7.8",
+       "titel": "TOWS-Entscheidung und Fokus",
+       "kern": "Stärken mit Chancen nutzen, Schwächen gezielt schließen, Risiken begrenzen und bewusst festlegen, worin das Unternehmen nicht konkurrieren will."
+      }
+     ]
+    },
+    {
+     "nr": "3.8",
+     "titel": "Positionierung",
+     "leitfrage": "Welchen klaren Platz soll das Unternehmen für welche Kunden in welchem Bezugsrahmen besetzen?",
+     "kernfunktion": "Verbindet Zielgruppe, Problemfeld, Nutzen, Unterschied und Beleg zu einer Marktposition.",
+     "ergebnis": "Validiertes Positionierungsstatement und strategisches CD-Briefing.",
+     "bausteine": [
+      {
+       "nr": "3.8.1",
+       "titel": "Bezugsrahmen und Kategorie",
+       "kern": "Klären, in welcher verständlichen Marktkategorie der Wunschkunde das Angebot einordnet und mit welchen Alternativen er es vergleicht."
+      },
+      {
+       "nr": "3.8.2",
+       "titel": "Wunschkunde und Situation",
+       "kern": "Das priorisierte Segment sowie den konkreten Anlass oder Kontext benennen, für den die Position gelten soll."
+      },
+      {
+       "nr": "3.8.3",
+       "titel": "Problem- und Ergebnisfokus",
+       "kern": "Die wichtigste relevante Ausgangslage und angestrebte Veränderung verdichten, ohne alle Leistungen gleichzeitig zu versprechen."
+      },
+      {
+       "nr": "3.8.4",
+       "titel": "Wertversprechen",
+       "kern": "Den entscheidenden Kundennutzen verständlich, konkret und anschlussfähig an reale Entscheidungskriterien formulieren."
+      },
+      {
+       "nr": "3.8.5",
+       "titel": "Mechanismus und Unterschied",
+       "kern": "Zeigen, wodurch die Veränderung entsteht und warum dieser Weg im relevanten Kontext passender als Alternativen ist."
+      },
+      {
+       "nr": "3.8.6",
+       "titel": "Beweis und Glaubwürdigkeit",
+       "kern": "Die stärksten Nachweise, Erfahrungen, Referenzen, Garantien im zulässigen Rahmen und sichtbaren Vertrauenssignale auswählen."
+      },
+      {
+       "nr": "3.8.7",
+       "titel": "Überprüfbarer Positionssatz",
+       "kern": "Formulieren: Wir helfen [Wunschkunde] in [Situation], [relevante Veränderung] zu erreichen, indem [Mechanismus] – anders als [Alternative], belegt durch [Beweis]."
+      },
+      {
+       "nr": "3.8.8",
+       "titel": "Konsistenz- und Belastungstest",
+       "kern": "Position gegen Portfolio, Preis, Marktbedarf, Wettbewerb, Lieferfähigkeit, Erscheinungsbild und reale Kundenreaktionen prüfen und bei Widerspruch schärfen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "name": "Segel",
+   "begriff": "Fokus & Umsetzung",
+   "leitfrage": "Wie komme ich ins Handeln?",
+   "triade": "Zeit · Entscheidung · Umsetzung",
+   "leitsatz": "Ohne gesetztes Segel bleibt selbst guter Wind ungenutzt.",
+   "arbeitsergebnis": "Terminierter Umsetzungsplan, geschützte Zeit, wiederholbare Routinen und Regeln für Gegenwind.",
+   "beispiel": "Zwei feste Gesprächsblöcke pro Woche erhalten Zeit, Zuständigkeit und eine Ausweichregel für volle Tage. Im Logbuch wird sichtbar, ob die Routine trägt.",
+   "ratgeberfigur": "Mats · Segelmacher und Rigger",
+   "tier": "Alba · Albatros",
+   "unterthemen": [
+    {
+     "nr": "4.1",
+     "titel": "Energie",
+     "leitfrage": "Wie stelle ich die körperliche, mentale und emotionale Energie für konsequentes Handeln bereit?",
+     "kernfunktion": "Steuert Leistungsfähigkeit, Belastung und Erholung im Arbeitsalltag.",
+     "ergebnis": "Persönlicher Energie- und Belastungsplan.",
+     "bausteine": [
+      {
+       "nr": "4.1.1",
+       "titel": "Energiequellen erkennen",
+       "kern": "Menschen, Aufgaben, Orte, Zeiten und Bedingungen erfassen, die Kraft, Zuversicht und Handlungsbereitschaft zuverlässig erhöhen."
+      },
+      {
+       "nr": "4.1.2",
+       "titel": "Energieräuber erkennen",
+       "kern": "Tätigkeiten, Beziehungen, Unterbrechungen, Unklarheiten und Gewohnheiten benennen, die unverhältnismäßig viel Kraft binden."
+      },
+      {
+       "nr": "4.1.3",
+       "titel": "Leistungskurve verstehen",
+       "kern": "Persönliche Hoch-, Normal- und Tiefphasen im Tages- und Wochenverlauf beobachten und Aufgaben passend zuordnen."
+      },
+      {
+       "nr": "4.1.4",
+       "titel": "Belastungssignale wahrnehmen",
+       "kern": "Körperliche, emotionale, gedankliche und verhaltensbezogene Warnsignale früh erkennen, ohne daraus eine medizinische Diagnose abzuleiten."
+      },
+      {
+       "nr": "4.1.5",
+       "titel": "Belastungsprofil erstellen",
+       "kern": "Belastungen nach Quelle, Intensität, Häufigkeit, Beeinflussbarkeit und Auswirkung auf die Umsetzung strukturiert erfassen."
+      },
+      {
+       "nr": "4.1.6",
+       "titel": "Zukunftsbild je Belastung",
+       "kern": "Für jede wesentliche Belastung einen konkret beobachtbaren besseren Zustand und einen realistischen Zielkorridor formulieren."
+      },
+      {
+       "nr": "4.1.7",
+       "titel": "Entlastung entscheiden",
+       "kern": "Belastung beseitigen, reduzieren, teilen, anders organisieren, akzeptieren oder professionelle Unterstützung hinzuziehen."
+      },
+      {
+       "nr": "4.1.8",
+       "titel": "Regeneration und Grenzen",
+       "kern": "Pausen, Schlaf, Bewegung, Erholung, Übergänge und klare Grenzen als Leistungsbedingung planen – nicht als Belohnung nach Überlastung."
+      }
+     ]
+    },
+    {
+     "nr": "4.2",
+     "titel": "Entscheidungskraft",
+     "leitfrage": "Wie treffe und schließe ich operative Entscheidungen zügig und verantwortungsvoll?",
+     "kernfunktion": "Reduziert offene Schleifen, Aufschub und Entscheidungsstau.",
+     "ergebnis": "Entscheidungsroutine für den Alltag.",
+     "bausteine": [
+      {
+       "nr": "4.2.1",
+       "titel": "Offene Entscheidungen sammeln",
+       "kern": "Ungeklärte Wahlfragen, schwebende Zusagen und wiederkehrende innere Debatten sichtbar machen, bevor sie weiter Aufmerksamkeit binden."
+      },
+      {
+       "nr": "4.2.2",
+       "titel": "Entscheidungsbedarf klären",
+       "kern": "Bestimmen, was jetzt entschieden werden muss, was vorbereitet werden darf und was bewusst noch keine Entscheidung benötigt."
+      },
+      {
+       "nr": "4.2.3",
+       "titel": "Kriterien und Informationsniveau",
+       "kern": "Zielbezug, Werte, Risiken, Ressourcen und ausreichende Informationen festlegen, ohne vollständige Sicherheit vorzutäuschen."
+      },
+      {
+       "nr": "4.2.4",
+       "titel": "Optionen begrenzen",
+       "kern": "Ausufernde Alternativen auf wenige tragfähige Wege reduzieren und echte Muss-, Soll- und Kann-Kriterien unterscheiden."
+      },
+      {
+       "nr": "4.2.5",
+       "titel": "Aufschieben und Perfektionismus",
+       "kern": "Erkennen, ob fehlende Klarheit, Angst, Überforderung oder überhöhte Qualitätsansprüche die Entscheidung verdeckt blockieren."
+      },
+      {
+       "nr": "4.2.6",
+       "titel": "Verbindlich entscheiden",
+       "kern": "Eine klare Wahl treffen, Annahmen dokumentieren und die Bedingungen benennen, unter denen sie später überprüft wird."
+      },
+      {
+       "nr": "4.2.7",
+       "titel": "72-Stunden-Start",
+       "kern": "Die Entscheidung in eine kleinste sichtbare Handlung übersetzen, die innerhalb von 72 Stunden begonnen oder abgeschlossen wird."
+      },
+      {
+       "nr": "4.2.8",
+       "titel": "Abschließen, stoppen, delegieren",
+       "kern": "Offene Schleifen durch Tun, bewusstes Nein, Übergabe oder dokumentierte Wiedervorlage beenden."
+      }
+     ]
+    },
+    {
+     "nr": "4.3",
+     "titel": "Fokus",
+     "leitfrage": "Was ist jetzt der wirksamste operative Hebel und was lasse ich bewusst weg?",
+     "kernfunktion": "Priorisiert Aufgaben, Engpässe und Blockzeiten nach Wirkung.",
+     "ergebnis": "Fokusliste und nächster operativer Engpass.",
+     "bausteine": [
+      {
+       "nr": "4.3.1",
+       "titel": "Zielbezug herstellen",
+       "kern": "Jede relevante Aufgabe mit dem Unternehmens-Kursbild aus dem KOMPASS und der geprüften Realität aus dem SEXTANT verbinden."
+      },
+      {
+       "nr": "4.3.2",
+       "titel": "Effektivität vor Effizienz",
+       "kern": "Zuerst die richtige Handlung wählen und erst danach prüfen, wie sie schneller, einfacher oder günstiger ausgeführt werden kann."
+      },
+      {
+       "nr": "4.3.3",
+       "titel": "Wirksamsten Engpass wählen",
+       "kern": "Die Stelle identifizieren, deren Bearbeitung den größten Fortschritt ermöglicht oder die stärkste Blockade löst."
+      },
+      {
+       "nr": "4.3.4",
+       "titel": "Tages- und Wochenpriorität",
+       "kern": "Eine vorrangige Ergebnisbewegung für Tag und Woche festlegen und nachrangige Wünsche sichtbar begrenzen."
+      },
+      {
+       "nr": "4.3.5",
+       "titel": "Konzentrationsblöcke schützen",
+       "kern": "Unterbrechungsarme Arbeitsphasen mit eindeutigem Ergebnis, Start, Ende und benötigtem Material vorbereiten."
+      },
+      {
+       "nr": "4.3.6",
+       "titel": "Ablenkung und Aufgabenwechsel",
+       "kern": "Benachrichtigungen, spontane Anforderungen, eigene Impulse und unnötige Wechsel erkennen und aktiv reduzieren."
+      },
+      {
+       "nr": "4.3.7",
+       "titel": "Stoppliste und Grenzen",
+       "kern": "Aufgaben, Projekte, Termine und Informationsquellen benennen, die nicht, nicht jetzt oder nicht selbst bearbeitet werden."
+      },
+      {
+       "nr": "4.3.8",
+       "titel": "Begonnenes fertigstellen",
+       "kern": "Arbeitsstände in überprüfbare Ergebnisse überführen und Definitionen für fertig, gut genug und Übergabe festlegen."
+      }
+     ]
+    },
+    {
+     "nr": "4.4",
+     "titel": "Zeit",
+     "leitfrage": "Wie übersetze ich Ziele in realistische Tages-, Wochen-, Monats- und Jahreszeit?",
+     "kernfunktion": "Plant Blockzeiten, Puffer und Prioritäten für effektives und effizientes Handeln.",
+     "ergebnis": "Idealwoche und belastbare Zeitarchitektur.",
+     "bausteine": [
+      {
+       "nr": "4.4.1",
+       "titel": "Zeitrealität erfassen",
+       "kern": "Den tatsächlichen Zeitverbrauch beobachten und verfügbare Umsetzungszeit von Wunschkalender, Reaktionszeit und unsichtbarer Arbeit unterscheiden."
+      },
+      {
+       "nr": "4.4.2",
+       "titel": "Ideales Jahr gestalten",
+       "kern": "Strategie-, Umsetzungs-, Lern-, Erholungs- und Saisonzeiten als realistischen Jahresrhythmus statt als lückenlose Höchstleistung planen."
+      },
+      {
+       "nr": "4.4.3",
+       "titel": "Idealen Monat gestalten",
+       "kern": "Schwerpunkte, Meilensteine, Kapazitätsgrenzen, Routinen und Reviewtermine für einen steuerbaren Monat festlegen."
+      },
+      {
+       "nr": "4.4.4",
+       "titel": "Ideale Woche gestalten",
+       "kern": "Fünf Handlungstage und zwei Strategie-, Lern- oder Regenerationstage als Grundrhythmus an die Realität des Unternehmens anpassen."
+      },
+      {
+       "nr": "4.4.5",
+       "titel": "Idealen Tag gestalten",
+       "kern": "Leistungsphasen, Kernaufgabe, Kommunikation, Administration, Pausen und Abschluss so ordnen, dass der Tag tatsächlich lebbar bleibt."
+      },
+      {
+       "nr": "4.4.6",
+       "titel": "Blockzeitplanung",
+       "kern": "Mindestens fünf geschützte Umsetzungsblöcke je Woche – von 30 Minuten bis zu größeren Einheiten – verbindlich im Kalender verankern."
+      },
+      {
+       "nr": "4.4.7",
+       "titel": "Puffer und Reaktionszeit",
+       "kern": "Unvorhergesehenes, Übergänge, Wege, Rückfragen und Erholung bewusst einplanen, statt jeden freien Zwischenraum zu überbuchen."
+      },
+      {
+       "nr": "4.4.8",
+       "titel": "Zeitdiebe und Kalenderbereinigung",
+       "kern": "Termine, Meetings, Mediennutzung, Suchaufwand und wiederkehrende Kleinarbeit prüfen, streichen, bündeln, verkürzen oder delegieren."
+      }
+     ]
+    },
+    {
+     "nr": "4.5",
+     "titel": "Routinen",
+     "leitfrage": "Welche wiederkehrenden Handlungen machen gute Umsetzung wahrscheinlicher?",
+     "kernfunktion": "Entwickelt Tages-, Wochen- und Monatsroutinen sowie Verhaltensanker.",
+     "ergebnis": "Routinen- und Gewohnheitsplan.",
+     "bausteine": [
+      {
+       "nr": "4.5.1",
+       "titel": "Schlüsselroutinen bestimmen",
+       "kern": "Die wenigen wiederkehrenden Verhaltensweisen wählen, die Kurs, Energie, Vertrieb und Ergebnis besonders zuverlässig unterstützen."
+      },
+      {
+       "nr": "4.5.2",
+       "titel": "Verhaltenstrigger setzen",
+       "kern": "Zeit, Ort, vorausgehende Handlung oder sichtbares Signal als eindeutigen Startauslöser einer Routine festlegen."
+      },
+      {
+       "nr": "4.5.3",
+       "titel": "Minimale Einstiegshandlung",
+       "kern": "Die Routine so klein beginnen, dass auch an schwachen Tagen eine glaubwürdige Mindestversion möglich bleibt."
+      },
+      {
+       "nr": "4.5.4",
+       "titel": "Wenn-dann-Startregeln",
+       "kern": "Konkrete Umsetzungssätze formulieren: Wenn der definierte Auslöser eintritt, dann beginne ich die vereinbarte Handlung."
+      },
+      {
+       "nr": "4.5.5",
+       "titel": "Tagesrituale",
+       "kern": "Tagesstart, Fokuscheck, kurze Zwischensteuerung und Tagesabschluss mit möglichst wenig administrativem Aufwand standardisieren."
+      },
+      {
+       "nr": "4.5.6",
+       "titel": "Wochenrhythmus 5+2",
+       "kern": "Fünf Umsetzungsimpulse und zwei Strategie-, Lern- oder Regenerationsimpulse als anpassbares Mindestgerüst etablieren."
+      },
+      {
+       "nr": "4.5.7",
+       "titel": "Checklisten, Standards und Umgebung",
+       "kern": "Arbeitsumgebung, Vorlagen, sichtbare Materialien und wiederverwendbare Standards so gestalten, dass erwünschtes Verhalten leichter wird."
+      },
+      {
+       "nr": "4.5.8",
+       "titel": "Routinen überprüfen",
+       "kern": "Regelmäßig prüfen, ob eine Routine Ergebnis und Energie noch unterstützt; beibehalten, anpassen, vereinfachen oder beenden."
+      }
+     ]
+    },
+    {
+     "nr": "4.6",
+     "titel": "Ausrüstung",
+     "leitfrage": "Welche Menschen, Systeme, Kompetenzen, KI-Werkzeuge und Hilfsmittel brauche ich für die Umsetzung?",
+     "kernfunktion": "Organisiert operative Unterstützung und macht aus Wissen funktionsfähige Umsetzung.",
+     "ergebnis": "Ausrüstungs- und Unterstützungsplan.",
+     "bausteine": [
+      {
+       "nr": "4.6.1",
+       "titel": "Ressourceninventar",
+       "kern": "Vorhandene Zeit, Geld, Wissen, Fähigkeiten, Beziehungen, Daten, Werkzeuge, Räume und Kapazitäten realistisch erfassen."
+      },
+      {
+       "nr": "4.6.2",
+       "titel": "Ressourcenlücken bestimmen",
+       "kern": "Für die nächste wirksame Handlung klären, was wirklich fehlt und was lediglich bequemer oder schöner wäre."
+      },
+      {
+       "nr": "4.6.3",
+       "titel": "Kompetenzen passend einsetzen",
+       "kern": "Eigene Stärken aus dem ANKER gezielt nutzen und Aufgaben außerhalb der Kernstärke nicht automatisch selbst behalten."
+      },
+      {
+       "nr": "4.6.4",
+       "titel": "Lernbedarf schließen",
+       "kern": "Wissen und Fähigkeiten just in time, praxisnah und mit unmittelbarer Anwendung aufbauen statt Lernen zum Aufschub zu machen."
+      },
+      {
+       "nr": "4.6.5",
+       "titel": "Unterstützung und Netzwerk",
+       "kern": "Menschen, Partner, Mentoren, Dienstleister und interne Rollen identifizieren, die Umsetzung beschleunigen oder absichern können."
+      },
+      {
+       "nr": "4.6.6",
+       "titel": "Delegation und Zusammenarbeit",
+       "kern": "Ergebnis, Qualitätsrahmen, Entscheidungsraum, Ressourcen, Rückmeldung und Termin so übergeben, dass Verantwortung nicht im Nebel verschwindet."
+      },
+      {
+       "nr": "4.6.7",
+       "titel": "Technik, Systeme und KI",
+       "kern": "Automatisierung und künstliche Intelligenz für Recherche, Struktur, Entwürfe, Routinen und Auswertung nutzen, wenn sie echten Umsetzungswert schaffen."
+      },
+      {
+       "nr": "4.6.8",
+       "titel": "Menschliche Prüfung und Verantwortung",
+       "kern": "Ergebnisse, Daten, Tonalität, Risiken und Entscheidungen kontrollieren; KI bleibt Werkzeug, nicht Verantwortungsersatz."
+      }
+     ]
+    },
+    {
+     "nr": "4.7",
+     "titel": "Verantwortung",
+     "leitfrage": "Wer übernimmt welche Aufgabe, Entscheidung und Ergebnisverantwortung?",
+     "kernfunktion": "Klärt Selbstverantwortung, Delegation, Teamrollen und Verbindlichkeit.",
+     "ergebnis": "Verantwortungs- und Übergabematrix.",
+     "bausteine": [
+      {
+       "nr": "4.7.1",
+       "titel": "Selbstverantwortung übernehmen",
+       "kern": "Den eigenen Einflussbereich nutzen, ohne äußere Bedingungen zu leugnen oder sich für Unbeeinflussbares verantwortlich zu machen."
+      },
+      {
+       "nr": "4.7.2",
+       "titel": "Ergebnis eindeutig definieren",
+       "kern": "Festlegen, welches beobachtbare Resultat entstehen soll und woran Auftraggeber, Team oder Unternehmer die Erfüllung erkennen."
+      },
+      {
+       "nr": "4.7.3",
+       "titel": "Zuständigkeit festlegen",
+       "kern": "Für jede relevante Umsetzung genau eine federführende Verantwortung bestimmen und Mitwirkende klar benennen."
+      },
+      {
+       "nr": "4.7.4",
+       "titel": "Termin und Commitment",
+       "kern": "Ergebnis, nächster Schritt und Zeitpunkt verbindlich zusagen und Zielkonflikte früh sichtbar machen."
+      },
+      {
+       "nr": "4.7.5",
+       "titel": "Fortschritt transparent machen",
+       "kern": "Arbeitsstand, Hindernisse, Entscheidungen und Abweichungen in einem einfachen Review- oder Accountability-Rhythmus offenlegen."
+      },
+      {
+       "nr": "4.7.6",
+       "titel": "Unterstützung rechtzeitig einfordern",
+       "kern": "Fragen, Ressourcenmangel und Überlastung ansprechen, bevor Termin oder Ergebnis stillschweigend gefährdet werden."
+      },
+      {
+       "nr": "4.7.7",
+       "titel": "Hindernis oder Ausrede unterscheiden",
+       "kern": "Reale Barrieren mit Beleg und Lösungsschritt bearbeiten; Schutzbehauptungen und Dauerschleifen respektvoll, aber klar hinterfragen."
+      },
+      {
+       "nr": "4.7.8",
+       "titel": "Verbindlichkeit und Vorbildwirkung",
+       "kern": "Zusagen einhalten, Abweichungen aktiv kommunizieren und die gewünschte Umsetzungskultur selbst sichtbar vorleben."
+      }
+     ]
+    },
+    {
+     "nr": "4.8",
+     "titel": "Dranbleiben und Lernen",
+     "leitfrage": "Wie bleibe ich bei Rückschlägen handlungsfähig und verbessere mich während des Tuns?",
+     "kernfunktion": "Verbindet Ausdauer, Feedback, lebenslanges Lernen, KI und Notfallpläne.",
+     "ergebnis": "Allwetter- und Mikrolernplan.",
+     "bausteine": [
+      {
+       "nr": "4.8.1",
+       "titel": "Gegenwind voraussehen",
+       "kern": "Wahrscheinliche Störungen, Engpässe, Motivationstiefs, Ausfälle und kritische Abhängigkeiten vor dem Start benennen."
+      },
+      {
+       "nr": "4.8.2",
+       "titel": "Rückschläge einordnen",
+       "kern": "Abweichungen als Information über Plan, Rahmenbedingung oder Fähigkeit nutzen, ohne sie vorschnell als persönliches Versagen zu deuten."
+      },
+      {
+       "nr": "4.8.3",
+       "titel": "Mindestprogramm sichern",
+       "kern": "Eine kleinste sinnvolle Version definieren, die Kurskontakt erhält, wenn volle Umsetzung vorübergehend nicht möglich ist."
+      },
+      {
+       "nr": "4.8.4",
+       "titel": "Allwetter- und Notfallplan",
+       "kern": "Für wesentliche Risiken Auslöser, Sofortmaßnahme, Ersatzweg, Zuständigkeit und Wiederanlauf festlegen; echte Krisen an zuständige Fachstellen übergeben."
+      },
+      {
+       "nr": "4.8.5",
+       "titel": "DISC-Umsetzungsstrategie",
+       "kern": "Typische Start-, Tempo-, Harmonie- und Qualitätspräferenzen reflektieren und durch passende Verhaltensvereinbarungen ausbalancieren."
+      },
+      {
+       "nr": "4.8.6",
+       "titel": "Feedback und Review",
+       "kern": "Ergebnis, Verhalten, Energie und Rahmenbedingungen in kurzen Zyklen prüfen und konkrete Rückmeldung einholen."
+      },
+      {
+       "nr": "4.8.7",
+       "titel": "Anpassen, stoppen oder weiterführen",
+       "kern": "Auf Basis von Belegen entscheiden, ob Kurs, Segelstellung, Ressource, Routine oder Zieltempo verändert werden muss."
+      },
+      {
+       "nr": "4.8.8",
+       "titel": "Lebenslang lernen und übertragen",
+       "kern": "Erfahrungen dokumentieren, Prinzipien ableiten und wirksame Lösungen auf neue Situationen übertragen, ohne blind zu kopieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "name": "Fernrohr",
+   "begriff": "Kundenperspektive",
+   "leitfrage": "Was brauchen meine Wunschkunden?",
+   "triade": "Bedarf · Botschaft · Medien",
+   "leitsatz": "Wer genauer hinsieht, kommuniziert relevanter.",
+   "arbeitsergebnis": "Kundenresonanz-Playbook mit Diagnosefragen, verständlichen Nutzenbotschaften und Medien für den Kundenweg.",
+   "beispiel": "Beim Autokauf fragt der Verkäufer, was hinten bequem Platz finden muss. Die Antwort „zwei Kindersitze“ verändert die Vorführung stärker als ein weiterer Vortrag über Motorleistung.",
+   "ratgeberfigur": "Fenna · Kundenscoutin",
+   "tier": "Echo · Delfin",
+   "unterthemen": [
+    {
+     "nr": "5.1",
+     "titel": "Perspektive",
+     "leitfrage": "Wie sieht die Situation aus Sicht verschiedener Wunschkunden statt aus meiner Ich- und Produktperspektive aus?",
+     "kernfunktion": "Trainiert Perspektivwechsel, Empathie, Unterschiedlichkeit und Selbstkritik.",
+     "ergebnis": "Differenziertes Kunden- und Perspektivbild.",
+     "bausteine": [
+      {
+       "nr": "5.1.1",
+       "titel": "Selbstreferenz erkennen",
+       "kern": "Eigene Erfahrungen sind Ausgangspunkt, aber nicht Maßstab für alle Kunden."
+      },
+      {
+       "nr": "5.1.2",
+       "titel": "Lebenswelt und Kontext",
+       "kern": "Aufgaben, Branche, Alltag, Sprache, Verantwortung und Nutzungssituation verstehen."
+      },
+      {
+       "nr": "5.1.3",
+       "titel": "Wahrnehmungsfilter",
+       "kern": "Aufmerksamkeit, Vorwissen, Erwartungen und selektive Wahrnehmung berücksichtigen."
+      },
+      {
+       "nr": "5.1.4",
+       "titel": "Informations- und Entscheidungsstil",
+       "kern": "Tempo, Detailtiefe, Risiko, Struktur und bevorzugte Begründungsarten erkennen."
+      },
+      {
+       "nr": "5.1.5",
+       "titel": "Verhaltens- und Kommunikationspräferenzen",
+       "kern": "DISC und ähnliche Modelle als flexible Reflexionshilfe, nicht als Schublade nutzen."
+      },
+      {
+       "nr": "5.1.6",
+       "titel": "Emotion und Kognition",
+       "kern": "Gefühle, Heuristiken, Verlusterleben und rationale Prüfung zusammendenken."
+      },
+      {
+       "nr": "5.1.7",
+       "titel": "Rollen, Kultur und Buying Center",
+       "kern": "Nutzer, Entscheider, Zahler, Beeinflusser und Verhinderer getrennt betrachten."
+      },
+      {
+       "nr": "5.1.8",
+       "titel": "Empathie ohne Projektion",
+       "kern": "Kundenhypothesen formulieren und sichtbar als vorläufig markieren."
+      }
+     ]
+    },
+    {
+     "nr": "5.2",
+     "titel": "Nachfrage",
+     "leitfrage": "Wie werden aus Bedürfnissen Bedarf, Veränderungswunsch, Kaufinteresse und Nachfrage?",
+     "kernfunktion": "Erklärt Motive, Hin-zu/Weg-von, Schmerz, Engpass, Timing und Investitionsbereitschaft.",
+     "ergebnis": "Nachfrage- und Motivationsmodell für konkrete Kunden.",
+     "bausteine": [
+      {
+       "nr": "5.2.1",
+       "titel": "Bedürfnis",
+       "kern": "Grundlegenden empfundenen Mangel oder gewünschten Zustand erkennen."
+      },
+      {
+       "nr": "5.2.2",
+       "titel": "Motive und Handlungsbedürfnisse",
+       "kern": "BASFWEG, Selbstbestimmung und weitere Modelle als Orientierung einordnen."
+      },
+      {
+       "nr": "5.2.3",
+       "titel": "Hin-zu und Weg-von",
+       "kern": "Annäherungs- und Vermeidungsmotivation als zwei zentrale Bewegungsrichtungen verstehen."
+      },
+      {
+       "nr": "5.2.4",
+       "titel": "Wunsch und Lösungsvorstellung",
+       "kern": "Erkennen, welche konkrete Form der Kunde für die Bedürfnisbefriedigung bevorzugt."
+      },
+      {
+       "nr": "5.2.5",
+       "titel": "Bedarf und Priorität",
+       "kern": "Wunsch, Problemdruck, Relevanz und verfügbare Mittel zu einem konkreten Bedarf verbinden."
+      },
+      {
+       "nr": "5.2.6",
+       "titel": "Engpass und Veränderungsdruck",
+       "kern": "Schmerzpunkte, Risiken, Herausforderungen und verpasste Chancen differenzieren."
+      },
+      {
+       "nr": "5.2.7",
+       "titel": "Entscheidungsbereitschaft",
+       "kern": "Unzufriedenheit, Zielklarheit, Dringlichkeit, Fähigkeit und Gelegenheit unterscheiden."
+      },
+      {
+       "nr": "5.2.8",
+       "titel": "Nachfrage und Investition",
+       "kern": "Kaufbereitschaft entsteht erst, wenn Wert, Vertrauen und Einsatz von Geld, Zeit oder Energie passen."
+      }
+     ]
+    },
+    {
+     "nr": "5.3",
+     "titel": "Diagnose",
+     "leitfrage": "Welche Fragen und Beobachtungen machen Ausgangslage, Bedarf, Engpass und Bereitschaft sichtbar?",
+     "kernfunktion": "Bündelt Zuhören, Fragen, Sortieren, Filtern und Performance-Check.",
+     "ergebnis": "Diagnoseleitfaden mit relevanten Entscheidungssignalen.",
+     "bausteine": [
+      {
+       "nr": "5.3.1",
+       "titel": "Diagnoseauftrag",
+       "kern": "Vor jedem Gespräch klären, was verstanden und welche Entscheidung vorbereitet werden soll."
+      },
+      {
+       "nr": "5.3.2",
+       "titel": "Informationsquellen",
+       "kern": "Gespräche, Beobachtung, Daten, Bewertungen, Suchverhalten und Rückmeldungen kombinieren."
+      },
+      {
+       "nr": "5.3.3",
+       "titel": "Öffnende Fragen",
+       "kern": "Mit offenen, neutralen Fragen Situation, Ziele und Bedeutung erschließen."
+      },
+      {
+       "nr": "5.3.4",
+       "titel": "Vertiefende Fragen",
+       "kern": "Konsequenzen, Ursachen, Priorität, bisherige Versuche und Entscheidungskriterien untersuchen."
+      },
+      {
+       "nr": "5.3.5",
+       "titel": "Aktives Zuhören",
+       "kern": "Paraphrasieren, spiegeln, zusammenfassen und Verständnis prüfen."
+      },
+      {
+       "nr": "5.3.6",
+       "titel": "Ist- und Wunschbild",
+       "kern": "Zufriedenheit, Veränderungswunsch und gewünschtes Ergebnis konkret erfassen."
+      },
+      {
+       "nr": "5.3.7",
+       "titel": "Engpass- und Investitionscheck",
+       "kern": "Reihenfolge, Handlungsbereitschaft sowie Einsatz von Geld, Zeit und Energie prüfen."
+      },
+      {
+       "nr": "5.3.8",
+       "titel": "Performance-Check mit Belegen",
+       "kern": "Bewertungen über 7/10 nur mit Zitat, Beobachtung, Verhalten oder Kennzahl akzeptieren."
+      }
+     ]
+    },
+    {
+     "nr": "5.4",
+     "titel": "Botschaft",
+     "leitfrage": "Welche Botschaft verbindet Kundensituation, Nutzen, Unterschied und nächsten Schritt?",
+     "kernfunktion": "Übersetzt Verständnis in klare, relevante und glaubwürdige Nutzenkommunikation.",
+     "ergebnis": "Getestete ResonanzBotschaft je Zielgruppe und Situation.",
+     "bausteine": [
+      {
+       "nr": "5.4.1",
+       "titel": "Kundensprache",
+       "kern": "Wörter, Bilder, Fragen und typische Formulierungen aus der Lebenswelt des Kunden nutzen."
+      },
+      {
+       "nr": "5.4.2",
+       "titel": "Problemrelevanz",
+       "kern": "Das bedeutsame Problem präzise benennen, ohne Angst künstlich zu vergrößern."
+      },
+      {
+       "nr": "5.4.3",
+       "titel": "Wunschzustand",
+       "kern": "Ein konkretes, glaubwürdiges und anschlussfähiges Ergebnisbild formulieren."
+      },
+      {
+       "nr": "5.4.4",
+       "titel": "Merkmal – Vorteil – Nutzen",
+       "kern": "Eigenschaften konsequent in kundenspezifischen Wert und Bedeutung übersetzen."
+      },
+      {
+       "nr": "5.4.5",
+       "titel": "Wert und Differenzierung",
+       "kern": "Warum dieses Angebot für diesen Kunden jetzt relevant und passend ist."
+      },
+      {
+       "nr": "5.4.6",
+       "titel": "Belege und Entscheidungssicherheit",
+       "kern": "Referenzen, Beispiele, Demonstrationen, Kompetenzsignale und Grenzen transparent machen."
+      },
+      {
+       "nr": "5.4.7",
+       "titel": "Klarheit und Reduktion",
+       "kern": "Eine Hauptbotschaft, verständliche Struktur und einen eindeutigen nächsten Schritt schaffen."
+      },
+      {
+       "nr": "5.4.8",
+       "titel": "ResonanzBotschaft",
+       "kern": "Problem, Wunsch, Nutzen, Beleg und Einladung zu einer unverwechselbaren Kernbotschaft verdichten."
+      }
+     ]
+    },
+    {
+     "nr": "5.5",
+     "titel": "Frameworks",
+     "leitfrage": "Welche Kommunikationsstruktur führt in einer konkreten Situation zuverlässig durch die Botschaft?",
+     "kernfunktion": "Bündelt Techniken zu zielorientierten Frameworks für Website, Landingpage, Messe, Gespräch und Angebot.",
+     "ergebnis": "Framework-Bibliothek einschließlich eigener ResonanzNavigator-Frameworks.",
+     "bausteine": [
+      {
+       "nr": "5.5.1",
+       "titel": "Framework-Grundlogik",
+       "kern": "Ziel, Situation, Adressat, Ablauf und ethische Grenze vor der Modellwahl klären."
+      },
+      {
+       "nr": "5.5.2",
+       "titel": "Aufmerksamkeits-Frameworks",
+       "kern": "AIDA, PAS und verwandte Modelle als Aktivierungslogiken vergleichen."
+      },
+      {
+       "nr": "5.5.3",
+       "titel": "Nutzen- und Argumentationsframeworks",
+       "kern": "Merkmal–Vorteil–Nutzen, Value Proposition und Beweisführung strukturieren."
+      },
+      {
+       "nr": "5.5.4",
+       "titel": "Dialog- und Diagnoseframeworks",
+       "kern": "SPIN und weitere Fragearchitekturen für echtes Verstehen einsetzen."
+      },
+      {
+       "nr": "5.5.5",
+       "titel": "Story- und Präsentationsframeworks",
+       "kern": "Geschichten, SCQA, StoryBrand und Dramaturgie zielgerecht nutzen."
+      },
+      {
+       "nr": "5.5.6",
+       "titel": "Einfluss- und Entscheidungsframeworks",
+       "kern": "Cialdini, Framing und Entscheidungshilfen wahr, transparent und freiwillig anwenden."
+      },
+      {
+       "nr": "5.5.7",
+       "titel": "Situationsbezogene Auswahl",
+       "kern": "Messe, Website, Landingpage, E-Mail, Video, Vortrag und Gespräch unterschiedlich strukturieren."
+      },
+      {
+       "nr": "5.5.8",
+       "titel": "ResonanzNavigator-Frameworks",
+       "kern": "Eigene, unterscheidbare und dokumentierte Frameworks entwickeln, testen und schützen."
+      }
+     ]
+    },
+    {
+     "nr": "5.6",
+     "titel": "Ausdruck",
+     "leitfrage": "Über welchen Kanal und in welcher Form erreicht die Botschaft unterschiedliche Menschen am besten?",
+     "kernfunktion": "Orchestriert Text, Bild, Stimme, Körper, Video und eigenes Erleben.",
+     "ergebnis": "Kanal- und Ausdrucksmatrix.",
+     "bausteine": [
+      {
+       "nr": "5.6.1",
+       "titel": "Text",
+       "kern": "Lesbare, klare und handlungsorientierte schriftliche Kommunikation gestalten."
+      },
+      {
+       "nr": "5.6.2",
+       "titel": "Statisches Bild",
+       "kern": "Fotos, Illustrationen, Diagramme, Symbole und Flipcharts als Bedeutungsträger nutzen."
+      },
+      {
+       "nr": "5.6.3",
+       "titel": "Stimme und gesprochene Sprache",
+       "kern": "Ton, Tempo, Pausen, Betonung, Verständlichkeit und Dialogwirkung steuern."
+      },
+      {
+       "nr": "5.6.4",
+       "titel": "Körper und Präsenz",
+       "kern": "Mimik, Gestik, Blick, Haltung, Raum und Kongruenz im persönlichen Kontakt beachten."
+      },
+      {
+       "nr": "5.6.5",
+       "titel": "Video und Bewegtbild",
+       "kern": "Bild, Bewegung, Stimme, Musik, Text und Schnitt zu einer Wirkung verbinden."
+      },
+      {
+       "nr": "5.6.6",
+       "titel": "Erleben und Ausprobieren",
+       "kern": "Demonstrationen, Proben, Tests und Interaktion als Kommunikation durch Erfahrung einsetzen."
+      },
+      {
+       "nr": "5.6.7",
+       "titel": "Multimodale Zugänglichkeit",
+       "kern": "Mehrere Ausdrucksformen kombinieren, ohne feste Lerntypen zu behaupten; Barrieren reduzieren."
+      },
+      {
+       "nr": "5.6.8",
+       "titel": "Übersetzen und Wiederverwenden",
+       "kern": "Eine Kernbotschaft konsistent in verschiedene Medienformate übertragen."
+      }
+     ]
+    },
+    {
+     "nr": "5.7",
+     "titel": "Kundenweg-Kommunikation",
+     "leitfrage": "Welche Kommunikation braucht der Kunde in welcher Phase seines Entscheidungs- und Erlebniswegs?",
+     "kernfunktion": "Ordnet Erstinformation, Sympathie, Vertrauen, Kompetenz, Bedarf, Interesse, Angebot, Umsetzung und Nachbetreuung kommunikativ.",
+     "ergebnis": "Kommunikationslandkarte entlang des Kundenwegs.",
+     "bausteine": [
+      {
+       "nr": "5.7.1",
+       "titel": "Erstinformation",
+       "kern": "Aufmerksamkeit, Orientierung und unmittelbare Relevanz erzeugen."
+      },
+      {
+       "nr": "5.7.2",
+       "titel": "Sympathie und Verbindung",
+       "kern": "Nähe, Gemeinsamkeit und wertschätzendes Interesse ermöglichen."
+      },
+      {
+       "nr": "5.7.3",
+       "titel": "Vertrauen und Kompetenz",
+       "kern": "Glaubwürdigkeit, Sicherheit, Belege und realistische Erwartungen vermitteln."
+      },
+      {
+       "nr": "5.7.4",
+       "titel": "Bedarfsklärung",
+       "kern": "Situation, Engpass, Ziel, Priorität und Entscheidungskriterien gemeinsam klären."
+      },
+      {
+       "nr": "5.7.5",
+       "titel": "Interesse und Kaufbereitschaft",
+       "kern": "Nutzen konkretisieren, Fragen beantworten und Wert erlebbar machen."
+      },
+      {
+       "nr": "5.7.6",
+       "titel": "Angebot und Entscheidung",
+       "kern": "Angebot, Preis, Einwände, Risiko und nächsten Schritt verständlich besprechen."
+      },
+      {
+       "nr": "5.7.7",
+       "titel": "Umsetzung und Begeisterung",
+       "kern": "Onboarding, Erwartungen, Fortschritt und Kundenerlebnis kommunikativ begleiten."
+      },
+      {
+       "nr": "5.7.8",
+       "titel": "Nachbetreuung und Beziehung",
+       "kern": "Feedback, Bindung, Referenzen, Empfehlungen und weitere Zusammenarbeit fördern."
+      }
+     ]
+    },
+    {
+     "nr": "5.8",
+     "titel": "Kommunikationssystem",
+     "leitfrage": "Wie wird resonanzfähige Kommunikation dokumentiert, getestet, wiederverwendet und verbessert?",
+     "kernfunktion": "Verbindet Regeln, Vorlagen, Kanäle, Daten, KI, Feedback und Lernschleifen.",
+     "ergebnis": "Steuerbares Kommunikationssystem mit Standards und Testlogik.",
+     "bausteine": [
+      {
+       "nr": "5.8.1",
+       "titel": "Authentizität und Ankerbezug",
+       "kern": "Kommunikation bleibt mit Identität, Werten, Rolle und tatsächlicher Leistung stimmig."
+      },
+      {
+       "nr": "5.8.2",
+       "titel": "Resonanzethos",
+       "kern": "Wahrheit, Transparenz, Passung, Freiwilligkeit und Entscheidungssouveränität sichern."
+      },
+      {
+       "nr": "5.8.3",
+       "titel": "Botschaftshaus und Sprachregeln",
+       "kern": "Kernbotschaften, Belege, Tonalität, No-Gos und Begriffe dokumentieren."
+      },
+      {
+       "nr": "5.8.4",
+       "titel": "Playbooks und Vorlagen",
+       "kern": "Erprobte Abläufe, Fragen, Textbausteine und Qualitätskriterien nutzbar machen."
+      },
+      {
+       "nr": "5.8.5",
+       "titel": "Feedbackschleifen",
+       "kern": "Reaktionen, Missverständnisse, Fragen und Kundensprache systematisch auswerten."
+      },
+      {
+       "nr": "5.8.6",
+       "titel": "Testen und Lernen",
+       "kern": "Pro Test eine wesentliche Variable verändern und Wirkung mit Belegen prüfen."
+      },
+      {
+       "nr": "5.8.7",
+       "titel": "Teamtransfer und Coaching",
+       "kern": "Kommunikationsprinzipien trainieren, beobachten und verhaltensnah verbessern."
+      },
+      {
+       "nr": "5.8.8",
+       "titel": "Reproduzierbarkeit mit menschlicher Kontrolle",
+       "kern": "Kommunikation multiplizierbar machen, ohne Persönlichkeit, Qualität oder Ethik zu automatisieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "name": "Schatzplan",
+   "begriff": "Kundengewinnung & Verkaufsprozess",
+   "leitfrage": "Wie gewinne ich passende Kunden?",
+   "triade": "Kontakte · Prozess · Abschluss",
+   "leitsatz": "Ein Schatz wird nicht gefunden, weil man nur die Karte bewundert.",
+   "arbeitsergebnis": "Schatzkarte, Potenzialliste, Vertriebslogbuch und dokumentierte nächste Schritte vom Erstkontakt bis zur Empfehlung.",
+   "beispiel": "Nach einem Messegespräch hält der Vertrieb Bedarf, vereinbarten Folgetermin und Verantwortlichen fest. Nach einem erfolgreichen Auftrag bittet er um eine konkrete Empfehlung.",
+   "ratgeberfigur": "Jara · Expedition und Routenstrategie",
+   "tier": "Backbord & Steuerbord · Krabben",
+   "unterthemen": [
+    {
+     "nr": "6.1",
+     "titel": "Kontaktpunkte",
+     "leitfrage": "Wo und wodurch können passende Menschen erstmals mit uns in Berührung kommen?",
+     "kernfunktion": "Plant relevante Touchpoints online, oﬄine, persönlich und über Partner.",
+     "ergebnis": "Priorisierte Touchpoint-Landkarte mit Erfassungsweg.",
+     "bausteine": [
+      {
+       "nr": "6.1.1",
+       "titel": "Wunschkundenfilter anwenden",
+       "kern": "Die im SEXTANT definierten Wunschkundenmerkmale als Zulassungsfilter für konkrete Kontaktchancen nutzen."
+      },
+      {
+       "nr": "6.1.2",
+       "titel": "Kontaktquellen inventarisieren",
+       "kern": "Netzwerk, Bestandskunden, Empfehlungen, Kooperationen, Veranstaltungen, Direktansprache und Inbound-Reaktionen erfassen."
+      },
+      {
+       "nr": "6.1.3",
+       "titel": "Bestehende Beziehungen aktivieren",
+       "kern": "Vorhandene Kontakte respektvoll reaktivieren, ohne Beziehung mit sofortigem Kaufinteresse gleichzusetzen."
+      },
+      {
+       "nr": "6.1.4",
+       "titel": "Sichtbarkeitssignale übernehmen",
+       "kern": "Anfragen, Antworten, Registrierungen und andere Reaktionen aus dem LEUCHTTURM in den Vertriebsprozess überführen."
+      },
+      {
+       "nr": "6.1.5",
+       "titel": "Anlass- und Intentionssignale erkennen",
+       "kern": "Veränderungen, Ereignisse, Suchverhalten und konkrete Aussagen als vorläufige Relevanzhinweise dokumentieren."
+      },
+      {
+       "nr": "6.1.6",
+       "titel": "Reaktionswege sichern",
+       "kern": "Für jeden Kontaktpunkt einen einfachen, nachvollziehbaren Weg zur freiwilligen Kontaktaufnahme oder Datenerfassung vorsehen."
+      },
+      {
+       "nr": "6.1.7",
+       "titel": "Erstsignal rechtmäßig erfassen",
+       "kern": "Quelle, Anlass, Einwilligung beziehungsweise Rechtsgrundlage und zulässigen Kontaktzweck datensparsam dokumentieren."
+      },
+      {
+       "nr": "6.1.8",
+       "titel": "Quellenbeitrag dokumentieren",
+       "kern": "Festhalten, welche Quelle welche identifizierbare Chance erzeugt hat; die wirtschaftliche Gesamtbewertung folgt im HAFEN."
+      }
+     ]
+    },
+    {
+     "nr": "6.2",
+     "titel": "Potenzialliste",
+     "leitfrage": "Welche konkreten Personen oder Unternehmen passen zur Zielgruppe und sind ansprechbar?",
+     "kernfunktion": "Erfasst, qualifiziert und priorisiert kalte, warme und heiße Kontaktpotenziale.",
+     "ergebnis": "Saubere CRM-/Kontaktliste mit nächstem Schritt.",
+     "bausteine": [
+      {
+       "nr": "6.2.1",
+       "titel": "CRM-Mindestdatensatz",
+       "kern": "Name, Organisation, Rolle, Kontaktdaten, Quelle, Status, Verantwortlicher und nächster Schritt als Mindeststandard führen."
+      },
+      {
+       "nr": "6.2.2",
+       "titel": "Statusleiter",
+       "kern": "Potenzial, Lead, Kontakt, Verkaufschance, Angebot, Kunde und Fürsprecher eindeutig unterscheiden."
+      },
+      {
+       "nr": "6.2.3",
+       "titel": "Kontakttemperatur",
+       "kern": "Kalt, warm und heiß nach Beziehung, Interaktion und nachgewiesener Entscheidungsreife definieren – nicht nach Bauchgefühl."
+      },
+      {
+       "nr": "6.2.4",
+       "titel": "Wunschkunden-Fit",
+       "kern": "Zielgruppenpassung, Problemlösungsfit, Wertepassung und realistische Lieferfähigkeit prüfen."
+      },
+      {
+       "nr": "6.2.5",
+       "titel": "Zugang und Beziehungsqualität",
+       "kern": "Erreichbarkeit, Kontaktberechtigung, Empfehlungsnähe und vorhandene Beziehung getrennt bewerten."
+      },
+      {
+       "nr": "6.2.6",
+       "titel": "Bedarfs- und Reifehypothese",
+       "kern": "Vermuteten Engpass, mögliche Priorität, Zeitpunkt und Veränderungsbereitschaft ausdrücklich als Hypothese markieren."
+      },
+      {
+       "nr": "6.2.7",
+       "titel": "Rollen im Buying Center",
+       "kern": "Nutzer, Fachentscheider, wirtschaftlichen Entscheider, Zahler, Beeinflusser und mögliche Verhinderer identifizieren."
+      },
+      {
+       "nr": "6.2.8",
+       "titel": "Priorität, Pflege und nächster Schritt",
+       "kern": "Kontakte nach Fit, Reife und Zugänglichkeit priorisieren, Daten pflegen und immer Aktion, Verantwortlichen und Termin festlegen."
+      }
+     ]
+    },
+    {
+     "nr": "6.3",
+     "titel": "Einladung",
+     "leitfrage": "Wie entsteht ein freiwilliger, relevanter nächster Kontakt?",
+     "kernfunktion": "Entwickelt Anlass, Nutzen, Einstieg, Nachfassen und Wiedervorlage ohne Druck.",
+     "ergebnis": "Einladungs- und Kontaktsequenz.",
+     "bausteine": [
+      {
+       "nr": "6.3.1",
+       "titel": "Kontaktziel",
+       "kern": "Vor der Ansprache festlegen, welcher kleine freiwillige nächste Schritt erreicht werden soll."
+      },
+      {
+       "nr": "6.3.2",
+       "titel": "Anlass und Bezug",
+       "kern": "Transparent benennen, warum gerade diese Person jetzt angesprochen wird und woher der Kontakt stammt."
+      },
+      {
+       "nr": "6.3.3",
+       "titel": "Person, Weg und Zeitpunkt",
+       "kern": "Adressat, zulässigen Kontaktweg und wahrscheinlichen günstigen Zeitpunkt bewusst wählen."
+      },
+      {
+       "nr": "6.3.4",
+       "titel": "Relevanz eröffnen",
+       "kern": "Die im FERNROHR entwickelte ResonanzBotschaft knapp auf Situation und vermuteten Nutzen der Person beziehen."
+      },
+      {
+       "nr": "6.3.5",
+       "titel": "Beziehungsakzeptanz ermöglichen",
+       "kern": "Wertschätzung, Verlässlichkeit und menschliche Anschlussfähigkeit zeigen; Sympathie als Wahrscheinlichkeitsfaktor, nicht als Pflichtgefühl behandeln."
+      },
+      {
+       "nr": "6.3.6",
+       "titel": "Vertrauen und Kompetenz signalisieren",
+       "kern": "Passende Belege, Klarheit über Grenzen und realistische Erwartungen anbieten, ohne Selbstdarstellungsfeuerwerk."
+      },
+      {
+       "nr": "6.3.7",
+       "titel": "Einladung aussprechen",
+       "kern": "Einen konkreten, niedrigschwelligen und ablehnbaren nächsten Schritt mit erkennbarem Nutzen vorschlagen."
+      },
+      {
+       "nr": "6.3.8",
+       "titel": "Nachfassfolge steuern",
+       "kern": "Kontaktversuche, Abstände, Reaktionen, Stoppregeln und Ergebnis dokumentieren; Schweigen ist kein warmes Interesse."
+      }
+     ]
+    },
+    {
+     "nr": "6.4",
+     "titel": "Gespräch",
+     "leitfrage": "Wie klären wir Passung, Vertrauen, Bedarf und Entscheidungsreife im konkreten Fall?",
+     "kernfunktion": "Wendet Gesprächsführung, Diagnose, Sympathie, Kompetenz und Bedarfsklärung an.",
+     "ergebnis": "Dokumentiertes Bedarfs- und Entscheidungsgespräch.",
+     "bausteine": [
+      {
+       "nr": "6.4.1",
+       "titel": "Gesprächsauftrag vorbereiten",
+       "kern": "Ziel, Rollen, Agenda, verfügbare Informationen und gewünschte Entscheidung des Gesprächs festlegen."
+      },
+      {
+       "nr": "6.4.2",
+       "titel": "Situation und Ausgangslage",
+       "kern": "Aktuellen Zustand, Kontext, Beteiligte und bisherige Vorgehensweise gemeinsam klären."
+      },
+      {
+       "nr": "6.4.3",
+       "titel": "Wunschbild und Erfolgskriterien",
+       "kern": "Gewünschtes Ergebnis, Bedeutung und beobachtbare Kriterien eines guten Resultats konkretisieren."
+      },
+      {
+       "nr": "6.4.4",
+       "titel": "Engpass und Folgen",
+       "kern": "Zentrales Hindernis, Auswirkungen, Risiken, verpasste Chancen und Reihenfolge der Probleme erfassen."
+      },
+      {
+       "nr": "6.4.5",
+       "titel": "Bisherige Versuche und Lösungskriterien",
+       "kern": "Erfahrungen, Alternativen, Ausschlusskriterien und Anforderungen an eine passende Lösung verstehen."
+      },
+      {
+       "nr": "6.4.6",
+       "titel": "Priorität und Handlungsbereitschaft",
+       "kern": "Veränderungswunsch, Dringlichkeit, Eigenbeitrag und Bereitschaft zum nächsten Schritt prüfen."
+      },
+      {
+       "nr": "6.4.7",
+       "titel": "Entscheidungs- und Investitionsfähigkeit",
+       "kern": "Entscheider, Prozess, Termin sowie Einsatz von Geld, Zeit, Energie und internen Ressourcen klären."
+      },
+      {
+       "nr": "6.4.8",
+       "titel": "Passungsurteil und Folgevereinbarung",
+       "kern": "Gemeinsam Go, No-Go oder später entscheiden und einen konkreten nächsten Schritt mit Verantwortlichem und Termin vereinbaren."
+      }
+     ]
+    },
+    {
+     "nr": "6.5",
+     "titel": "Angebot",
+     "leitfrage": "Wie wird aus der validierten Angebotsarchitektur ein passendes, entscheidbares Kundenangebot?",
+     "kernfunktion": "Individualisiert Umfang, Nutzen, Preis, Belege, Optionen und Entscheidungsweg.",
+     "ergebnis": "Konkretes Angebot mit nächstem Entscheidungsschritt.",
+     "bausteine": [
+      {
+       "nr": "6.5.1",
+       "titel": "Angebotsreife prüfen",
+       "kern": "Nur anbieten, wenn Bedarf, Passung, Priorität, Beteiligte und Entscheidungsweg ausreichend geklärt sind."
+      },
+      {
+       "nr": "6.5.2",
+       "titel": "Ziel und Ergebnisversprechen",
+       "kern": "Das angestrebte Ergebnis konkret, realistisch und ohne Erfolgsgarantie beschreiben."
+      },
+      {
+       "nr": "6.5.3",
+       "titel": "Lösung und Leistungsumfang",
+       "kern": "Vorgehen, Leistungen, Liefergegenstände, Zeitrahmen und Varianten verständlich strukturieren."
+      },
+      {
+       "nr": "6.5.4",
+       "titel": "Mitwirkung und Grenzen",
+       "kern": "Kundenbeitrag, Voraussetzungen, Ausschlüsse, Zuständigkeiten und Nicht-Leistungen transparent machen."
+      },
+      {
+       "nr": "6.5.5",
+       "titel": "Wert und Wirkung",
+       "kern": "Nutzen, vermiedene Nachteile und relevante wirtschaftliche oder qualitative Wirkung kundenspezifisch begründen."
+      },
+      {
+       "nr": "6.5.6",
+       "titel": "Preis und Konditionen",
+       "kern": "Investition, Zahlungslogik, Optionen, Laufzeit und Bedingungen klar, vergleichbar und fair darstellen."
+      },
+      {
+       "nr": "6.5.7",
+       "titel": "Belege, Risiken und Sicherheit",
+       "kern": "Referenzen, Beispiele, Annahmen, Risiken, Sicherheiten und realistische Erwartungen offenlegen."
+      },
+      {
+       "nr": "6.5.8",
+       "titel": "Angebotsgespräch und Entscheidungsplan",
+       "kern": "Angebot mit den richtigen Personen besprechen, Fragen und Bedenken klären sowie Entscheidung, Verantwortlichen und Termin vereinbaren."
+      }
+     ]
+    },
+    {
+     "nr": "6.6",
+     "titel": "Auftrag",
+     "leitfrage": "Wie werden Bedenken geklärt, die Entscheidung sauber abgeschlossen und das Versprechen begeistert umgesetzt?",
+     "kernfunktion": "Verbindet Hemmnisbearbeitung, Abschluss, Vertrag, Onboarding, Lieferung und Kundenerlebnis.",
+     "ergebnis": "Ausgelöster und qualitätsgesicherter Auftrag mit Erfolgskriterien.",
+     "bausteine": [
+      {
+       "nr": "6.6.1",
+       "titel": "Entscheidungsstand prüfen",
+       "kern": "Klären, was entschieden, offen, unklar oder intern noch abzustimmen ist."
+      },
+      {
+       "nr": "6.6.2",
+       "titel": "Hemmnisse auflösen",
+       "kern": "Einwände, Risiken, Missverständnisse und organisatorische Hürden sachlich klären, statt Widerstand wegzudrücken."
+      },
+      {
+       "nr": "6.6.3",
+       "titel": "Entscheidung erfragen",
+       "kern": "Eine klare freiwillige Entscheidung beziehungsweise den vereinbarten nächsten Entscheidungsschritt aktiv erbitten."
+      },
+      {
+       "nr": "6.6.4",
+       "titel": "Auftrag verbindlich machen",
+       "kern": "Vertrag, Bestellung, Leistungsbeginn, Preis, Bedingungen, Datenschutz und Zuständigkeiten eindeutig bestätigen."
+      },
+      {
+       "nr": "6.6.5",
+       "titel": "Versprechen übergeben",
+       "kern": "Alle Zusagen, Erwartungen, Besonderheiten und offenen Punkte verlustfrei an Umsetzung und Team übergeben."
+      },
+      {
+       "nr": "6.6.6",
+       "titel": "Kick-off und Onboarding",
+       "kern": "Start, Ansprechpartner, Ablauf, Mitwirkung, Kommunikationswege und erste Meilensteine gemeinsam festlegen."
+      },
+      {
+       "nr": "6.6.7",
+       "titel": "Umsetzungserlebnis begleiten",
+       "kern": "Fortschritt, Abweichungen und erreichten Mehrwert kundenverständlich kommunizieren; operative Facharbeit bleibt in ihrem Verantwortungsbereich."
+      },
+      {
+       "nr": "6.6.8",
+       "titel": "Ersten Wertnachweis sichern",
+       "kern": "Frühes sichtbares Ergebnis, Abnahme oder bestätigten Fortschritt erzeugen und Erwartungen gegebenenfalls nachjustieren."
+      }
+     ]
+    },
+    {
+     "nr": "6.7",
+     "titel": "Bindung",
+     "leitfrage": "Wie sichern wir Kundenerfolg, Vertrauen, Wiederkauf und sinnvolle Folgeaufträge?",
+     "kernfunktion": "Systematisiert Nachbetreuung, Erfolgskontrolle, Mehrwert und Beziehungsentwicklung.",
+     "ergebnis": "Kundenbindungs- und Folgeauftragsplan.",
+     "bausteine": [
+      {
+       "nr": "6.7.1",
+       "titel": "Nachbetreuungsplan",
+       "kern": "Zeitpunkte, Verantwortliche und Anlässe für Rückmeldung, Ergebnischeck und weitere Betreuung vorab festlegen."
+      },
+      {
+       "nr": "6.7.2",
+       "titel": "Ergebnis und Erwartung prüfen",
+       "kern": "Versprochenes, Geliefertes und tatsächlich Erlebtes gemeinsam und konkret abgleichen."
+      },
+      {
+       "nr": "6.7.3",
+       "titel": "Zufriedenheit belegen",
+       "kern": "Nicht nur „Alles gut?“ fragen, sondern Ergebnisse, Nutzung, Rückmeldungen und offene Lücken erfassen."
+      },
+      {
+       "nr": "6.7.4",
+       "titel": "Beschwerden und Wiederherstellung",
+       "kern": "Abweichungen früh aufnehmen, Verantwortung klären, Lösung vereinbaren und Beziehung nach der Korrektur erneut prüfen."
+      },
+      {
+       "nr": "6.7.5",
+       "titel": "Nutzung und Wertrealisierung",
+       "kern": "Sicherstellen, dass der Kunde die Leistung anwenden kann und der beabsichtigte Nutzen tatsächlich erreichbar wird."
+      },
+      {
+       "nr": "6.7.6",
+       "titel": "Beziehung kontinuierlich pflegen",
+       "kern": "Relevante Kontaktanlässe, Wissen und Verbindlichkeit aufrechterhalten, ohne belanglose Dauerbeschallung."
+      },
+      {
+       "nr": "6.7.7",
+       "titel": "Folgebedarf entwickeln",
+       "kern": "Verlängerung, Folgeauftrag, Cross-Selling oder Ausbau nur aus echter Passung und neu geklärtem Bedarf ableiten."
+      },
+      {
+       "nr": "6.7.8",
+       "titel": "Beziehungsstatus entscheiden",
+       "kern": "Beziehung entwickeln, halten, pausieren oder fair beenden und den nächsten sinnvollen Kontakttermin dokumentieren."
+      }
+     ]
+    },
+    {
+     "nr": "6.8",
+     "titel": "Empfehlung",
+     "leitfrage": "Wie entstehen freiwillige Referenzen, Empfehlungen und kundennahe Kooperationen?",
+     "kernfunktion": "Macht Kundenerfolg sichtbar und erleichtert glaubwürdige Weiterempfehlung.",
+     "ergebnis": "Referenz-, Empfehlungs- und Partnerprozess.",
+     "bausteine": [
+      {
+       "nr": "6.8.1",
+       "titel": "Empfehlungsreife prüfen",
+       "kern": "Erst nach belegtem Nutzen, geklärter Zufriedenheit und tragfähiger Beziehung um Fürsprache bitten."
+      },
+      {
+       "nr": "6.8.2",
+       "titel": "Referenzformen unterscheiden",
+       "kern": "Feedback, Bewertung, Testimonial, Fallstudie, Referenzkontakt und Empfehlung nach Zweck und Aufwand trennen."
+      },
+      {
+       "nr": "6.8.3",
+       "titel": "Einwilligung und Freigabe",
+       "kern": "Wortlaut, Name, Bild, Unternehmen, Nutzungszweck, Kanäle und Widerruf rechtlich und menschlich sauber klären."
+      },
+      {
+       "nr": "6.8.4",
+       "titel": "Passenden Moment wählen",
+       "kern": "Nach einem bestätigten Ergebnis oder positiven Schlüsselmoment konkret und ohne sozialen Druck fragen."
+      },
+      {
+       "nr": "6.8.5",
+       "titel": "Empfehlung konkretisieren",
+       "kern": "Beschreiben, für wen die Leistung besonders hilfreich ist, und möglichst eine freiwillige persönliche Einführung ermöglichen."
+      },
+      {
+       "nr": "6.8.6",
+       "titel": "Dank und Rückmeldung",
+       "kern": "Empfehlungsgeber wertschätzen, Ergebnis transparent zurückmelden und Vertraulichkeit wahren."
+      },
+      {
+       "nr": "6.8.7",
+       "titel": "Kooperation und Partnerschaft",
+       "kern": "Aus wiederholter Passung strukturierte Zusammenarbeit, Vertriebspartnerschaft oder Botschafterrolle entwickeln."
+      },
+      {
+       "nr": "6.8.8",
+       "titel": "Rückfluss in die Potenzialphase",
+       "kern": "Neue Empfehlung mit Quelle, Kontext und Berechtigung erfassen und als neuen Kontaktpfad bei 6.1 beginnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "name": "Leuchtturm",
+   "begriff": "Sichtbarkeit & Positionierung",
+   "leitfrage": "Wie wird meine Leistung sichtbar?",
+   "triade": "Sichtbarkeit · Vertrauen · Nr. 1",
+   "leitsatz": "Leuchtest du – oder bist du Strandgut?",
+   "arbeitsergebnis": "Leuchtturmprofil, Leuchtfeld, passende Bühnen, Multiplikatoren und 90-Tage-Leuchtplan.",
+   "beispiel": "Ein Betrieb zeigt regelmäßig, wie er ein eng umrissenes Kundenproblem löst. Fachbeitrag, Kundenstimme und Veranstaltung führen zum selben passenden Erstgespräch.",
+   "ratgeberfigur": "Lennart · Leuchtturm und Küstentechnik",
+   "tier": "Ari · Katze",
+   "unterthemen": [
+    {
+     "nr": "7.1",
+     "titel": "Bewusstsein",
+     "leitfrage": "Warum reicht austauschbares Mittelmaß im heutigen Markt nicht mehr aus?",
+     "kernfunktion": "Entwickelt den Anspruch, in einem relevanten Feld erste Wahl zu werden.",
+     "ergebnis": "Begründete Nummer-eins-Entscheidung für ein begrenztes Spielfeld.",
+     "bausteine": [
+      {
+       "nr": "7.1.1",
+       "titel": "Sichtbarkeitsrealität",
+       "kern": "Erkennen, dass Qualität, Kompetenz und Nutzen erst gewählt werden können, wenn sie für die richtigen Menschen erkennbar und erinnerbar sind."
+      },
+      {
+       "nr": "7.1.2",
+       "titel": "Unsichtbarkeitsrisiko",
+       "kern": "Verstehen, wie fehlende Präsenz, austauschbare Signale und unklare Zuständigkeit zu übersehenen Chancen, Preisdruck und Zufallsakquise führen."
+      },
+      {
+       "nr": "7.1.3",
+       "titel": "Wahrnehmung vor Bewertung",
+       "kern": "Trennen, was objektiv geleistet wird, was öffentlich sichtbar ist und was im Kopf des Wunschkunden tatsächlich ankommt."
+      },
+      {
+       "nr": "7.1.4",
+       "titel": "Erste-Wahl-Prinzip",
+       "kern": "Nummer eins nicht als absolutes Weltbestsein, sondern als bevorzugte Wahl einer definierten Zielgruppe in einer konkreten Entscheidungssituation verstehen."
+      },
+      {
+       "nr": "7.1.5",
+       "titel": "Nummer-eins-Ethos",
+       "kern": "Führungsanspruch als Verpflichtung zu Nutzen, Qualität, Klarheit, Verlässlichkeit und Weiterentwicklung statt als Überlegenheitsbehauptung formulieren."
+      },
+      {
+       "nr": "7.1.6",
+       "titel": "Relevanz statt Lautstärke",
+       "kern": "Aufmerksamkeit, Reichweite, Bekanntheit, Relevanz, Vertrauen und Nachfrage unterscheiden und Sichtbarkeit konsequent auf passende Resonanz ausrichten."
+      },
+      {
+       "nr": "7.1.7",
+       "titel": "Leuchtturm oder Strandgut",
+       "kern": "Entscheiden, ob das Unternehmen Orientierung sendet oder von Trends, Plattformen und fremden Erwartungen richtungslos bewegt wird."
+      },
+      {
+       "nr": "7.1.8",
+       "titel": "Leuchtturmentscheidung",
+       "kern": "Den persönlichen und unternehmerischen Willen festhalten, für ein relevantes Thema sichtbar Verantwortung zu übernehmen und dafür dauerhaft einzustehen."
+      }
+     ]
+    },
+    {
+     "nr": "7.2",
+     "titel": "Leuchtfeld",
+     "leitfrage": "In welchem klar begrenzten Feld soll das Unternehmen öffentlich Orientierung geben?",
+     "kernfunktion": "Fokussiert Kategorie, Zielgruppe, Situation und relevantes Problem-/Ergebnisfeld.",
+     "ergebnis": "Öffentlich verständliches Leuchtfeld.",
+     "bausteine": [
+      {
+       "nr": "7.2.1",
+       "titel": "Wunschkundenfokus übernehmen",
+       "kern": "Den im KOMPASS gewählten und im SEXTANTEN validierten Wunschkunden als verbindlichen Empfänger des Leuchtsignals übernehmen, statt die Zielgruppe neu zu erfinden."
+      },
+      {
+       "nr": "7.2.2",
+       "titel": "Entscheidungssituation bestimmen",
+       "kern": "Anlass, Problem, Risiko, Veränderungswunsch oder Chance benennen, in der das Unternehmen erinnert und als relevant erkannt werden soll."
+      },
+      {
+       "nr": "7.2.3",
+       "titel": "Kategorie und Bezugsrahmen",
+       "kern": "Klären, in welcher verständlichen Kategorie der Markt das Angebot einordnet und mit welchen Alternativen es verglichen wird."
+      },
+      {
+       "nr": "7.2.4",
+       "titel": "Dorf, Nische oder Region",
+       "kern": "Eine realistisch besetzbare räumliche, fachliche, soziale oder situative Marktnische bestimmen: lieber klar führend im Dorf als unsichtbar in der Stadt."
+      },
+      {
+       "nr": "7.2.5",
+       "titel": "Problem- und Ergebnisfeld",
+       "kern": "Festlegen, für welches zentrale Problem und welches angestrebte Ergebnis das Unternehmen Orientierung geben will."
+      },
+      {
+       "nr": "7.2.6",
+       "titel": "Leuchtweite",
+       "kern": "Reichweite nach lokal, regional, national, digital, fachlich oder communitybezogen bewusst wählen und gegen Ressourcen und Lieferfähigkeit prüfen."
+      },
+      {
+       "nr": "7.2.7",
+       "titel": "Nicht-Ziele und dunkle Küsten",
+       "kern": "Explizit benennen, welche Zielgruppen, Themen, Geschäftsfelder, Trends und Plattformen nicht aktiv beleuchtet werden."
+      },
+      {
+       "nr": "7.2.8",
+       "titel": "Leuchtfeldsatz",
+       "kern": "Verdichten: Für [Wunschkunde] sind wir in [Situation/Region/Kategorie] die glaubwürdige Orientierung für [Ergebnis], weil [Beleg]."
+      }
+     ]
+    },
+    {
+     "nr": "7.3",
+     "titel": "Leuchtkraft",
+     "leitfrage": "Welche belegbaren Qualitäten machen uns in diesem Feld besonders vertrauenswürdig?",
+     "kernfunktion": "Bündelt Kompetenz, Innovation, Tempo, Service, Ergebnis, Haltung und Beweise.",
+     "ergebnis": "Leuchtkraftprofil mit belastbaren Belegen.",
+     "bausteine": [
+      {
+       "nr": "7.3.1",
+       "titel": "Führungsanspruch und Kriterien",
+       "kern": "Aus dem SEXTANT-Profil eine primäre Führungsstrategie und messbare Kriterien ableiten, anhand derer der Anspruch intern und extern überprüfbar wird."
+      },
+      {
+       "nr": "7.3.2",
+       "titel": "Preis- und Kostenführung",
+       "kern": "Prüfen, ob strukturelle Kostenvorteile, Prozesse und Volumen eine nachhaltige Preisführerschaft ermöglichen; billig allein ist keine Strategie."
+      },
+      {
+       "nr": "7.3.3",
+       "titel": "Qualitäts- und Ergebnisführung",
+       "kern": "Überlegene Ergebnisqualität, Zuverlässigkeit, Sicherheit oder Wirksamkeit durch Standards, Daten, Fälle und konsequente Leistungserbringung belegen."
+      },
+      {
+       "nr": "7.3.4",
+       "titel": "Innovations- und Tempoführung",
+       "kern": "Neue Lösungen, Technologien, Methoden, schnellere Umsetzung oder kürzere Wege als relevanten und lieferbaren Vorteil entwickeln."
+      },
+      {
+       "nr": "7.3.5",
+       "titel": "Service- und Erlebnisführung",
+       "kern": "Betreuung, Bequemlichkeit, Zugänglichkeit, persönliche Nähe und Kundenerlebnis so gestalten, dass sie sichtbar über dem Erwartungsniveau liegen."
+      },
+      {
+       "nr": "7.3.6",
+       "titel": "Spezialisierungs- und Regionalführung",
+       "kern": "Durch tiefe Nischenkompetenz, Branchenverständnis, lokale Nähe oder besondere Zielgruppenpassung eine klar besetzbare Führungsposition aufbauen."
+      },
+      {
+       "nr": "7.3.7",
+       "titel": "Kompetenz- und Vertrauensführung",
+       "kern": "Fachwissen, Haltung, Transparenz, Belege, Referenzen, Verantwortung und kontinuierliches Lernen zu erkennbarer Autorität verbinden."
+      },
+      {
+       "nr": "7.3.8",
+       "titel": "Leuchtturmleistung und Beweis",
+       "kern": "Aus dem SEXTANT-Portfolio das Angebot oder Format auswählen, das die Führungsstrategie am stärksten verkörpert, und einen belastbaren Beweisplan festlegen."
+      }
+     ]
+    },
+    {
+     "nr": "7.4",
+     "titel": "Leuchtsignal",
+     "leitfrage": "Welche wiedererkennbare Kernbotschaft senden wir konsequent in den Markt?",
+     "kernfunktion": "Verdichtet Botschaft, Claim, Geschichte, Belege und Handlungsimpuls zu einem Signal.",
+     "ergebnis": "Öffentliches Leuchtsignal mit Wiederholungslogik.",
+     "bausteine": [
+      {
+       "nr": "7.4.1",
+       "titel": "Kernbotschaft auswählen",
+       "kern": "Aus den im FERNROHR entwickelten Botschaften die eine zentrale Aussage bestimmen, die Leuchtfeld, Kundennutzen und Führungsanspruch verbindet."
+      },
+      {
+       "nr": "7.4.2",
+       "titel": "Kundenrelevanz verdichten",
+       "kern": "Problem, gewünschtes Ergebnis, Entscheidungskriterien und Kundensprache so verdichten, dass das Signal sofort anschlussfähig wird."
+      },
+      {
+       "nr": "7.4.3",
+       "titel": "Signature-Satz",
+       "kern": "Einen kurzen, merkfähigen und belegbaren Satz formulieren, der Thema, Nutzen und Unterschied des Unternehmens wiedererkennbar zusammenführt."
+      },
+      {
+       "nr": "7.4.4",
+       "titel": "Signature-Geschichte",
+       "kern": "Eine wiederkehrende Gründungsgeschichte, Kundenszene, Metapher oder Überzeugung entwickeln, die das Leuchtsignal emotional verständlich macht."
+      },
+      {
+       "nr": "7.4.5",
+       "titel": "Eigene Begriffe und Claims",
+       "kern": "Wenige markenfähige Begriffe, Modelle, Fragen und Claims auswählen, die Orientierung schaffen und langfristig konsistent verwendet werden."
+      },
+      {
+       "nr": "7.4.6",
+       "titel": "Beweis im Signal",
+       "kern": "Behauptungen mit Ergebnisfällen, Daten, Demonstrationen, Referenzen, Publikationen, Standards oder transparenten Aussagegrenzen verbinden."
+      },
+      {
+       "nr": "7.4.7",
+       "titel": "Sicherer Hafen und nächster Schritt",
+       "kern": "Jedes öffentliche Signal zu einem klaren, passenden und freiwilligen nächsten Schritt führen: Information, Check, Gespräch, Event oder Angebot."
+      },
+      {
+       "nr": "7.4.8",
+       "titel": "Signalarchitektur und Flackercheck",
+       "kern": "Website, Profile, Content, Bühne, Werbemittel, Empfehlungen und Gespräche gegen Kernbotschaft, Belege und nächsten Schritt prüfen."
+      }
+     ]
+    },
+    {
+     "nr": "7.5",
+     "titel": "Erscheinungsbild",
+     "leitfrage": "Wie wird die Position visuell, sprachlich und materiell unverwechselbar erlebbar?",
+     "kernfunktion": "Übersetzt Position und Botschaft in Corporate Design, Medien und Werbemittel.",
+     "ergebnis": "Konsistentes Erscheinungsbild und Werbemittelset.",
+     "bausteine": [
+      {
+       "nr": "7.5.1",
+       "titel": "Markenarchitektur",
+       "kern": "Personenmarke, Systemmarke, Methode, Angebote und Plattformen so ordnen, dass der Markt nicht gleichzeitig fünf Absender entschlüsseln muss."
+      },
+      {
+       "nr": "7.5.2",
+       "titel": "Logo und Markenzeichen",
+       "kern": "Ein reduziertes, anwendungsfähiges Erkennungssystem festlegen, das Position und Persönlichkeit trägt, ohne die Botschaft zu ersetzen."
+      },
+      {
+       "nr": "7.5.3",
+       "titel": "Farben und Typografie",
+       "kern": "Farb- und Schriftsystem mit klaren Rollen, Kontrasten, Lesbarkeit und Wiedererkennung für digitale, gedruckte und räumliche Anwendungen definieren."
+      },
+      {
+       "nr": "7.5.4",
+       "titel": "Bild- und Illustrationswelt",
+       "kern": "Fotografie, Illustrationen, Symbole, Diagramme, Personenbilder und Metaphern zu einer konsistenten visuellen Erzählwelt verbinden."
+      },
+      {
+       "nr": "7.5.5",
+       "titel": "Sprache und Tonalität",
+       "kern": "Wortwahl, Ansprache, Haltung, Humor, Fachlichkeit und wiederkehrende Formulierungen als hörbares Corporate Design festlegen."
+      },
+      {
+       "nr": "7.5.6",
+       "titel": "Digitale Kontaktflächen",
+       "kern": "Website, Landingpages, Profile, Newsletter, Videos und digitale Unterlagen auf Wiedererkennung, Nutzenklarheit, Vertrauen und nächsten Schritt ausrichten."
+      },
+      {
+       "nr": "7.5.7",
+       "titel": "Werbemittel und Raumwirkung",
+       "kern": "Buchcover, Präsentationen, Flyer, Roll-ups, Messestand, Kleidung, Räume, Bühnenmedien und Unterlagen als zusammengehörige Leuchtsignale gestalten."
+      },
+      {
+       "nr": "7.5.8",
+       "titel": "Designsystem und Konsistenzgate",
+       "kern": "Corporate-Design-Master, Vorlagen, Freigaberegeln und Kontaktflächencheck etablieren, damit Qualität skalierbar und Flackerlicht vermeidbar wird."
+      }
+     ]
+    },
+    {
+     "nr": "7.6",
+     "titel": "Leuchtbühnen",
+     "leitfrage": "Auf welchen eigenen und fremden Bühnen kann unsere Kompetenz besonders wirksam erlebt werden?",
+     "kernfunktion": "Wählt Website, Buch, Content, Vortrag, Event, Messe, Presse und Signature-Formate.",
+     "ergebnis": "Priorisierte Bühnen- und Formatarchitektur.",
+     "bausteine": [
+      {
+       "nr": "7.6.1",
+       "titel": "Themenführung",
+       "kern": "Ein zentrales Themenfeld und wenige Content-Säulen festlegen, zu denen das Unternehmen dauerhaft Orientierung, Meinung und praktische Lösungen liefert."
+      },
+      {
+       "nr": "7.6.2",
+       "titel": "Content-System",
+       "kern": "Fachwissen in wiederverwendbare Kerninhalte, Geschichten, Beispiele, Kurzformate und Serien übersetzen, statt täglich bei null zu beginnen."
+      },
+      {
+       "nr": "7.6.3",
+       "titel": "Buch und Publikationen",
+       "kern": "Buch, Studien, Whitepaper, Leitfäden, Checklisten oder Fachartikel als verdichtete Kompetenz- und Vertrauensbeweise entwickeln."
+      },
+      {
+       "nr": "7.6.4",
+       "titel": "Bühne und Stimme",
+       "kern": "Vorträge, Keynotes, Moderationen, Podcasts, Interviews und Medienauftritte mit klarer Kernbotschaft, Präsenz und Anschlussweg nutzen."
+      },
+      {
+       "nr": "7.6.5",
+       "titel": "Digitales Signature-Format",
+       "kern": "Ein wiederkehrendes Online-Event, Webinar, Live-Format, Video- oder Audioformat entwickeln, das Nutzen und Wiedererkennung verbindet."
+      },
+      {
+       "nr": "7.6.6",
+       "titel": "Regionales Signature-Event",
+       "kern": "Ein eigenes lokales oder regionales Live-Format schaffen, das Menschen, Expertise, Partner und konkrete nächste Schritte zusammenführt."
+      },
+      {
+       "nr": "7.6.7",
+       "titel": "PR, Medien und Fremdbühnen",
+       "kern": "Redaktionen, Verbände, Netzwerke, Plattformen, Gastbeiträge, Awards und passende Fremdveranstaltungen als glaubwürdige Reichweitenverstärker nutzen."
+      },
+      {
+       "nr": "7.6.8",
+       "titel": "Leuchtbühnen-Portfolio",
+       "kern": "Eigene und fremde Bühnen nach Zielgruppe, Funktion, Aufwand, Reichweite, Vertrauen, Anschlussfähigkeit und Wiederholbarkeit priorisieren."
+      }
+     ]
+    },
+    {
+     "nr": "7.7",
+     "titel": "Flotte",
+     "leitfrage": "Mit welchen Partnern wird unsere Orientierung, Kompetenz und Reichweite stärker?",
+     "kernfunktion": "Entwickelt strategische Allianzen, Power-Teams und gemeinsame Leuchtturmprojekte.",
+     "ergebnis": "Kooperationsportfolio mit Rollen, Nutzen und Regeln.",
+     "bausteine": [
+      {
+       "nr": "7.7.1",
+       "titel": "Kooperationsziel",
+       "kern": "Klären, welchen zusätzlichen Kundennutzen, welche Reichweite, Kompetenz, Glaubwürdigkeit oder Umsetzungskraft eine Kooperation erzeugen soll."
+      },
+      {
+       "nr": "7.7.2",
+       "titel": "Partnerpassung",
+       "kern": "Werte, Zielgruppe, Qualitätsniveau, Reputation, Ergänzung, Verlässlichkeit und Interessenkonflikte vor einer sichtbaren Zusammenarbeit prüfen."
+      },
+      {
+       "nr": "7.7.3",
+       "titel": "Komplementäre Kompetenzen",
+       "kern": "Partner auswählen, deren Stärken echte Lücken schließen, statt acht ähnliche Lautsprecher nebeneinanderzustellen."
+      },
+      {
+       "nr": "7.7.4",
+       "titel": "Power-Team der Acht",
+       "kern": "Bis zu acht klar unterscheidbare Rollen mit gemeinsamer Intention, definiertem Beitrag, Nutzenversprechen und Verantwortlichkeit verbinden."
+      },
+      {
+       "nr": "7.7.5",
+       "titel": "Gemeinsames Signal und Qualitätsstandard",
+       "kern": "Kernbotschaft, Markenrollen, Kundenzugang, Datenschutz, Leistungsgrenzen und Mindestqualität für gemeinsame Aktivitäten vereinbaren."
+      },
+      {
+       "nr": "7.7.6",
+       "titel": "Gemeinsame Angebote und Events",
+       "kern": "Kooperationsformate, Veranstaltungen, Inhalte, Pakete und Projekte entwickeln, bei denen der gemeinsame Kundennutzen größer als die Summe einzelner Auftritte ist."
+      },
+      {
+       "nr": "7.7.7",
+       "titel": "Multiplikatoren und Empfehlungen",
+       "kern": "Kunden, Partner, Verbände, Medien, Communities und Fürsprecher befähigen, das Leuchtsignal freiwillig, korrekt und glaubwürdig weiterzutragen."
+      },
+      {
+       "nr": "7.7.8",
+       "titel": "Flottenkarte und Steuerung",
+       "kern": "Partner, Rollen, Austausch, gemeinsame Termine, Leads, Freigaben, Konfliktregeln, Ergebnisse und nächste Entwicklungsschritte sichtbar führen."
+      }
+     ]
+    },
+    {
+     "nr": "7.8",
+     "titel": "Leuchtrhythmus",
+     "leitfrage": "Wie senden wir dauerhaft konsistent, ohne uns zu verzetteln oder auszubrennen?",
+     "kernfunktion": "Plant Themen, Frequenz, Kampagnen, Wiederverwendung, Messung und 90-Tage-Rhythmus.",
+     "ergebnis": "90-Tage-Leuchtplan.",
+     "bausteine": [
+      {
+       "nr": "7.8.1",
+       "titel": "Ein Licht, ein Fokus",
+       "kern": "Ein Hauptthema, ein Leuchtfeld und eine zentrale Botschaft als Priorität führen; weitere Themen klar unterordnen oder pausieren."
+      },
+      {
+       "nr": "7.8.2",
+       "titel": "Konsistenz statt Flackerlicht",
+       "kern": "Auftritt, Inhalte, Angebote, Empfehlungen und Aktionen regelmäßig auf Widersprüche, wechselnde Absender und unnötige Richtungswechsel prüfen."
+      },
+      {
+       "nr": "7.8.3",
+       "titel": "Wiederholung mit Variation",
+       "kern": "Das gleiche Leuchtsignal über unterschiedliche Geschichten, Formate, Medien und Anlässe wiederholen, ohne beliebig oder mechanisch zu wirken."
+      },
+      {
+       "nr": "7.8.4",
+       "titel": "Redaktions- und Themenplan",
+       "kern": "Themen, Serien, Belege, Anlässe, Formate, Kanäle und Wiederverwendung in einem realistischen redaktionellen System planen."
+      },
+      {
+       "nr": "7.8.5",
+       "titel": "Frequenz und Sichtbarkeitsrhythmus",
+       "kern": "Für Hauptkanäle und Signature-Formate eine verlässliche Frequenz bestimmen, die Erwartungen schafft und langfristig durchhaltbar bleibt."
+      },
+      {
+       "nr": "7.8.6",
+       "titel": "Ressourcen, Rollen und KI",
+       "kern": "Zeit, Budget, Verantwortliche, Freigaben, Produktion, Automatisierung und KI-Unterstützung so organisieren, dass Qualität und Persönlichkeit erhalten bleiben."
+      },
+      {
+       "nr": "7.8.7",
+       "titel": "90-Tage-Leuchtplan",
+       "kern": "Aus Leuchtfeld, Signal, Erscheinungsbild, Bühnen und Flotte einen priorisierten 90-Tage-Plan mit konkreten Ergebnissen und Terminen bilden."
+      },
+      {
+       "nr": "7.8.8",
+       "titel": "Resonanzsignale und HAFEN-Übergabe",
+       "kern": "Reichweite, Wiedererkennung, qualifizierte Reaktionen, Einladungen, Anfragen und Kosten operativ erfassen und zur Gesamtbewertung an den HAFEN übergeben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "name": "Hafen",
+   "begriff": "Erfolgskontrolle & Weiterentwicklung",
+   "leitfrage": "Wie steuere ich meinen Erfolg?",
+   "triade": "Auswertung · Bindung · Wachstum",
+   "leitsatz": "Ein guter Hafen ist Startpunkt der nächsten Reise.",
+   "arbeitsergebnis": "Ausgewertetes Logbuch, gesicherte Ergebnisse, Zeit für Regeneration und nächste Route mit Prüftermin.",
+   "beispiel": "Im Monatsrückblick steigen die Anfragen, aber Angebote bleiben liegen. Das Team prüft die Übergabe vom Gespräch zum Angebot, testet einen Folgetermin und vergleicht im nächsten Monat.",
+   "ratgeberfigur": "Hanna · Hafenmeisterin",
+   "tier": "Finn · Seehund",
+   "unterthemen": [
+    {
+     "nr": "8.1",
+     "titel": "Einlaufen",
+     "leitfrage": "Wann und wie unterbrechen wir bewusst, um Abstand und Überblick zu gewinnen?",
+     "kernfunktion": "Definiert Tages-, Wochen-, Monats-, Quartals- und Jahresrhythmen des Einlaufens.",
+     "ergebnis": "Verbindlicher Kontroll- und Reflexionskalender.",
+     "bausteine": [
+      {
+       "nr": "8.1.1",
+       "titel": "Anlegesignal",
+       "kern": "Einen klaren Zeitpunkt oder Auslöser bestimmen, an dem operative Fahrt endet und bewusste Auswertung beginnt."
+      },
+      {
+       "nr": "8.1.2",
+       "titel": "Hafenzweck",
+       "kern": "Klären, ob ein Start-, Etappen-, Schutz-/Nothafen oder Ziel-/Heimathafen benötigt wird und welche Tiefe der Aufenthalt verlangt."
+      },
+      {
+       "nr": "8.1.3",
+       "titel": "Betrachtungszeitraum",
+       "kern": "Festlegen, ob Ausgangslage, Reise, Periode, Kampagne, Kundenphase oder strategische Etappe vorbereitet beziehungsweise ausgewertet wird."
+      },
+      {
+       "nr": "8.1.4",
+       "titel": "Sicher festmachen",
+       "kern": "Dringende Aufgaben, Kundenpflichten, Vertretung und Erreichbarkeit so ordnen, dass echte Reflexion ohne vermeidbares Risiko möglich wird."
+      },
+      {
+       "nr": "8.1.5",
+       "titel": "Abstand und Entschleunigung",
+       "kern": "Operative Hektik, Rechtfertigungsdruck und vorschnelle Lösungen unterbrechen, um Beobachtung und Denken wieder zu ermöglichen."
+      },
+      {
+       "nr": "8.1.6",
+       "titel": "Hafenrhythmen",
+       "kern": "Tages-, Wochen-, Monats-, Quartals- und Jahreshafen als abgestufte Controlling- und Reflexionsroutinen definieren."
+      },
+      {
+       "nr": "8.1.7",
+       "titel": "Hafengemeinschaft und Rollen",
+       "kern": "Kapitän, Crew, Verantwortliche, andere Unternehmer-Kapitäne, Partner, Fachleute oder externe Lotsen passend zum Hafenzweck einbeziehen."
+      },
+      {
+       "nr": "8.1.8",
+       "titel": "Hafenauftrag",
+       "kern": "Fragestellungen, Datenbedarf, Gesprächsregeln, Zeitbudget und erwartete Entscheidungen vor Beginn verbindlich festhalten."
+      }
+     ]
+    },
+    {
+     "nr": "8.2",
+     "titel": "Logbuch",
+     "leitfrage": "Welche Beobachtungen, Aktivitäten, Ergebnisse und Lernerfahrungen müssen sichtbar werden?",
+     "kernfunktion": "Bündelt Daten, Erfolge, Abweichungen, Ereignisse und qualitative Erkenntnisse.",
+     "ergebnis": "Gesamtlogbuch mit verlässlicher Datengrundlage.",
+     "bausteine": [
+      {
+       "nr": "8.2.1",
+       "titel": "Ziel-Ist-Vergleich",
+       "kern": "Ergebnisse gegen KOMPASS-Ziele, SEXTANT-Annahmen und vereinbarte Sollwerte prüfen, ohne Abweichungen vorschnell zu bewerten."
+      },
+      {
+       "nr": "8.2.2",
+       "titel": "Vier Scorecard-Perspektiven",
+       "kern": "Finanzen, Kunden, Prozesse sowie Lernen und Entwicklung als ausgewogene Sicht auf Unternehmensleistung verbinden."
+      },
+      {
+       "nr": "8.2.3",
+       "titel": "Vier Resonanzbilanzen",
+       "kern": "Schatz-, Resonanz-, Leistungs- und Zukunftsbilanz als maritime Übersetzung der Balanced Scorecard führen."
+      },
+      {
+       "nr": "8.2.4",
+       "titel": "Acht Bordinstrumente",
+       "kern": "Für ANKER bis HAFEN je einen Hauptindikator und höchstens zwei bis drei unterstützende Belege definieren."
+      },
+      {
+       "nr": "8.2.5",
+       "titel": "Früh- und Spätindikatoren",
+       "kern": "Führende Signale wie Aktivität, Resonanz oder Pipeline von nachlaufenden Ergebnissen wie Ertrag, Kundenwert und Liquidität unterscheiden."
+      },
+      {
+       "nr": "8.2.6",
+       "titel": "Soll, Ist und Trend",
+       "kern": "Zielwert, Istwert, Vorperiode, Entwicklungstendenz und Aussagegrenze in einer verständlichen Ampellogik darstellen."
+      },
+      {
+       "nr": "8.2.7",
+       "titel": "Abweichung und Prognose",
+       "kern": "Ursachenhypothesen, Risiken, Chancen und erwartete Entwicklung erfassen, ohne Prognosen als Gewissheit auszugeben."
+      },
+      {
+       "nr": "8.2.8",
+       "titel": "Kapitänslogbuch",
+       "kern": "Zahlen, Beobachtungen, Entscheidungen, Erfolge, Fehler, Lernpunkte und nächste Prüfzeitpunkte in einem gemeinsamen Logbuch sichern."
+      }
+     ]
+    },
+    {
+     "nr": "8.3",
+     "titel": "Schatzsicherung",
+     "leitfrage": "Welche wirtschaftlichen und immateriellen Ergebnisse müssen gesichert werden?",
+     "kernfunktion": "Sichert Liquidität, Ertrag, Wissen, Daten, Beziehungen, Rechte und Wiederholbarkeit.",
+     "ergebnis": "Schatzbilanz und Sicherungsmaßnahmen.",
+     "bausteine": [
+      {
+       "nr": "8.3.1",
+       "titel": "Umsatz und Nachfragewert",
+       "kern": "Umsatz nach Wunschkunden, Kernangeboten, Quellen und Perioden auswerten und Einmaleffekte von tragfähiger Nachfrage trennen."
+      },
+      {
+       "nr": "8.3.2",
+       "titel": "Deckungsbeitrag und Ertrag",
+       "kern": "Prüfen, welche Leistungen nach direkten Kosten, Zeitaufwand und Lieferbelastung tatsächlich zum Ergebnis beitragen."
+      },
+      {
+       "nr": "8.3.3",
+       "titel": "Liquidität und Zahlungsfähigkeit",
+       "kern": "Kontostand, fällige Forderungen, Verpflichtungen, Zahlungsziele und Liquiditätsvorschau als Überlebensinstrument führen."
+      },
+      {
+       "nr": "8.3.4",
+       "titel": "Rücklagen und Sicherheit",
+       "kern": "Steuern, Investitionen, Ausfälle, Krisen und unternehmerische Risiken durch bewusste Reserven und Notfallspielräume absichern."
+      },
+      {
+       "nr": "8.3.5",
+       "titel": "Kundenwert und Wiederholung",
+       "kern": "Wiederkauf, Folgeaufträge, Kundenlebensdauer, Empfehlung und Betreuungsaufwand gemeinsam betrachten."
+      },
+      {
+       "nr": "8.3.6",
+       "titel": "Geschaffene Vermögenswerte",
+       "kern": "Kontakte, Beziehungen, Marke, Wissen, Inhalte, Daten, Prozesse, Rechte, Systeme und Partnerschaften als Unternehmenswert sichtbar machen."
+      },
+      {
+       "nr": "8.3.7",
+       "titel": "Verteilen und reinvestieren",
+       "kern": "Entnahmen, Anerkennung, Bonus, Tilgung, Rücklage, Weiterbildung, Technik und Wachstumsinvestitionen bewusst priorisieren."
+      },
+      {
+       "nr": "8.3.8",
+       "titel": "Schatzentscheidung",
+       "kern": "Festlegen, welcher Wert gesichert, zur Bank gebracht, ausgeschüttet, reinvestiert oder für die nächste Reise reserviert wird."
+      }
+     ]
+    },
+    {
+     "nr": "8.4",
+     "titel": "Erfolgswürdigung",
+     "leitfrage": "Welche Fortschritte und Beiträge verdienen Anerkennung und Feier?",
+     "kernfunktion": "Macht Erfolge sichtbar, stärkt Motivation und würdigt Team, Partner und Kunden.",
+     "ergebnis": "Erfolgsbilanz und bewusstes Würdigungsritual.",
+     "bausteine": [
+      {
+       "nr": "8.4.1",
+       "titel": "Fortschritt sichtbar machen",
+       "kern": "Aus kleinen und großen Ergebnissen eine nachvollziehbare Vorher-Nachher-Geschichte bilden, statt nur auf das nächste Defizit zu schauen."
+      },
+      {
+       "nr": "8.4.2",
+       "titel": "Erfolgskriterien",
+       "kern": "Wirtschaftlichen Erfolg, Kundenerfolg, Lernfortschritt, Beziehung, Lebensqualität und persönliche Entwicklung bewusst unterscheiden."
+      },
+      {
+       "nr": "8.4.3",
+       "titel": "Kundenerfolg würdigen",
+       "kern": "Dokumentieren, welchen konkreten Nutzen Kunden erfahren haben und welche Aussagen durch belastbare Belege gestützt werden."
+      },
+      {
+       "nr": "8.4.4",
+       "titel": "Crew und Partner anerkennen",
+       "kern": "Beiträge, Verantwortung, Zusammenarbeit, Mut und Verlässlichkeit von Mitarbeitenden und Partnern konkret benennen."
+      },
+      {
+       "nr": "8.4.5",
+       "titel": "Dankbarkeit und Zugehörigkeit",
+       "kern": "Kunden, Unterstützer, Familie, Netzwerk und eigene Leistung als Teil des Erfolgs bewusst wahrnehmen und wertschätzen."
+      },
+      {
+       "nr": "8.4.6",
+       "titel": "Hafenfest und Belohnung",
+       "kern": "Passende Rituale, gemeinsame Zeit, persönliche Belohnung oder sichtbare Meilensteine nutzen, ohne wirtschaftliche Vernunft zu verlassen."
+      },
+      {
+       "nr": "8.4.7",
+       "titel": "Vom Erfolg lernen",
+       "kern": "Ermitteln, welche Entscheidungen, Bedingungen, Fähigkeiten und Verhaltensweisen zum Erfolg beigetragen haben und wiederholbar sind."
+      },
+      {
+       "nr": "8.4.8",
+       "titel": "Erfolgschronik",
+       "kern": "Erfolge, Kundenfälle, Referenzen, Bilder, Kennzahlen und Geschichten rechtssicher für Motivation, Marke und zukünftiges Lernen archivieren."
+      }
+     ]
+    },
+    {
+     "nr": "8.5",
+     "titel": "Schiffsinspektion",
+     "leitfrage": "Wo ist das Gesamtsystem stabil, überlastet, undicht oder gefährdet?",
+     "kernfunktion": "Prüft Strategie, Markt, Umsetzung, Kommunikation, Vertrieb, Sichtbarkeit, Finanzen und Belastung.",
+     "ergebnis": "Schiffs-TÜV mit priorisiertem Systemengpass.",
+     "bausteine": [
+      {
+       "nr": "8.5.1",
+       "titel": "Größtes Leck",
+       "kern": "Den Engpass identifizieren, der Gesamtleistung, Sicherheit oder Wirtschaftlichkeit derzeit am stärksten begrenzt."
+      },
+      {
+       "nr": "8.5.2",
+       "titel": "Angebots- und Portfoliotest",
+       "kern": "Nachfrage, Nutzen, Preis, Marge, Lieferfähigkeit und strategische Passung der Angebote aus der gefahrenen Realität prüfen."
+      },
+      {
+       "nr": "8.5.3",
+       "titel": "Vertriebs- und Pipelinezustand",
+       "kern": "Kontaktquellen, Stufen, Verweildauer, Abschlussquote, Auftragsqualität und Prognose aus dem SCHATZPLAN aggregieren."
+      },
+      {
+       "nr": "8.5.4",
+       "titel": "Markt- und Resonanzkette",
+       "kern": "Kundenverständnis, Botschaft, Sichtbarkeit, qualifizierte Reaktion, Anfrage und Kauf als zusammenhängende Wirkungskette untersuchen."
+      },
+      {
+       "nr": "8.5.5",
+       "titel": "Prozess- und Qualitätszustand",
+       "kern": "Durchlaufzeit, Fehler, Nacharbeit, Beschwerden, Termintreue, Kundenerlebnis und interne Reibung sichtbar machen."
+      },
+      {
+       "nr": "8.5.6",
+       "titel": "Technik, Daten und Recht",
+       "kern": "Systemverfügbarkeit, Datengüte, Datenschutz, Informationssicherheit, Rechte, Freigaben und regulatorische Veränderungen prüfen."
+      },
+      {
+       "nr": "8.5.7",
+       "titel": "Kapazität und Abhängigkeit",
+       "kern": "Auslastung, Schlüsselpersonen, Lieferanten, Plattformen, Finanzierung und andere kritische Abhängigkeiten bewerten."
+      },
+      {
+       "nr": "8.5.8",
+       "titel": "Inspektionsbericht",
+       "kern": "Befunde nach Risiko, Wirkung, Dringlichkeit und Reparaturaufwand priorisieren und den ersten Werftauftrag bestimmen."
+      }
+     ]
+    },
+    {
+     "nr": "8.6",
+     "titel": "Regeneration",
+     "leitfrage": "Was brauchen Kapitän, Crew und System, um wieder leistungsfähig zu werden?",
+     "kernfunktion": "Plant Erholung, Entlastung, soziale Unterstützung und organisatorische Resilienz.",
+     "ergebnis": "Regenerations- und Stabilitätsplan.",
+     "bausteine": [
+      {
+       "nr": "8.6.1",
+       "titel": "Belastungsbild",
+       "kern": "Arbeitsmenge, Zeitdruck, emotionale Last, Konflikte, Unsicherheit und private Auswirkungen aus Sicht von Kapitän und Crew erfassen."
+      },
+      {
+       "nr": "8.6.2",
+       "titel": "Kapitänsenergie",
+       "kern": "Gesundheit, Konzentration, Entscheidungsfähigkeit, Sinn, Freude und persönliche Grenzen als Voraussetzung nachhaltiger Führung betrachten."
+      },
+      {
+       "nr": "8.6.3",
+       "titel": "Crewklima und Zusammenarbeit",
+       "kern": "Vertrauen, Klarheit, Verantwortung, Kommunikation, Konfliktfähigkeit und gegenseitige Unterstützung im Team prüfen."
+      },
+      {
+       "nr": "8.6.4",
+       "titel": "Ruhe und Erholung",
+       "kern": "Erholung, freie Tage, Schlaf, Urlaub, Unerreichbarkeit und bewusste Pausen als produktive Systempflege planen."
+      },
+      {
+       "nr": "8.6.5",
+       "titel": "Vertretung und Ausfallsicherheit",
+       "kern": "Wissen, Vollmachten, Übergaben, Dokumentation und Notfallvertretung so gestalten, dass Pause wirklich möglich wird."
+      },
+      {
+       "nr": "8.6.6",
+       "titel": "Kapitänsaustausch und Lernen",
+       "kern": "Erfahrungen, Perspektiven, fehlende Fähigkeiten, neue Rollen und Weiterbildung auch im geschützten Austausch mit anderen Unternehmern und Lotsen an der nächsten Route ausrichten."
+      },
+      {
+       "nr": "8.6.7",
+       "titel": "Reflexions- und Fehlerkultur",
+       "kern": "Offen über Fehler, Zweifel, Überforderung und Lernbedarf sprechen, ohne Kennzahlen zur persönlichen Wertmessung zu machen."
+      },
+      {
+       "nr": "8.6.8",
+       "titel": "Regenerationsplan",
+       "kern": "Konkrete Maßnahmen, Verantwortliche, Schutzzeiten und Rückkehrkriterien für eine belastbare nächste Reise festlegen."
+      }
+     ]
+    },
+    {
+     "nr": "8.7",
+     "titel": "Werft",
+     "leitfrage": "Welche Reparaturen, Verbesserungen oder Umbauten haben jetzt Priorität?",
+     "kernfunktion": "Übersetzt Befunde über PDCA in konkrete Korrektur- und Entwicklungsprojekte.",
+     "ergebnis": "Werftplan mit Verantwortlichen, Fristen und Prüfkriterien.",
+     "bausteine": [
+      {
+       "nr": "8.7.1",
+       "titel": "PDCA als Lernschleife",
+       "kern": "Plan, Do, Check und Act als wiederkehrenden Verbesserungszyklus verstehen, nicht als einmaliges Projekt mit Endstempel."
+      },
+      {
+       "nr": "8.7.2",
+       "titel": "PLAN – Hypothese und Ziel",
+       "kern": "Problem, Ursache, gewünschte Wirkung, Messgröße, Verantwortliche, Ressourcen und Testgrenze vor einer Veränderung definieren."
+      },
+      {
+       "nr": "8.7.3",
+       "titel": "DO – begrenzter Versuch",
+       "kern": "Verbesserung in geeignetem Umfang umsetzen, Beobachtungen dokumentieren und unnötige Vollskalierung vor dem Lernen vermeiden."
+      },
+      {
+       "nr": "8.7.4",
+       "titel": "CHECK – Wirkung prüfen",
+       "kern": "Ergebnis, Nebenwirkung, Kundennutzen, Aufwand, Risiko und Aussagekraft der Daten gegen die Hypothese vergleichen."
+      },
+      {
+       "nr": "8.7.5",
+       "titel": "ACT – lernen und verankern",
+       "kern": "Wirksames standardisieren und skalieren, Unwirksames anpassen oder beenden und offene Fragen in den nächsten Zyklus überführen."
+      },
+      {
+       "nr": "8.7.6",
+       "titel": "Markt- und KI-Radar",
+       "kern": "Kundenverhalten, Wettbewerb, Regulierung, Technologie und KI-Fähigkeiten regelmäßig auf Chancen, Risiken und überholte Prozesse prüfen."
+      },
+      {
+       "nr": "8.7.7",
+       "titel": "KVP, Automatisierung und Skalierung",
+       "kern": "Kleine Verbesserungen, Standards, Delegation, Automatisierung und Wachstum nur dort einsetzen, wo Qualität und Wirtschaftlichkeit belegt sind."
+      },
+      {
+       "nr": "8.7.8",
+       "titel": "Werftplan",
+       "kern": "Reparaturen, Tests, Verantwortliche, Termine, Budget, Schutzgates und erneute CHECK-Termine in einem priorisierten Plan bündeln."
+      }
+     ]
+    },
+    {
+     "nr": "8.8",
+     "titel": "Neue Route",
+     "leitfrage": "Welche Erkenntnisse verändern Ziele, Prioritäten und den nächsten Reiseabschnitt?",
+     "kernfunktion": "Verdichtet Lernen in 90-Tage-Route, nächste Ziele, Entscheidungen und Rückgaben an die Module.",
+     "ergebnis": "Neue Route mit Prioritäten und erstem 72-Stunden-Schritt.",
+     "bausteine": [
+      {
+       "nr": "8.8.1",
+       "titel": "Erkenntnisse verdichten",
+       "kern": "Aus Zahlen, Rückmeldungen, Erfolgen, Fehlern und Marktveränderungen wenige entscheidungsrelevante Lernpunkte ableiten."
+      },
+      {
+       "nr": "8.8.2",
+       "titel": "Erfolgsdefinition aktualisieren",
+       "kern": "Prüfen, ob wirtschaftliche, persönliche und kundenbezogene Erfolgsmaßstäbe weiterhin gelten oder bewusst angepasst werden müssen."
+      },
+      {
+       "nr": "8.8.3",
+       "titel": "Kurs- und Businessplanabgleich",
+       "kern": "Neue Erkenntnisse an ANKER, KOMPASS und SEXTANT zurückgeben und Ziele, Position, Geschäftsmodell sowie Businessplan nur bei belastbarem Grund fortschreiben."
+      },
+      {
+       "nr": "8.8.4",
+       "titel": "Engpass und Haupthebel",
+       "kern": "Eine zentrale Begrenzung und höchstens wenige unterstützende Hebel als Priorität der nächsten Reise auswählen."
+      },
+      {
+       "nr": "8.8.5",
+       "titel": "Ressourcen- und Investitionsentscheidung",
+       "kern": "Zeit, Geld, Menschen, Technik, KI, Weiterbildung und Partnerschaften passend zum neuen Kurs reservieren."
+      },
+      {
+       "nr": "8.8.6",
+       "titel": "90-Tage-Route und Wochenziele",
+       "kern": "Strategische Entscheidung in Ergebnisse, Meilensteine, Wochenziele, Verantwortliche und erste 72-Stunden-Schritte übersetzen."
+      },
+      {
+       "nr": "8.8.7",
+       "titel": "Entscheidungs- und Notfallgates",
+       "kern": "Abbruch-, Anpassungs-, Investitions- und Eskalationspunkte festlegen, damit Hoffnung nicht unbemerkt zur Strategie wird."
+      },
+      {
+       "nr": "8.8.8",
+       "titel": "Ablegen und Kreislauf schließen",
+       "kern": "Mit dem Auslaufklar-Check den Hafenaufenthalt formal beenden, nächste Prüftermine setzen und mit gestärktem ANKER erneut in den Navigator-Kreislauf starten."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
