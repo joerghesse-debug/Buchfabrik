@@ -16,5 +16,7 @@ def put(tag, body):
     s = pat.sub(lambda m: m.group(1) + body + m.group(2), s, count=1)
 put('satzjs', '\n' + satz + '\n')
 put('bsp', bsp)
+ag = json.dumps(json.loads((R / 'config/agenten.json').read_text()), ensure_ascii=False).replace('<', '\\u003c')
+put('acfg', ag)
 studio.write_text(s)
 print('eingebettet:', len(satz), 'Zeichen Setzer,', len(bsp), 'Zeichen Beispiel')
