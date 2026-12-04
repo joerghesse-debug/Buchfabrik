@@ -1,0 +1,39 @@
+# Master-Check der Buchfabrik
+
+Der Master-Check wird nach mehreren Arbeitsschritten fortgeschrieben. Die Daten stehen in `config/mastercheck.json`, und das Studio zeigt sie unter **Master-Check** als Ampel an.
+
+**Regeln:** Skala 1 bis 10. Rot bis 4, Gelb 5 bis 7, Grün ab 8. Jede Note braucht einen Beleg: getestet, im Konto erprobt oder offen. Was nicht getestet ist, bekommt keine gute Note. Zu jeder Dimension steht konkret, was für Gelb und für Grün erfüllt sein muss.
+
+## Runde 1 (04.12.2026): Schnitt 5,4
+
+| Dimension | Note | Ampel |
+|---|---|---|
+| Technische Qualität | 6 | Gelb |
+| Inhaltliche Qualität | 4 | Rot |
+| KI-Funktionalität | 6 | Gelb |
+| Prozess-Vollständigkeit | 7 | Gelb |
+| Bedienbarkeit (iPhone) | 5 | Gelb |
+| Gestaltung & Marke | 6 | Gelb |
+| Vertrieb & Vermarktung | 5 | Gelb |
+| Produktreife & Mandantenfähigkeit | 4 | Rot |
+
+Befunde, Anforderungen und nächste Schritte je Dimension stehen in `config/mastercheck.json`.
+
+## Fachprüfung des Ablaufs (Runde 1)
+
+### Aus Sicht eines Buchverlags
+- **Umgesetzt:** Für jedes Produkt gibt es Stationen wie im Verlag: Markt & Titel, Inhalt, Lektorat (Inhalt, Stil, Korrektorat, Fakten, Recht), Cover & Umschlag, Veröffentlichung (ISBN-Weg, Metadaten, Impressum, Pflichtexemplar, Checkliste) und Vermarktung. Jede Station hat eine Freigabe.
+- **Offen:** Kalkulation je Produkt (Druckkosten, Marge, Honorar). Programmplanung mit Erscheinungsterminen über alle Produkte. Umschlag-PDF mit Rückenbreite. Lektoratsbefunde gehen noch nicht direkt in den Text.
+
+### Aus Sicht eines Markenentwicklers
+- **Umgesetzt:** Neuer Agent Markenentwickler. Das Brand-Kit steuert alle Vorschauen. Abgeleitete Produkte sind mit ihrer Quelle verknüpft, damit die Sprache einheitlich bleibt.
+- **Offen:** Reihenoptik und Namenslogik für die 8 Impulsbücher. Markenarchitektur (Dachmarke, Reihen, Produkte). Das Stilprofil des Mandanten ist leer.
+
+### Aus Sicht eines Vertriebsprofis
+- **Umgesetzt:** Vermarktungsplan je Produkt mit Launch-Wochen. Ableitungen wie Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar. Webinar mit Angebot und Abschluss. CSV-Plan für die WhatsApp-Serie.
+- **Offen:** Handlungsaufruf mit QR oder Link in jedem Produkt. Die Produkttreppe muss im eigenen Angebot enden. Kennzahlen je Launch. Keine Anbindung an Shop, Newsletter oder CRM.
+
+## Verlauf
+| Runde | Datum | Schnitt | Änderung |
+|---|---|---|---|
+| 1 | 04.12.2026 | 5,4 | Produkt-Cockpit, 19 Produktarten, Duplikat-Bereinigung, Master-Check eingeführt |

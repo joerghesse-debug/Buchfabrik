@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const errs=[];const p=await b.newPage({viewport:{width:390,height:900}});p.on('pageerror',e=>errs.push(e.message));
+await p.addInitScript(()=>{const pr=[];for(let i=0;i<48;i++)['impuls','work'].forEach(t=>pr.push({id:'x'+i+t,typ:t,modul:'Anker',titel:(t==='impuls'?'Impulsbuch':'Workbook')+' Anker',format:'DIN A5',preis:7.9}));pr[5].texte={'1.1':1};
+const store={stand:{mandant:{name:'J',wer:'w'},brand:{farben:[]},layout:{},projekte:[{id:'p1',name:'P',idee:'i',module:['Anker'],produkte:pr,sketche:[]}],aktiv:'p1',step:5},['text-'+pr[5].id+'-1.1']:{seiten:['## Hallo\nText eins','b']}};window.__store=store;window.__q=[];
+const col={doc:id=>({get:async()=>({exists:!!store[id],data:()=>store[id]}),set:async d=>{store[id]=JSON.parse(JSON.stringify(d))}}),get:async()=>({docs:Object.keys(store).map(k=>({id:k,data:()=>store[k]}))})};
+const sample=async(q,o)=>{window.__q.push(q);return {text:'## Inhaltslektorat\n- ok'}};window.claude={use:async n=>n==='db'?{collection:()=>col}:n==='user'?{id:async()=>'u1'}:n==='sample'?sample:null}});
+await p.goto('file://'+require('path').resolve(__dirname,'../app/studio.html'));await p.waitForTimeout(500);
+const before=await p.$$eval('[data-popen]',e=>e.length);const btn=await p.$eval('[data-act=dedupe]',e=>e.textContent);await p.click('[data-act=dedupe]');await p.waitForTimeout(50);
+const after=await p.$$eval('[data-popen]',e=>e.length);const kept=await p.evaluate(()=>[...document.querySelectorAll('[data-popen]')].map(e=>e.dataset.popen));
+await p.click(`[data-popen="${kept[1]}"]`);await p.click('[data-cks=lektorat]');await p.waitForTimeout(50);await p.click('[data-ckai=lektorat]');await p.waitForTimeout(150);
+const lq=await p.evaluate(()=>__q[__q.length-1].includes('Text eins'));console.log({before,btn,after,kept,lq,errs});await b.close()})();

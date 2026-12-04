@@ -1,0 +1,166 @@
+{
+  "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
+  "stand": "04.12.2026",
+  "runde": 1,
+  "urteil": "Die Fabrik deckt jetzt den ganzen Weg ab, von der Idee bis zur Vermarktung, und kann 19 Produktarten anlegen. Ein Produkt, das man verkaufen kann, ist trotzdem noch nicht entstanden. Echte KI-Ergebnisse in deinem Konto sind bisher nicht geprüft, das Stilprofil ist leer, und für Umschlag-PDF und Upload fehlt noch die Technik. Die Gesamtnote ist ehrlich gelb mit roten Stellen.",
+  "dimensionen": [
+    {
+      "id": "technik",
+      "name": "Technische Qualität",
+      "note": 6,
+      "kurz": "Stabil in den Browsertests, aber eine einzige große Datei ohne Testpaket im Repository.",
+      "befunde": [
+        "Alle Ansichten laufen ohne Fehler auf Desktop und mit 390 px Breite (Browsertests mit nachgebildeter KI).",
+        "Speichern pro Nutzer funktioniert; du hast es im Konto bestätigt. Produkt-Inhalte liegen in eigenen Dokumenten (prod-…).",
+        "Die Studio-Datei ist rund 245 KB groß, und alles steckt in einer Datei. Jede Änderung kann Nebenwirkungen haben.",
+        "Drei Browsertests liegen jetzt im Repository (tests/). Sie laufen aber nicht automatisch vor jeder Veröffentlichung.",
+        "Die Druck-PDF entsteht nur über den Setzer im Chat, nicht per Knopf im Studio."
+      ],
+      "gelb": "Keine Fehler in der Konsole, Speichern bestätigt, alle Schritte auf dem iPhone bedienbar.",
+      "gruen": "Testpaket im Repository, das vor jeder Veröffentlichung läuft; Ende-zu-Ende-Test im echten Konto; Export aller Daten als Sicherung; PDF-Erzeugung ohne Umweg über den Chat.",
+      "naechste": [
+        "Tests automatisch vor jeder Veröffentlichung laufen lassen.",
+        "Sicherung: alle Daten eines Mandanten als Datei exportieren.",
+        "Studio-Datei in Module aufteilen, sobald die Struktur steht."
+      ]
+    },
+    {
+      "id": "inhalt",
+      "name": "Inhaltliche Qualität",
+      "note": 4,
+      "kurz": "Die Regeln gegen erfundene Fakten und KI-Floskeln stehen. Ein echter, geprüfter Text fehlt noch.",
+      "befunde": [
+        "Kein einziges Kapitel und kein Produkt in deinem Konto hat bisher einen freigegebenen KI-Text.",
+        "Dein Stilprofil (Ansprache, Textproben, No-Go-Liste) ist leer. Ohne Textproben klingen Texte zwangsläufig allgemeiner.",
+        "Belegpflicht ist in den Anweisungen verankert, aber Quellen prüft im Studio niemand automatisch. Web-Recherche geht nur über den Chat.",
+        "Die neue Lektoratsrunde prüft mit fünf Rollen, setzt aber keine Korrekturen selbst um. Das ist bewusst so, kostet dich aber Zeit."
+      ],
+      "gelb": "Stilprofil mit mindestens 3 echten Textproben; ein Kapitel, das du als 'klingt nach mir' freigibst; jede Studie mit Quelle.",
+      "gruen": "Drei Kapitel und zwei Nicht-Buch-Produkte von dir freigegeben, Lektoratsrunde ohne schweren Befund, Faktenliste mit geprüften Quellen, Testleser-Rückmeldung eingeholt.",
+      "naechste": [
+        "Stilprofil ausfüllen: 3 Textproben aus deinen Newslettern oder WhatsApp-Impulsen einfügen.",
+        "Kapitel 1.1 mit dem Texter schreiben, Lektoratsrunde laufen lassen, Ergebnis bewerten.",
+        "Web-Recherche für Modul Anker im Chat beauftragen."
+      ]
+    },
+    {
+      "id": "ki",
+      "name": "KI-Funktionalität",
+      "note": 6,
+      "kurz": "Benannte Agenten auf jeder Station, trainierbar. Die neuen Cockpit-Aufträge sind nur mit nachgebildeter KI getestet.",
+      "befunde": [
+        "43 Agenten mit Profil, Regeln und Beispielen; jeder bekommt sein Profil und deine Trainingsregeln bei jedem Auftrag mit.",
+        "Jede Station: Briefing, Entwurf, Rückmeldung, Überarbeitung, Freigabe. Handänderungen bleiben bei der Überarbeitung erhalten.",
+        "Die Vorschauen (Folien, Poster, Flyer, Serie, Cover) verlassen sich darauf, dass die KI den vorgegebenen Aufbau einhält. Weicht sie ab, sieht die Vorschau leer oder schief aus. Der Text bleibt aber immer bearbeitbar.",
+        "Die KI im Studio kann nicht im Internet suchen. Marktdaten, Titelfreiheit und Preise sind deshalb Wissen der KI oder Recherche im Chat."
+      ],
+      "gelb": "Jede Station liefert in deinem Konto einen brauchbaren Entwurf; Überarbeiten verändert gezielt nur das Gewünschte.",
+      "gruen": "Bei 10 echten Aufträgen hält die KI den Aufbau ein; trainierte Regeln wirken nachweisbar; Recherche-Ergebnisse fließen automatisch ins Material.",
+      "naechste": [
+        "Im Konto je einen Entwurf für Flyer, Poster, Folien und Tagesimpulse erstellen und mir Abweichungen melden.",
+        "Vorschau robuster machen, falls die KI vom Aufbau abweicht (nach den ersten echten Ergebnissen)."
+      ]
+    },
+    {
+      "id": "prozess",
+      "name": "Prozess-Vollständigkeit",
+      "note": 7,
+      "kurz": "Alle 15 Phasen haben jetzt eine Arbeitsfläche. Umschlag-PDF und Upload fehlen.",
+      "befunde": [
+        "Neu im Cockpit: Markt & Titel, Lektorat, Cover & Umschlag, Veröffentlichung, Vermarktung, für jede Produktart.",
+        "Bücher: Konzept, Kapitelwerkstatt, Texter, Satz und Innenteil-PDF sind durchgängig.",
+        "Es fehlt die druckfertige Umschlag-PDF mit Rückenbreite. Die Vorschau ist schematisch.",
+        "ISBN-Kauf, VLB-Meldung und Upload zu KDP oder BoD macht weiterhin der Mensch. Das Studio liefert Daten und Checkliste.",
+        "Eine Kalkulation je Produkt (Druckkosten, Marge, Honorar) fehlt."
+      ],
+      "gelb": "Jede Phase hat eine Arbeitsfläche mit Freigabe.",
+      "gruen": "Ein Buch läuft komplett durch bis zu Innenteil- und Umschlag-PDF; Kalkulation je Produkt; Freigabe-Übersicht über alle Produkte.",
+      "naechste": [
+        "Umschlag-PDF im Setzer (Rückenbreite aus Seitenzahl und Papier).",
+        "Kalkulation in der Station Veröffentlichung.",
+        "Übersicht: welche Produkte stehen auf welcher Station."
+      ]
+    },
+    {
+      "id": "bedienung",
+      "name": "Bedienbarkeit (iPhone)",
+      "note": 5,
+      "kurz": "Du hast vorhin nicht arbeiten können. Das ist jetzt behoben, aber noch nicht von dir bestätigt.",
+      "befunde": [
+        "Bisher: 'Je Modul' legte bei jedem Tipp alles neu an. Dadurch gibt es in deinem Konto rund 96 doppelte Produkte. Jetzt wird nur noch Fehlendes angelegt, und ein Knopf entfernt Doppelte.",
+        "Bisher gab es für die meisten Produktarten keinen Ort zum Arbeiten. Jetzt hat jedes Produkt den Knopf Öffnen und kommt damit ins Cockpit.",
+        "Neun Schritte passen auf dem iPhone nicht nebeneinander; die Leiste muss seitlich gewischt werden.",
+        "Lange Seiten mit vielen Feldern; Diktat geht auf dem iPhone über das Tastatur-Mikrofon."
+      ],
+      "gelb": "Du kannst jedes Produkt auf dem iPhone anlegen, öffnen und eine Station bis zur Freigabe bearbeiten.",
+      "gruen": "Eine Person ohne Einweisung schafft ein Produkt von Anlegen bis Freigabe ohne Hilfe; nichts doppelt; jeder Knopf erklärt, was er tut.",
+      "naechste": [
+        "Du: Doppelte entfernen, ein Produkt anlegen, öffnen, eine Station freigeben, Rückmeldung geben.",
+        "Startseite 'Was ist als Nächstes dran?' über alle Produkte."
+      ]
+    },
+    {
+      "id": "marke",
+      "name": "Gestaltung & Marke",
+      "note": 6,
+      "kurz": "Brand-Kit fließt in Seiten und Vorschauen. Covers und Poster sind noch einfache Entwürfe, keine fertige Gestaltung.",
+      "befunde": [
+        "Farben und Schriften aus dem Brand-Kit steuern Buchseiten, Flyer, Poster, Folien und Serienkarten.",
+        "Die Seitengestaltung der Bücher ist durchdacht (Boxen, Flipchart, Signatur 'Lotsentipp').",
+        "Cover-, Flyer- und Postervorschau sind einfache Vorlagen. Eine Grafikerin würde sie überarbeiten.",
+        "Bilder entstehen nicht im Studio; es gibt Bildideen und Motivbeschreibungen.",
+        "Reihenoptik über alle 8 Impulsbücher ist nicht festgelegt."
+      ],
+      "gelb": "Alle Produkte zeigen Marke und Farben einheitlich.",
+      "gruen": "Reihenoptik festgelegt; Cover-Vorlage, die als Thumbnail bei Amazon lesbar ist; Druckdaten für Flyer und Poster mit Beschnitt.",
+      "naechste": [
+        "Reihenoptik der Impulsbücher festlegen (Markenentwickler + Art Director).",
+        "Flyer und Poster über den Setzer mit Beschnitt als PDF."
+      ]
+    },
+    {
+      "id": "vertrieb",
+      "name": "Vertrieb & Vermarktung",
+      "note": 5,
+      "kurz": "Plan, Ableitungen und WhatsApp-Serie sind da. Kein Kanal ist direkt angebunden, Ergebnisse werden nicht gemessen.",
+      "befunde": [
+        "Vermarktungsplan je Produkt mit Launch-Wochen, Kanälen und Beispielbeiträgen.",
+        "Aus jedem Produkt lassen sich Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar ableiten und verknüpfen.",
+        "Tagesimpulse als Tabelle (CSV) mit Datum; WhatsApp selbst kann das Studio nicht befüllen. Du überträgst die Texte in deinen Kalender.",
+        "Keine Verbindung zu Amazon, Shop, Newsletter oder CRM; keine Kennzahlen."
+      ],
+      "gelb": "Für jedes Produkt gibt es Plan, Texte und Material für mindestens zwei Kanäle.",
+      "gruen": "Produkttreppe endet nachweisbar im Angebot (Seminar, Beratung); jedes Produkt hat einen Handlungsaufruf mit QR oder Link; Kennzahlen werden erfasst.",
+      "naechste": [
+        "Je Produkt einen Handlungsaufruf (QR, Link) festlegen.",
+        "Kennzahlenblatt je Launch."
+      ]
+    },
+    {
+      "id": "reife",
+      "name": "Produktreife & Mandantenfähigkeit",
+      "note": 4,
+      "kurz": "Für dich als ersten Mandanten nutzbar. Für weitere Mandanten fehlt das Fundament.",
+      "befunde": [
+        "Daten liegen pro angemeldetem Nutzer getrennt; mehrere Projekte sind möglich.",
+        "Keine Rollen (Autor, Lektor, Grafik), keine gemeinsame Arbeit an einem Projekt, keine Freigabe durch Dritte.",
+        "Keine Datensicherung als Datei, keine Versionen von Texten.",
+        "Ein leeres zweites Projekt liegt in deinem Konto; Projekte lassen sich noch nicht löschen."
+      ],
+      "gelb": "Ein zweiter Mandant kann allein starten; Daten lassen sich sichern.",
+      "gruen": "Rollen und gemeinsame Projekte; Versionen und Wiederherstellen; Mandanten-Vorlagen; Datenschutz geklärt.",
+      "naechste": [
+        "Projekt löschen und Datensicherung einbauen.",
+        "Versionen für Kapiteltexte."
+      ]
+    }
+  ],
+  "verlauf": [
+    {
+      "runde": 1,
+      "datum": "04.12.2026",
+      "schnitt": "5,4",
+      "notiz": "Erster Master-Check nach Einbau von Produkt-Cockpit, 19 Produktarten und Ampeln."
+    }
+  ]
+}
