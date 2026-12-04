@@ -43,3 +43,7 @@ Befunde, Anforderungen und nächste Schritte je Dimension stehen in `config/mast
 Neu ist die Station **Vorlage** im Cockpit. Sie übernimmt vorhandene Manuskripte (.docx, .pdf, .txt, .md oder eingefügten Text), gliedert sie in Abschnitte, ordnet sie Kapiteln zu (KI-Vorschlag oder von Hand) und liefert eine Manuskript-Analyse mit Stärken, KI-Spuren, Belegbedarf, Lücken und Arbeitsplan. Kapitel-Architekt und Texter arbeiten dann auf dem zugeordneten Text auf.
 
 Die Noten bleiben gleich: Die Funktion ist nur mit nachgebildeter KI getestet. Ob Word- und PDF-Lesen in der iPhone-App lädt, ist offen.
+
+## Runde 3 (04.12.2026): Schnitt 5,4, unverändert
+
+Neu sind die Druckfarben im Brand-Kit: CMYK-Werte, Sonderfarben (Pantone/HKS) und ein Druckprofil. Das Studio prüft den Farbauftrag und warnt bei Text aus vier Farben. Der Setzer erzeugt mit `--cmyk` eine CMYK-PDF mit den exakt festgelegten Werten sowie TrimBox und BleedBox. Geprüft ist das mit Ghostscript und qpdf: keine RGB-Farben mehr, Werte übernommen. Gestaltung bleibt bei 6, bis echte CMYK-Werte eingetragen sind und eine Druckerei einen Andruck bestätigt hat.

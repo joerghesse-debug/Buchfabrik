@@ -1,7 +1,7 @@
 {
   "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
   "stand": "04.12.2026",
-  "runde": 2,
+  "runde": 3,
   "urteil": "Die Fabrik deckt jetzt den ganzen Weg ab, von der Idee bis zur Vermarktung, und kann 19 Produktarten anlegen. Ein Produkt, das man verkaufen kann, ist trotzdem noch nicht entstanden. Echte KI-Ergebnisse in deinem Konto sind bisher nicht geprüft, das Stilprofil ist leer, und für Umschlag-PDF und Upload fehlt noch die Technik. Die Gesamtnote ist ehrlich gelb mit roten Stellen.",
   "dimensionen": [
     {
@@ -109,15 +109,18 @@
       "note": 6,
       "kurz": "Brand-Kit fließt in Seiten und Vorschauen. Covers und Poster sind noch einfache Entwürfe, keine fertige Gestaltung.",
       "befunde": [
+        "Neu: CMYK-Werte, Sonderfarben und Druckprofil im Brand-Kit, mit Prüfung von Farbauftrag und Text aus vier Farben. Der Setzer schreibt die festgelegten CMYK-Werte exakt in die Druck-PDF (--cmyk), mit Endformat- und Beschnittrahmen (TrimBox/BleedBox).",
         "Farben und Schriften aus dem Brand-Kit steuern Buchseiten, Flyer, Poster, Folien und Serienkarten.",
         "Die Seitengestaltung der Bücher ist durchdacht (Boxen, Flipchart, Signatur 'Lotsentipp').",
         "Cover-, Flyer- und Postervorschau sind einfache Vorlagen. Eine Grafikerin würde sie überarbeiten.",
         "Bilder entstehen nicht im Studio; es gibt Bildideen und Motivbeschreibungen.",
-        "Reihenoptik über alle 8 Impulsbücher ist nicht festgelegt."
+        "Reihenoptik über alle 8 Impulsbücher ist nicht festgelegt.",
+        "Ohne das ICC-Profil der Druckerei rechnet der Setzer Grautöne und Bilder mit einem allgemeinen Profil um. Das ist nur ein Richtwert. Eine PDF/X-Datei mit eingebettetem Ausgabeprofil entsteht noch nicht."
       ],
       "gelb": "Alle Produkte zeigen Marke und Farben einheitlich.",
-      "gruen": "Reihenoptik festgelegt; Cover-Vorlage, die als Thumbnail bei Amazon lesbar ist; Druckdaten für Flyer und Poster mit Beschnitt.",
+      "gruen": "Reihenoptik festgelegt; Cover-Vorlage, die als Thumbnail bei Amazon lesbar ist; Druckdaten für Flyer und Poster mit Beschnitt; alle Markenfarben mit festgelegten CMYK-Werten; PDF/X mit Ausgabeprofil der Druckerei.",
       "naechste": [
+        "CMYK-Werte aus deinem Corporate Design eintragen (oder von der Grafikerin), Druckprofil mit der Druckerei klären, ICC-Profil der Druckerei hinterlegen.",
         "Reihenoptik der Impulsbücher festlegen (Markenentwickler + Art Director).",
         "Flyer und Poster über den Setzer mit Beschnitt als PDF."
       ]
@@ -171,6 +174,12 @@
       "datum": "04.12.2026",
       "schnitt": "5,4",
       "notiz": "Manuskript-Import (Station Vorlage) ergänzt. Noten unverändert, weil echte Ergebnisse in deinem Konto noch fehlen."
+    },
+    {
+      "runde": 3,
+      "datum": "04.12.2026",
+      "schnitt": "5,4",
+      "notiz": "Druckfarben (CMYK, Sonderfarben, Druckprofil) im Brand-Kit; Setzer erzeugt CMYK-PDF. Gestaltung bleibt 6, bis echte Werte eingetragen sind und eine Druckerei das Ergebnis bestätigt hat."
     }
   ]
 }

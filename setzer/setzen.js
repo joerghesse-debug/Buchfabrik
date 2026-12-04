@@ -5,12 +5,19 @@
        [--format a5]        Endformat überschreiben (a4, a5, s1352, s1219, s1522, s1724, a6)
        [--vorschau ordner]  zusätzlich PNG je Seite (Korrektur am Bildschirm)
        [--beschnitt-zeigen] Beschnittzone und Schnittkante einzeichnen (nur Korrekturabzug!)
+       [--cmyk]             Druck-PDF in CMYK: Brand-Farben exakt mit den CMYK-Werten aus dem Brand-Kit,
+                            alles andere (Grautöne, Bilder) über ein ICC-Profil umgerechnet.
+                            Braucht qpdf und Ghostscript (apt-get install qpdf ghostscript).
+       [--icc profil.icc]   ICC-Profil der Druckerei (z. B. PSOcoated_v3.icc von eci.org).
+                            Ohne Angabe: generisches Ghostscript-CMYK-Profil (nur Richtwert).
    stand.json  = Studio-Stand (Mandant, Marke, Gestaltung) aus der Datenbank
    kapitel.json = {kapitelNr, kapitelTitel, modul, buch, ersteSeite, seiten:[Text je Seite]}
    Ergebnis: PDF mit Seitengröße Endformat + 3 mm Beschnitt rundum, Schriften eingebettet. */
 'use strict';
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
+const { execFileSync } = require('child_process');
+const os = require('os');
 const Satz = require('../satz/satz.js');
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : (process.argv[i + 1] && !process.argv[i + 1].startsWith('--') ? process.argv[i + 1] : true); };
@@ -52,6 +59,43 @@ html,body{margin:0;padding:0;background:#fff}
 ${Satz.CSS}
 </style></head><body>${seiten.join('')}</body></html>`;
 
+
+/* RGB-PDF → CMYK-PDF. Schritt 1: Brand-Farben in den Seiteninhalten durch die festgelegten
+   CMYK-Werte ersetzen (DeviceCMYK, bleibt bei Schritt 2 unverändert). Schritt 2: Ghostscript
+   rechnet alle übrigen Farben und Bilder über das ICC-Profil nach CMYK um. */
+const PROF = { psoc3: ['PSO Coated v3 (FOGRA51)', 300], isoc2: ['ISO Coated v2 (FOGRA39)', 330], psou3: ['PSO Uncoated v3 (FOGRA52)', 300], kdp: ['Amazon KDP', 240], frag: ['noch offen', 300] };
+function toCmyk(rgbPdf, outPdf) {
+  const tmp = path.join(os.tmpdir(), 'satz-' + process.pid);
+  const farben = ((stand.brand || {}).farben || []).filter(f => /^#[0-9a-f]{6}$/i.test(f.hex || ''));
+  const map = farben.filter(f => f.cmyk).map(f => { const n = parseInt(f.hex.slice(1), 16); return { f, rgb: [n >> 16 & 255, n >> 8 & 255, n & 255] }; });
+  map.push({ f: { name: 'Papierweiß', cmyk: { c: 0, m: 0, y: 0, k: 0 } }, rgb: [255, 255, 255] });
+  execFileSync('qpdf', ['--qdf', '--object-streams=disable', rgbPdf, tmp + '-q.pdf']);
+  let s = fs.readFileSync(tmp + '-q.pdf').toString('latin1'); const hits = {};
+  s = s.replace(/(^|[\s\n])(\d*\.?\d+) (\d*\.?\d+) (\d*\.?\d+) (rg|RG)(?=[\s\n])/g, (all, pre, r, g, b, op) => {
+    const v = [r, g, b].map(x => Math.round(parseFloat(x) * 255));
+    const m = map.find(e => e.rgb.every((x, i) => Math.abs(x - v[i]) <= 1)); if (!m) return all;
+    hits[m.f.name] = (hits[m.f.name] || 0) + 1; const c = m.f.cmyk, q = x => ((+x || 0) / 100).toFixed(4).replace(/0+$/, '').replace(/\.$/, '');
+    return `${pre}${q(c.c)} ${q(c.m)} ${q(c.y)} ${q(c.k)} ${op === 'rg' ? 'k' : 'K'}`; });
+  fs.writeFileSync(tmp + '-m.pdf', Buffer.from(s, 'latin1'));
+  execFileSync('fix-qdf', [tmp + '-m.pdf'], { stdio: ['ignore', fs.openSync(tmp + '-f.pdf', 'w'), 'inherit'] });
+  const icc = arg('icc', '') || '/usr/share/color/icc/ghostscript/default_cmyk.icc';
+  execFileSync('gs', ['-q', '-dSAFER', '-dBATCH', '-dNOPAUSE', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.6', '-sColorConversionStrategy=CMYK', '-sProcessColorModel=DeviceCMYK', '-sOutputICCProfile=' + icc, '-dEmbedAllFonts=true', '-sOutputFile=' + outPdf, tmp + '-f.pdf']);
+  // Nachbearbeitung: Transparenzgruppen auf CMYK, TrimBox (Endformat) und BleedBox (mit Beschnitt) je Seite
+  execFileSync('qpdf', ['--qdf', '--object-streams=disable', outPdf, tmp + '-q.pdf']);
+  const B = Satz.BESCHNITT * 72 / 25.4;
+  let t = fs.readFileSync(tmp + '-q.pdf').toString('latin1').replace(/\/CS \/DeviceRGB/g, '/CS /DeviceCMYK')
+    .replace(/\/MediaBox \[\s*([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\s*\]/g, (m, a, b, c, d) => `${m} /BleedBox [${a} ${b} ${c} ${d}] /TrimBox [${(+a + B).toFixed(3)} ${(+b + B).toFixed(3)} ${(+c - B).toFixed(3)} ${(+d - B).toFixed(3)}]`);
+  fs.writeFileSync(tmp + '-m.pdf', Buffer.from(t, 'latin1'));
+  execFileSync('fix-qdf', [tmp + '-m.pdf'], { stdio: ['ignore', fs.openSync(tmp + '-f.pdf', 'w'), 'inherit'] });
+  execFileSync('qpdf', ['--compress-streams=y', '--object-streams=generate', tmp + '-f.pdf', outPdf]);
+  ['-q', '-m', '-f'].forEach(x => { try { fs.unlinkSync(tmp + x + '.pdf'); } catch (e) {} }); try { fs.unlinkSync(rgbPdf); } catch (e) {}
+  const prof = PROF[(stand.brand || {}).druckprofil || 'frag'] || PROF.frag, rep = [`CMYK: Druckprofil ${prof[0]}, ICC ${arg('icc', '') ? path.basename(icc) : 'generisch (Ghostscript, nur Richtwert)'}`];
+  map.forEach(({ f }) => { if (f.name === 'Papierweiß') return; const t = ['c', 'm', 'y', 'k'].reduce((a, k) => a + (+f.cmyk[k] || 0), 0);
+    rep.push(`  ${f.name || f.hex}: C${f.cmyk.c} M${f.cmyk.m} Y${f.cmyk.y} K${f.cmyk.k} (Auftrag ${t} %) – ${hits[f.name] ? hits[f.name] + ' Stellen exakt gesetzt' : 'auf diesen Seiten nicht verwendet'}${t > prof[1] ? `  ACHTUNG über ${prof[1]} %` : ''}`); });
+  const ohne = farben.filter(f => !f.cmyk); if (ohne.length) rep.push('  Ohne festgelegten CMYK-Wert (über ICC umgerechnet): ' + ohne.map(f => f.name || f.hex).join(', '));
+  return rep;
+}
+let cmykReport = null;
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage();
@@ -63,7 +107,10 @@ ${Satz.CSS}
     return [...document.querySelectorAll('.sz-page')].map((s, i) => fn(s) ? i + 1 : 0).filter(Boolean);
   }, Satz.laeuftUeber.toString());
   const fonts = await page.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family + ' ' + f.weight));
-  await page.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
+  const wantCmyk = !!arg('cmyk', false);
+  const rgbOut = wantCmyk ? path.join(os.tmpdir(), 'satz-rgb-' + process.pid + '.pdf') : out;
+  await page.pdf({ path: rgbOut, preferCSSPageSize: true, printBackground: true });
+  if (wantCmyk) cmykReport = toCmyk(rgbOut, out);
   const vdir = arg('vorschau', '');
   if (vdir) {
     fs.mkdirSync(vdir, { recursive: true });
@@ -74,6 +121,7 @@ ${Satz.CSS}
   console.log(`PDF: ${out}`);
   console.log(`Format: ${F.name} (${F.w} × ${F.h} mm), Seitengröße mit Beschnitt ${F.w + 6} × ${F.h + 6} mm, ${seiten.length} Seiten`);
   console.log(`Schriften geladen: ${[...new Set(fonts)].join(', ') || 'keine'}`);
+  if (cmykReport) cmykReport.forEach(l => console.log(l));
   console.log(over.length ? `ACHTUNG Überlauf auf Seite(n): ${over.join(', ')} – kürzen oder Folgeseite` : 'Kein Überlauf.');
   process.exitCode = over.length ? 2 : 0;
 })().catch(e => { console.error(e); process.exit(1); });

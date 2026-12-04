@@ -23,3 +23,13 @@ Formate: a4, a5, a6, s1352 (13,5 × 21,5), s1219 (12,5 × 19), s1522 (15,5 × 22
 
 Noch offen: echte Bilder statt Platzhalter, Titelei/Inhaltsverzeichnis, ganzes Buch in einem Lauf,
 PDF/X-Prüfung und CMYK-Umwandlung (macht bisher die Druckerei bzw. KDP/BoD beim Upload).
+
+## Druck-PDF in CMYK
+
+    node setzen.js --stand stand.json --kapitel kapitel.json --format a5 --cmyk [--icc PSOuncoated_v3_FOGRA52.icc] --out kapitel-cmyk.pdf
+
+- Die Markenfarben werden **exakt** mit den CMYK-Werten aus dem Brand-Kit gesetzt (Studio → Marke → Druckfarben).
+- Farben ohne festgelegten CMYK-Wert, Grautöne und Bilder rechnet Ghostscript über ein ICC-Profil um. Ohne `--icc` nimmt er ein allgemeines Profil. Das ergibt nur Richtwerte. Die ECI-Profile (PSO Coated v3, PSO Uncoated v3) gibt es kostenlos bei eci.org oder von der Druckerei.
+- Jede Seite bekommt eine TrimBox (Endformat) und eine BleedBox (3 mm Beschnitt).
+- Der Bericht zeigt je Markenfarbe den Farbauftrag und warnt, wenn er über der Grenze des Druckprofils liegt.
+- Voraussetzung: `apt-get install qpdf ghostscript`. Eine PDF/X-Datei entsteht noch nicht; das Ausgabeprofil ist nicht eingebettet.
