@@ -1,7 +1,7 @@
 <title>Buchfabrik Studio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Manrope:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Manrope:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday-work: ein Arbeitsplatz, ruhig und klar
    IDEA ein Lotsenbuch: vier Etappen (Mandant, Marke, Projekt, Produktfamilie), daneben das Agentenpult
@@ -21,7 +21,7 @@ p{margin:.35em 0}
 header{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 1.6rem);padding-bottom:0}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px}
 .save{font-size:14px;color:#c9d4e2}
-.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:18px}
 .steps button{background:#16293f;color:#c9d4e2;border:0;border-top:4px solid transparent;padding:10px 10px 12px;text-align:left;font:600 15px "Source Sans 3",sans-serif;cursor:pointer;min-height:44px;border-radius:6px 6px 0 0}
 .steps button b{display:block;font:800 20px Manrope,sans-serif;color:var(--gold)}
 .steps button[aria-current=true]{background:var(--bg);color:var(--ink);border-top-color:var(--coral)}
@@ -199,6 +199,301 @@ td input,td select{min-height:40px;padding:6px 8px;font-size:15px}
 
 <script type="application/json" id="gcfg">{"_hinweis": "Gestaltungs-Baukasten: Optionen für Seitenlayout und Stilelemente. Eine Auswahl ergibt eine Gestaltungsvorlage, die für alle Produkte eines Projekts gilt (später je Produkt überschreibbar). Wird ins Studio eingebettet.", "gruppen": [{"id": "format", "name": "Seitenformat (Vorschau)", "warum": "Das Format bestimmt, wie viel auf eine Seite passt. Zweispaltig lohnt sich meist erst ab A4.", "optionen": [{"id": "a4", "name": "DIN A4", "info": "Workbooks und Arbeitsblätter."}, {"id": "a5", "name": "DIN A5", "info": "Impulsbücher und Ratgeber."}, {"id": "s1352", "name": "13,5 × 21,5", "info": "Klassisches Ratgeberformat."}]}, {"id": "kopf", "name": "Kopfzeile", "warum": "Der Kopf zeigt, wo der Leser ist. Er bleibt auf allen Seiten an derselben Stelle, das gibt Ruhe.", "optionen": [{"id": "standard", "name": "Themenzeile + Titel + Blattart", "info": "Dein Workbook-Standard: kleine Themenzeile, Titel links, Blattart rechts im Feld, Goldlinie."}, {"id": "band", "name": "Farbband", "info": "Kräftiges Band in der Hauptfarbe. Auffällig, gut für Kapitelstarts und Tagesimpulse."}, {"id": "minimal", "name": "Minimal", "info": "Nur Kapitelname klein oben. Klassisch für Lesebücher."}, {"id": "register", "name": "Registerreiter", "info": "Farbige Marke am Seitenrand je Modul. Leser finden Kapitel durch Daumenblättern."}, {"id": "ohne", "name": "Ohne Kopf", "info": "Maximaler Platz, z. B. für ganzseitige Bilder."}]}, {"id": "fuss", "name": "Fußzeile", "warum": "Der Fuß trägt Seitenzahl und Absender. Bei Workbooks, die kopiert und weitergegeben werden, bleibt so deine Marke drauf.", "optionen": [{"id": "dreifeld", "name": "Logo · Kontakt · Logo", "info": "Dein Standard: Seitenzahl über Goldlinie, darunter drei Felder mit senkrechten Trennlinien."}, {"id": "zahl", "name": "Nur Seitenzahl", "info": "Zentriert, ruhig. Für Lesebücher."}, {"id": "aussen", "name": "Seitenzahl + Kapitel", "info": "Seitenzahl außen, Kapitelname daneben. Gut für Nachschlagewerke."}, {"id": "band", "name": "Farbband", "info": "Schmales Band in der Hauptfarbe mit Website."}]}, {"id": "ueberschrift", "name": "Überschriften", "warum": "Überschriften gliedern für Überflieger. Ein einheitlicher Stil macht die Struktur sofort erkennbar.", "optionen": [{"id": "koralle", "name": "Akzentfarbe", "info": "Zwischenüberschriften in der Strukturfarbe (bei dir Koralle)."}, {"id": "linie", "name": "Mit Linie", "info": "Feine Linie unter der Überschrift."}, {"id": "balken", "name": "Balken links", "info": "Farbiger Balken vor der Überschrift. Modern und klar."}, {"id": "nummer", "name": "Große Nummer", "info": "Kapitelnummer groß in der Akzentfarbe vorweg."}, {"id": "flip", "name": "Flipchart-Schrift", "info": "Handschriftlicher Charakter wie auf dem Flipchart."}]}, {"id": "nummerierung", "name": "Nummerierung", "warum": "Nummern helfen beim Verweisen und Wiederfinden, wirken aber technischer.", "optionen": [{"id": "keine", "name": "Keine", "info": "Lesefreundlich, erzählend."}, {"id": "einfach", "name": "1, 2, 3", "info": "Kapitel nummeriert."}, {"id": "mehrstufig", "name": "1.1, 1.2", "info": "Für Fach- und Arbeitsbücher, z. B. 8×8: Kapitel.Seite."}]}, {"id": "spalten", "name": "Spalten", "warum": "Einspaltig liest sich am natürlichsten. Zweispaltig passt mehr auf große Seiten. Eine Randspalte schafft Platz für Tipps und Notizen.", "optionen": [{"id": "eins", "name": "Einspaltig", "info": "Dein Standard. Normaler Fließtext wie in Word."}, {"id": "zwei", "name": "Zweispaltig", "info": "Für A4-Fachbücher und Magazinseiten."}, {"id": "rand", "name": "Mit Randspalte", "info": "Schmale Außenspalte für Boxen, Icons und Notizen."}]}, {"id": "aufzaehlung", "name": "Aufzählungen", "warum": "Aufzählungszeichen sind ein kleines, oft wiederholtes Markenelement.", "optionen": [{"id": "punkt", "name": "Punkt", "info": "Neutral."}, {"id": "seil", "name": "Seil-Motiv", "info": "Aus deinem Workbook-Standard: ein Seil verbindet die Schritte."}, {"id": "kreis", "name": "Nummernkreise", "info": "Für Abläufe und Schritte."}, {"id": "haken", "name": "Häkchen", "info": "Für Checklisten zum Abhaken."}]}, {"id": "bildposition", "name": "Bilder: Einbindung", "warum": "Die Einbindung entscheidet, ob ein Bild illustriert (klein, umflossen) oder die Botschaft trägt (groß, volle Breite).", "optionen": [{"id": "breit", "name": "Volle Textbreite", "info": "Bild über die ganze Textbreite."}, {"id": "rechts", "name": "Rechts umflossen", "info": "Text läuft links am Bild vorbei."}, {"id": "links", "name": "Links umflossen", "info": "Text läuft rechts am Bild vorbei."}, {"id": "angeschnitten", "name": "Bis zum Rand", "info": "Bild läuft über den Seitenrand hinaus (Beschnitt nötig)."}]}, {"id": "bildrand", "name": "Bilder: Rand", "warum": "Der Rand gibt den Bildern eine gemeinsame Handschrift. Alle Bilder eines Buchs sollten denselben Rand haben.", "optionen": [{"id": "ohne", "name": "Ohne Rand", "info": "Klar und modern."}, {"id": "fein", "name": "Feiner Rahmen", "info": "Dünne Linie in der Akzentfarbe."}, {"id": "fest", "name": "Fester Rahmen", "info": "Kräftiger Rahmen in der Hauptfarbe."}, {"id": "weich", "name": "Weicher Rand", "info": "Bild läuft weich ins Papier aus. Emotional, für Geschichten."}, {"id": "rund", "name": "Abgerundet", "info": "Freundlich, nahbar."}, {"id": "polaroid", "name": "Polaroid", "info": "Weißer Rand, leicht gedreht. Persönlich, für Fallbeispiele."}, {"id": "schatten", "name": "Schatten", "info": "Bild hebt sich leicht vom Papier ab."}]}, {"id": "bildunterschrift", "name": "Bildunterschrift", "warum": "Bildunterschriften werden oft zuerst gelesen. Eine gute erklärt, was man sehen soll.", "optionen": [{"id": "keine", "name": "Keine", "info": "Bild spricht für sich."}, {"id": "unten", "name": "Darunter", "info": "Kursiv, klein, unter dem Bild."}, {"id": "nummeriert", "name": "Abb. 1.2", "info": "Mit Nummer, für Verweise im Text."}]}, {"id": "tabelle", "name": "Tabellen-Raster", "warum": "Ein einheitliches Raster für alle Tabellen macht Zahlen vergleichbar und das Buch ruhig.", "optionen": [{"id": "linien", "name": "Nur Querlinien", "info": "Ruhig und modern, der Standard für Sachbücher."}, {"id": "kopf", "name": "Farbiger Kopf", "info": "Tabellenkopf in der Hauptfarbe, Zeilen mit Querlinien."}, {"id": "zebra", "name": "Zebrastreifen", "info": "Abwechselnd getönte Zeilen, gut bei breiten Tabellen."}, {"id": "gitter", "name": "Volles Gitter", "info": "Alle Linien. Für Arbeitstabellen zum Ausfüllen."}, {"id": "schreib", "name": "Arbeitstabelle", "info": "Hohe Zeilen mit Platz für Handschrift."}]}, {"id": "flipchart", "name": "Flipchart", "warum": "Das Flipchart ist dein Hauptmedium für Praxisimpulse. Es zeigt Struktur auf einen Blick, wie im Seminar.", "optionen": [{"id": "aus", "name": "Nicht verwenden", "info": ""}, {"id": "breit", "name": "Volle Breite", "info": "Flipchart als zentrales Element der Seite."}, {"id": "zweidrittel", "name": "2/3 + Schritt heute", "info": "Wie der Tagesimpuls: Flipchart links, rechts „Dein Schritt heute“."}, {"id": "rand", "name": "Klein am Rand", "info": "Als Erinnerung neben dem Text."}]}, {"id": "skizze", "name": "Skizzen & Illustrationen", "warum": "Ein durchgehender Zeichenstil macht aus vielen Bildern eine Bildwelt.", "optionen": [{"id": "foto", "name": "Fotorealistisch", "info": "Für Emotion und Nähe."}, {"id": "linie", "name": "Linienzeichnung", "info": "Klar, zeitlos, gut druckbar."}, {"id": "marker", "name": "Marker / Flipchart", "info": "Wie mit dem Stift am Flipchart gezeichnet."}, {"id": "comic", "name": "Comic", "info": "Für Sketche und emotionale Einstiege."}]}, {"id": "boxstil", "name": "Stil der Boxen", "warum": "Alle Boxen teilen einen Grundstil und unterscheiden sich nur durch Farbe und Symbol. So bleibt die Seite ruhig.", "optionen": [{"id": "flaeche", "name": "Farbfläche", "info": "Getönte Fläche, wie dein Lotsentipp."}, {"id": "rahmen", "name": "Rahmen", "info": "Feiner Rahmen, weißer Grund."}, {"id": "balken", "name": "Balken links", "info": "Farbiger Balken am linken Rand."}, {"id": "postit", "name": "Post-it", "info": "Wie ein Haftzettel. Befestigung, Farbe und 3D-Look stellst du darunter ein."}]}, {"id": "pibefestigung", "name": "Post-it: Befestigung", "warum": "Die Befestigung macht aus einer Box ein Objekt auf dem Papier. Sie wirkt verspielt und persönlich, also sparsam einsetzen.", "optionen": [{"id": "ohne", "name": "Ohne", "info": "Klebt einfach auf der Seite."}, {"id": "nadel", "name": "Pinnadel", "info": "Rote Nadel oben, wie an der Pinnwand."}, {"id": "klammer", "name": "Büroklammer", "info": "Klammer am oberen Rand, wie angeheftet."}, {"id": "tape", "name": "Klebestreifen", "info": "Halbtransparenter Streifen oben, wie eingeklebt."}]}, {"id": "pifarbe", "name": "Post-it: Farbe", "warum": "Klassisches Gelb wird sofort als Notiz erkannt. Markenfarben wirken einheitlicher, gemischte Farben lebendiger.", "optionen": [{"id": "gelb", "name": "Klassisch gelb", "info": "Der bekannte Haftzettel."}, {"id": "marke", "name": "Markenfarben", "info": "Helle Töne aus deinem Brand-Kit."}, {"id": "bunt", "name": "Gemischt", "info": "Gelb, Rosa, Blau, Grün im Wechsel."}]}, {"id": "pilook", "name": "Post-it: Look", "warum": "Ein leichter 3D-Effekt lässt den Zettel vom Papier abheben. Im Druck wirkt das wie ein echtes Foto eines Zettels.", "optionen": [{"id": "flach", "name": "Flach", "info": "Schlicht, leicht gedreht."}, {"id": "wellig", "name": "3D gewölbt", "info": "Untere Ecken heben sich, mit Schattenwurf."}, {"id": "ecke", "name": "Eselsohr", "info": "Eine umgeknickte Ecke unten rechts."}]}], "boxen": [{"id": "tipp", "name": "Lotsentipp / Tippbox", "symbol": "★", "farbe": 4, "beispiel": "Halte nach einer Antwort kurz die Pause aus. Oft kommt genau dann der entscheidende Gedanke.", "warum": "Persönlicher Praxishinweis, der den Text nicht wiederholt."}, {"id": "ki", "name": "KI-Box", "symbol": "✦", "farbe": 3, "beispiel": "Prompt: „Du bist mein kritischer Sparringspartner. Frage zuerst nach fehlenden Angaben …“", "warum": "Überträgt den Inhalt in ein KI-Werkzeug, mit Prüfhinweis."}, {"id": "experte", "name": "Expertentipp", "symbol": "◆", "farbe": 1, "beispiel": "Eigene Einschätzung, klar als Meinung gekennzeichnet, kein erfundenes Zitat.", "warum": "Bringt Erfahrung ein, getrennt von belegtem Wissen."}, {"id": "merke", "name": "Merkkasten", "symbol": "!", "farbe": 0, "beispiel": "Zwei Ohren, ein Mund: erst fragen, dann zuhören, dann anbieten.", "warum": "Der Kern für Überflieger."}, {"id": "achtung", "name": "Stolperstelle", "symbol": "⚠", "farbe": 2, "beispiel": "Wer zu früh präsentiert, redet am Bedarf vorbei.", "warum": "Typische Fehler, bevor der Leser sie macht."}, {"id": "studie", "name": "Aus der Forschung", "symbol": "§", "farbe": 0, "beispiel": "Quelle, Jahr, Art der Studie und ihre Grenzen.", "warum": "Belegtes Wissen sichtbar von Praxis trennen."}, {"id": "uebung", "name": "Übung", "symbol": "▶", "farbe": 2, "beispiel": "15 Minuten zu zweit: Nutzen erklären, Preis nennen, Pause halten.", "warum": "Macht aus Lesen Handeln."}, {"id": "frage", "name": "Reflexionsfrage", "symbol": "?", "farbe": 1, "beispiel": "Welche der vier Fragen stellst du bisher zu selten?", "warum": "Überträgt den Inhalt auf das eigene Leben."}, {"id": "affirmation", "name": "Affirmation", "symbol": "❝", "farbe": 1, "beispiel": "Ich vertrete einen Preis, den ich erklären und überprüfen kann.", "warum": "Ein Merksatz zum Mitnehmen, oft auf Karten und Kalendern wiederverwendet."}, {"id": "qr", "name": "QR / Download", "symbol": "⌘", "farbe": 0, "beispiel": "Platzhalter: QR erst mit echtem Ziel einsetzen.", "warum": "Verbindet Buch und digitale Inhalte."}], "sketch": {"formen": [{"id": "dialog", "name": "Dialog-Sketch", "info": "Kurzes Theaterstück: Figuren, Regieanweisungen, Pointe."}, {"id": "comic", "name": "Comic-Strip", "info": "3–4 Bilder mit Sprechblasen."}, {"id": "vorher", "name": "Vorher / Nachher", "info": "Dieselbe Szene zweimal: so nicht, so besser."}], "warum": "Humor öffnet Türen. Ein Sketch zeigt den typischen Fehler so, dass der Leser über sich selbst lachen kann, ohne sich angegriffen zu fühlen."}}</script>
 <script type="application/json" id="kcfg">{"_quelle": "Kapitelwerkstatt_64_Unterthemen.pdf (Jörg Hesse, 03.12.2026). Die 23 Bausteine sind laut Quelle eine neu konsolidierte Arbeitsliste aus mehreren Entwicklungsständen.", "phasen": [{"id": "I", "name": "Resonanz und Relevanz", "inhalt": "Kapitelüberschrift und Kernthese, emotionales Kapitelbild, Themenöffner, Einstiegsimpuls, Resonanzgeschichte, Resonanzfragen und Selbstcheck."}, {"id": "II", "name": "Orientierung und Zielklärung", "inhalt": "Kapitelversprechen und Kapitelnavigator."}, {"id": "III", "name": "Wissen und Umsetzung", "inhalt": "Acht Lösungsbausteine, persönlicher Expertenimpuls, KI-Modul und anlassbezogener Rahmencheck."}, {"id": "IV", "name": "Transfer und Selbstwirksamkeit", "inhalt": "Fortgeführte Erfolgsgeschichte, Kapitelkompass, Wiederholung und Vernetzung."}, {"id": "V", "name": "Abschluss und Weiterführung", "inhalt": "Vertiefungsmöglichkeiten, professionelle Unterstützung und Überleitung zum nächsten Erfolgsfeld."}], "bausteine": [{"nr": 1, "phase": "I", "name": "Kapitelauftakt mit Leitbild", "kurz": "Auftakt", "aufgabe": "Modulsymbol, Titel, Leitfrage und eine nautische Situation eröffnen das Thema."}, {"nr": 2, "phase": "I", "name": "Themenöffner oder Weckruf", "kurz": "Weckruf", "aufgabe": "Eine Frage oder ein kurzer Satz erzeugt Spannung: „Wer stopft das Leck, während alle schöpfen?“"}, {"nr": 3, "phase": "I", "name": "Resonanzmoment und Einstiegsgeschichte", "kurz": "Geschichte", "aufgabe": "Konkrete Person, Ausgangslage, Fehlentscheidung und spürbare Folge. Verdichtete Fälle entsprechend kennzeichnen."}, {"nr": 4, "phase": "I", "name": "Deutung der Metapher", "kurz": "Metapher", "aufgabe": "Zeigen, was Anker, Wind, Leck oder Hafen für genau diese unternehmerische Entscheidung bedeuten."}, {"nr": 5, "phase": "II", "name": "Kapitelversprechen und Relevanzdreieck", "kurz": "Versprechen", "aufgabe": "Ziel, Nutzen und Preis des Nichtstuns erläutern. Eine Lernfrage benennt die Veränderung."}, {"nr": 6, "phase": "II", "name": "Kapitelnavigator", "kurz": "Navigator", "aufgabe": "Die acht Inhaltsfelder und ihren Zusammenhang vorab sichtbar machen."}, {"nr": 7, "phase": "I", "name": "Leitfragen und Selbstcheck", "kurz": "Selbstcheck", "aufgabe": "Ist-Wert durch eine Beobachtung begründen. Soll-Wert und persönliche Bedeutung getrennt eintragen."}, {"nr": 8, "phase": "I", "name": "Resonanzrad und Engpass", "kurz": "Resonanzrad", "aufgabe": "Die Einschätzungen der acht Felder vergleichen. Einen Engpass als prüfbare Vermutung wählen."}, {"nr": 9, "phase": "III", "name": "Goldener Leitsatz oder Slogan", "kurz": "Leitsatz", "aufgabe": "Die eine Botschaft so verdichten, dass der Leser sie aus dem Gedächtnis wiedergeben kann."}, {"nr": 10, "phase": "III", "name": "Wissensimpuls", "kurz": "Wissen", "aufgabe": "Begriffe und Wirkzusammenhänge erklären. Ein Gegenbeispiel verdeutlicht die Grenze."}, {"nr": 11, "phase": "III", "name": "Wissenschaftsanker und Quellen", "kurz": "Forschung", "aufgabe": "Passenden Befund, untersuchte Gruppe und Aussagegrenze benennen. Praxisregel und Forschungsbefund kenntlich machen."}, {"nr": 12, "phase": "III", "name": "Navigationsprinzip und Flipchart", "kurz": "Flipchart", "aufgabe": "Die Lösung sichtbar machen, etwa als Prozess, Matrix, Rad oder Entscheidungsbaum."}, {"nr": 13, "phase": "IV", "name": "Praxisfall mit Vorher und Nachher", "kurz": "Praxisfall", "aufgabe": "Die Einstiegssituation nach der veränderten Handlung erneut betrachten. Woran erkennt man die Wirkung?"}, {"nr": 14, "phase": "IV", "name": "Blockaden und typische Fehler", "kurz": "Blockaden", "aufgabe": "Häufige Hürden sammeln, Ursachen prüfen und jeweils eine realistische Gegenmaßnahme anbieten."}, {"nr": 15, "phase": "III", "name": "Sketch oder Karikatur", "kurz": "Sketch", "aufgabe": "Eine glaubwürdige Fehlannahme und einen Wendepunkt auf ein bis drei Panels verteilen."}, {"nr": 16, "phase": "IV", "name": "Drei erste Schritte", "kurz": "3 Schritte", "aufgabe": "Start, Zeitpunkt und sichtbares Ergebnis konkretisieren. Bei Zeitmangel den ersten Schritt verkleinern."}, {"nr": 17, "phase": "IV", "name": "Mutprobe oder Transferexperiment", "kurz": "Mutprobe", "aufgabe": "Die neue Verhaltensweise in echten Gesprächen ausprobieren und Beobachtung festhalten."}, {"nr": 18, "phase": "IV", "name": "Übungsblatt, Arbeitsblatt oder Logbuch", "kurz": "Arbeitsblatt", "aufgabe": "Fähigkeit üben, eigene Daten erarbeiten oder Verlauf dokumentieren. Jede Blattart verlangt eine andere Aufgabe."}, {"nr": 19, "phase": "III", "name": "Lotsentipp oder Expertenbeitrag", "kurz": "Lotsentipp", "aufgabe": "Erfahrungshebel mit Originalfoto. In einer Expertenedition kann ein Gast seine eigene fachliche Praxis einbringen."}, {"nr": 20, "phase": "IV", "name": "Affirmation oder Tagesimpuls", "kurz": "Affirmation", "aufgabe": "Eine glaubwürdige Ich-Aussage und eine kleine Handlung in den Alltag übersetzen."}, {"nr": 21, "phase": "III", "name": "KI-Impuls und Rahmencheck", "kurz": "KI-Impuls", "aufgabe": "Im Workbook einen Musterprompt mit Ziel, Eingaben, Ergebnis und Prüffrage anbieten. Im Buch KI und Recht als Bonusbereiche führen."}, {"nr": 22, "phase": "IV", "name": "Kurscheck, Abruf und Termin", "kurz": "Kurscheck", "aufgabe": "Kernaussage erinnern, Selbsteinschätzung begründen, Entscheidung und Prüftermin festhalten."}, {"nr": 23, "phase": "V", "name": "Weiterführung und Übergabe", "kurz": "Übergabe", "aufgabe": "Vertiefung, Quellen, Workbook oder Masterclass anbieten. Das konkrete Ergebnis an das nächste Kapitel übergeben."}], "resonanzbogen": [{"nr": 1, "name": "Der Resonanzmoment", "funktion": "Fühlen und wiedererkennen", "baustein": 3}, {"nr": 2, "name": "Das Relevanzdreieck", "funktion": "Verstehen, warum es zählt", "baustein": 5}, {"nr": 3, "name": "Der goldene Leitsatz", "funktion": "Die eine Botschaft behalten", "baustein": 9}, {"nr": 4, "name": "Der Wissenschaftsanker", "funktion": "Verstehen, warum es funktioniert", "baustein": 11}, {"nr": 5, "name": "Das Navigationsprinzip", "funktion": "Die Lösung sehen und verstehen", "baustein": 12}, {"nr": 6, "name": "Die ersten drei Schritte", "funktion": "Vom Wissen ins Tun kommen", "baustein": 16}, {"nr": 7, "name": "Der Lotsenimpuls / Expertenimpuls", "funktion": "Von Erfahrung profitieren", "baustein": 19}, {"nr": 8, "name": "Der Kurscheck", "funktion": "Entscheiden und Wirkung sichern", "baustein": 22}], "pruefung18": ["Kapitelüberschrift", "starker Themenöffner", "Einstiegsimpuls", "Resonanzgeschichte: Problem", "Resonanzfragen und Selbstcheck", "Kapitelversprechen", "Science Nuggets", "konkrete Praxistipps", "8×8-Mutprobe", "persönlicher Expertenimpuls", "8×8-Merksatz", "KI-Modul", "Rahmencheck, sofern relevant", "fortgeführte Erfolgsgeschichte", "Kapitelkompass", "Vertiefungsmöglichkeiten", "Orientierung zu professioneller Unterstützung", "Überleitung zum nächsten Kapitel"], "seitenplaene": [{"id": "minibuch", "name": "Minibuch (Okt/Nov)", "info": "Geschichte, Nutzen, Wissenschaft, Praxistransfer, Sketch, Flipchart, Workbook-Brücke und Lotsentipp mit Affirmation.", "seiten": [[1, 3], [5, 9], [10, 11], [12], [13, 14], [15], [16, 18], [19, 20]]}, {"id": "resonanzbogen", "name": "ResonanzBogen (Aug)", "info": "Die acht Vermittlungsfunktionen des finalen ResonanzBogens, eine pro Seite.", "seiten": [[3], [5], [9], [11], [12], [16], [19], [22]]}, {"id": "mai", "name": "Mai-Format", "info": "Nautische Einstiegsgeschichte, Deutung, acht Felder, Leitfragen, Selbstcheck, Blockaden, Arbeitsseite, Umsetzung mit Merksatz und Übergang.", "seiten": [[1, 3], [4], [6], [7], [8], [14], [18], [16, 9, 23]]}, {"id": "werkstatt", "name": "Werkstatt / Workbook-nah", "info": "Weniger Erzählung, mehr Arbeit: Weckruf, Wissen, Forschung, Flipchart, Mutprobe, Arbeitsblatt, KI-Impuls, Kurscheck.", "seiten": [[2, 3], [10], [11], [12], [17], [18], [21], [22]]}]}</script>
+<script id="satzjs">
+/* Buchfabrik Setzer – gemeinsamer Seitenrenderer
+   Wird im Studio (Vorschau) und im Druck-Setzer (setzer/setzen.js, PDF) verwendet,
+   damit die Vorschau exakt der Druckdatei entspricht.
+
+   Eingabe je Seite: Seitentext in einfacher Auszeichnung (siehe SYNTAX unten).
+   Ausgabe: HTML-Seiten in Millimetern, Endformat + 3 mm Beschnitt rundum. */
+(function (root) {
+  'use strict';
+  const MM = 96 / 25.4; // CSS-Pixel je Millimeter
+  const BESCHNITT = 3;  // mm rundum
+
+  // Endformat (Breite × Höhe) und Satzspiegel-Ränder in mm, Grundschrift in pt
+  const FORMATE = {
+    a4:    { name: 'DIN A4', w: 210, h: 297, innen: 22, aussen: 18, oben: 16, unten: 14, pt: 11 },
+    a5:    { name: 'DIN A5', w: 148, h: 210, innen: 17, aussen: 13, oben: 12, unten: 11, pt: 9.5 },
+    s1352: { name: '13,5 × 21,5 cm', w: 135, h: 215, innen: 17, aussen: 13, oben: 12, unten: 11, pt: 9.5 },
+    s1219: { name: '12,5 × 19 cm', w: 125, h: 190, innen: 16, aussen: 12, oben: 11, unten: 10, pt: 9.5 },
+    s1522: { name: '15,5 × 22 cm', w: 155, h: 220, innen: 18, aussen: 14, oben: 13, unten: 12, pt: 10 },
+    s1724: { name: '17 × 24 cm', w: 170, h: 240, innen: 19, aussen: 15, oben: 14, unten: 13, pt: 10.5 },
+    a6:    { name: 'DIN A6', w: 105, h: 148, innen: 12, aussen: 9, oben: 9, unten: 8, pt: 8.5 }
+  };
+  // Produktformat aus der Produktfamilie (z. B. "DIN A5", "13,5 × 21,5") → Formatschlüssel
+  const PRODUKTFORMAT = { 'DIN A4': 'a4', 'DIN A5': 'a5', 'DIN A6': 'a6', '13,5 × 21,5': 's1352', '12,5 × 19': 's1219', '15,5 × 22': 's1522', '17 × 24': 's1724' };
+
+  const BOXKEYS = { TIPP: 'tipp', LOTSENTIPP: 'tipp', KI: 'ki', EXPERTE: 'experte', MERKE: 'merke', ACHTUNG: 'achtung', STOLPERSTELLE: 'achtung', STUDIE: 'studie', FORSCHUNG: 'studie', UEBUNG: 'uebung', 'ÜBUNG': 'uebung', FRAGE: 'frage', AFFIRMATION: 'affirmation', QR: 'qr' };
+
+  const SYNTAX = [
+    '## Überschrift',
+    'Normaler Text. Leerzeile = neuer Absatz. **fett**, *kursiv*.',
+    '- Listenpunkt',
+    '[ ] Ankreuzpunkt',
+    '[TIPP] Text  (auch KI, EXPERTE, MERKE, ACHTUNG, STUDIE, UEBUNG, FRAGE, AFFIRMATION, QR)',
+    '[LEITSATZ] Der eine Satz zum Merken',
+    '[ZITAT] Zitat | Quelle',
+    '[FLIPCHART] Titel | Zeile 1 | Zeile 2 | …',
+    '[BILD] Was zu sehen ist | Bildunterschrift',
+    '[TABELLE] Kopf A | Kopf B | Kopf C   (folgende Zeilen mit | sind weitere Zeilen)',
+    '[SKALA] Wie zufrieden bin ich? (0–10 zum Ankreuzen)',
+    '[LINIEN] 5   (Schreiblinien)'
+  ].join('\n');
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+  const hex = (b, i, d) => (b && b[i] && /^#[0-9a-f]{6}$/i.test(b[i].hex)) ? b[i].hex : d;
+
+  /* ---------- Auszeichnung → Blöcke ---------- */
+  function parse(src) {
+    const out = []; let para = null, list = null, box = null;
+    const flush = () => { para = null; list = null; box = null; };
+    String(src || '').replace(/\r/g, '').split('\n').forEach(raw => {
+      const line = raw.trim();
+      if (!line) { flush(); return; }
+      let m;
+      if ((m = line.match(/^#{2,3}\s+(.*)$/))) { flush(); out.push({ t: 'h', text: m[1] }); return; }
+      if ((m = line.match(/^\[\s?\]\s+(.*)$/))) { para = box = null; if (!list || list.t !== 'check') { list = { t: 'check', items: [] }; out.push(list); } list.items.push(m[1]); return; }
+      if ((m = line.match(/^[-•*]\s+(.*)$/))) { para = box = null; if (!list || list.t !== 'ul') { list = { t: 'ul', items: [] }; out.push(list); } list.items.push(m[1]); return; }
+      if ((m = line.match(/^\[([A-ZÄÖÜa-zäöü]+)\]\s*(.*)$/))) {
+        flush(); const k = m[1].toUpperCase(), rest = m[2], parts = rest.split('|').map(s => s.trim());
+        if (BOXKEYS[k]) { box = { t: 'box', id: BOXKEYS[k], text: [rest] }; out.push(box); return; }
+        if (k === 'LEITSATZ') { out.push({ t: 'leitsatz', text: rest }); return; }
+        if (k === 'ZITAT') { out.push({ t: 'zitat', text: parts[0], quelle: parts[1] || '' }); return; }
+        if (k === 'FLIPCHART') { out.push({ t: 'flip', titel: parts[0], zeilen: parts.slice(1) }); return; }
+        if (k === 'BILD') { out.push({ t: 'bild', text: parts[0], unter: parts[1] || '' }); return; }
+        if (k === 'TABELLE') { list = { t: 'tab', rows: [parts] }; out.push(list); return; }
+        if (k === 'SKALA') { out.push({ t: 'skala', text: rest }); return; }
+        if (k === 'LINIEN') { out.push({ t: 'linien', n: Math.max(1, Math.min(20, parseInt(rest, 10) || 4)) }); return; }
+      }
+      if (list && list.t === 'tab' && line.includes('|')) { list.rows.push(line.replace(/^\||\|$/g, '').split('|').map(s => s.trim())); return; }
+      if (box) { box.text.push(line); return; }
+      list = null;
+      if (para) para.text += ' ' + line; else { para = { t: 'p', text: line }; out.push(para); }
+    });
+    return out;
+  }
+
+  /* ---------- Blöcke → HTML ---------- */
+  function ctx(state, opt) {
+    const L = state.layout || {}, b = (state.brand || {}).farben || [];
+    const C = [hex(b, 0, '#0D1B2A'), hex(b, 1, '#C89A27'), hex(b, 2, '#FF6B4A'), hex(b, 3, '#E6EEF6'), hex(b, 4, '#F7F4EE')];
+    return { L, C, state, opt, boxIdx: opt.boxStart || 0, hIdx: opt.hStart || 0, bildIdx: opt.bildStart || 0, G: opt.G };
+  }
+
+  function boxHTML(c, blk) {
+    const { L, C } = c, gb = (c.G && c.G.boxen || []).find(x => x.id === blk.id) || { name: blk.id, symbol: '•', farbe: 0 };
+    const name = blk.id === 'tipp' ? ((c.state.brand || {}).signatur || gb.name) : gb.name;
+    const body = blk.text.filter(Boolean).map(inl).join('<br>');
+    const i = c.boxIdx++;
+    if (L.boxstil === 'postit') {
+      const PB = { gelb: () => '#fff3a6', marke: j => `color-mix(in srgb,${[C[2], C[1], C[3]][j % 3]} ${j % 3 === 2 ? 100 : 28}%,#fff)`, bunt: j => ['#fff3a6', '#ffd6e0', '#d3ebff', '#d9f5c8'][j % 4] };
+      const att = L.pibefestigung === 'ohne' ? '' : L.pibefestigung === 'klammer'
+        ? '<svg class="att klammer" viewBox="0 0 22 52" aria-hidden="true"><path d="M7 40V10a5 5 0 0 1 10 0v32a8 8 0 0 1-16 0V14" fill="none" stroke="#5f6b78" stroke-width="3" stroke-linecap="round"/></svg>'
+        : `<i class="att ${L.pibefestigung || 'nadel'}"></i>`;
+      return `<div class="bx postit ${L.pilook || 'flach'}" style="--bc:${C[0]};--pc:${(PB[L.pifarbe] || PB.gelb)(i)};--rot:${[-1.2, 1, -.6, 1.3][i % 4]}deg">${att}<b>${esc(gb.symbol)} ${esc(name)}</b>${body}</div>`;
+    }
+    const light = gb.farbe >= 3;
+    return `<div class="bx ${L.boxstil || 'flaeche'}" style="--bc:${light ? C[0] : C[gb.farbe]};${light ? '--bb:' + C[gb.farbe] : ''}"><b>${esc(gb.symbol)} ${esc(name)}</b>${body}</div>`;
+  }
+
+  function blockHTML(c, blk) {
+    const { L } = c;
+    switch (blk.t) {
+      case 'h': {
+        c.hIdx++;
+        const n = c.opt.kapitelNr ? `${c.opt.kapitelNr}.${c.hIdx}` : String(c.hIdx);
+        const nr = L.nummerierung === 'keine' || !c.opt.kapitelNr ? '' : `<span class="nr">${L.nummerierung === 'einfach' ? c.hIdx : n}</span>`;
+        return `<h2 class="${L.ueberschrift || 'koralle'}">${nr}${inl(blk.text)}</h2>`;
+      }
+      case 'p': return `<p>${inl(blk.text)}</p>`;
+      case 'ul': return `<ul class="${L.aufzaehlung || 'punkt'}">${blk.items.map(x => `<li>${inl(x)}</li>`).join('')}</ul>`;
+      case 'check': return `<ul class="haken">${blk.items.map(x => `<li>${inl(x)}</li>`).join('')}</ul>`;
+      case 'box': return boxHTML(c, blk);
+      case 'leitsatz': return `<div class="leitsatz">${inl(blk.text)}</div>`;
+      case 'zitat': return `<blockquote>${inl(blk.text)}${blk.quelle ? `<cite>${inl(blk.quelle)}</cite>` : ''}</blockquote>`;
+      case 'flip': {
+        const cls = L.flipchart === 'rand' ? 'rand' : '';
+        return `<div class="fc ${cls}"><div class="fct">${inl(blk.titel)}</div>${blk.zeilen.map((z, i) => `<div><u>${'①②③④⑤⑥⑦⑧⑨'[i] || '•'}</u> ${inl(z)}</div>`).join('')}</div>`;
+      }
+      case 'bild': {
+        const pos = L.bildposition || 'links';
+        const cap = L.bildunterschrift === 'keine' || !blk.unter ? '' : `<figcaption>${L.bildunterschrift === 'nummeriert' ? `Abb. ${c.opt.kapitelNr || ''}${c.opt.kapitelNr ? '.' : ''}${++c.bildIdx} – ` : ''}${inl(blk.unter)}</figcaption>`;
+        return `<figure class="${pos} ${L.bildrand || 'ohne'}"><div class="ph"><span>Bild</span>${inl(blk.text)}</div>${cap}</figure>`;
+      }
+      case 'tab': {
+        const [head, ...rows] = blk.rows, num = s => /^[\s\d.,%€+\-–]+$/.test(s) && /\d/.test(s);
+        const cls = L.tabelle || 'kopf';
+        return `<table class="${cls}"><tr>${head.map(x => `<th>${inl(x)}</th>`).join('')}</tr>${(rows.length ? rows : (cls === 'schreib' ? [[], []] : [])).map(r => `<tr>${head.map((_, j) => `<td class="${num(r[j] || '') ? 'n' : ''}">${inl(r[j] || '')}</td>`).join('')}</tr>`).join('')}</table>`;
+      }
+      case 'skala': return `<div class="skala"><div>${inl(blk.text)}</div><div class="sk">${Array.from({ length: 11 }, (_, i) => `<span>${i}</span>`).join('')}</div></div>`;
+      case 'linien': return `<div class="linien">${'<i></i>'.repeat(blk.n)}</div>`;
+    }
+    return '';
+  }
+
+  /* ---------- Kopf und Fuß ---------- */
+  function kopfHTML(c, o) {
+    const { L } = c, proj = esc(o.projekt || ''), kt = inl(o.kapitelTitel || ''), mod = esc(o.modul || '');
+    switch (L.kopf) {
+      case 'band': return `<div class="kopf band"><small>${proj}${mod ? ' · ' + mod : ''}</small><b>${kt}</b></div>`;
+      case 'minimal': return `<div class="kopf minimal">${o.kapitelNr ? 'Kapitel ' + esc(o.kapitelNr) + ' · ' : ''}${kt}</div>`;
+      case 'register': return `<div class="kopf"><div class="k1">${proj}${mod ? ' · ' + mod : ''}</div></div><div class="reg">${esc(o.kapitelNr || '')}</div>`;
+      case 'ohne': return '';
+      default: return `<div class="kopf"><div class="k1">${proj}${mod ? ' · Modul ' + mod : ''}</div><div class="k2"><b>${kt}</b>${o.badge ? `<span class="bad">${esc(o.badge)}</span>` : ''}</div></div>`;
+    }
+  }
+  function fussHTML(c, o) {
+    const { L } = c, s = c.state.mandant || {}, n = esc(o.seitenzahl);
+    switch (L.fuss) {
+      case 'zahl': return `<div class="fuss zahl">${n}</div>`;
+      case 'aussen': return `<div class="fuss aussen"><span>${o.kapitelNr ? 'Kapitel ' + esc(o.kapitelNr) + ' · ' : ''}${inl(o.kapitelTitel || '')}</span><b>${n}</b></div>`;
+      case 'band': return `<div class="fuss fband"><span>${esc(s.website || '')}</span><b>${n}</b></div>`;
+      default: return `<div class="fuss drei"><div class="pn">${n}</div><div class="tri"><span><b>${esc(s.name || '')}</b></span><span>${esc(s.website || '')}</span><span><b>${esc(o.marke || '8×8')}</b></span></div></div>`;
+    }
+  }
+
+  /* ---------- Seite ---------- */
+  // o: {text, seitenzahl, kapitelNr, kapitelTitel, projekt, modul, badge, marke, G, beschnittZeigen}
+  function seite(state, o) {
+    const L = state.layout || {}, F = FORMATE[L.format] || FORMATE.a5, B = BESCHNITT;
+    const c = ctx(state, o), recto = (+o.seitenzahl || 1) % 2 === 1;
+    const li = recto ? F.innen : F.aussen, re = recto ? F.aussen : F.innen;
+    const blocks = parse(o.text);
+    let inhalt;
+    if (L.spalten === 'rand') {
+      const side = blocks.filter(b => b.t === 'box' || b.t === 'flip' || b.t === 'leitsatz');
+      const main = blocks.filter(b => !side.includes(b));
+      inhalt = `<div class="mitrand"><div class="flow">${main.map(b => blockHTML(c, b)).join('')}</div><div class="flow">${side.map(b => blockHTML(c, b)).join('')}</div></div>`;
+    } else inhalt = `<div class="flow ${L.spalten === 'zwei' ? 'zwei' : ''}">${blocks.map(b => blockHTML(c, b)).join('')}</div>`;
+    const st = [
+      `width:${F.w + 2 * B}mm`, `height:${F.h + 2 * B}mm`, `font-size:${F.pt}pt`,
+      `--c1:${c.C[0]}`, `--c2:${c.C[1]}`, `--c3:${c.C[2]}`, `--c4:${c.C[3]}`, `--c5:${c.C[4]}`,
+      `--B:${B}mm`, `--li:${li}mm`, `--re:${re}mm`, `--ob:${F.oben}mm`, `--un:${F.unten}mm`,
+      `--f1:${font(state, 1)}`, `--f2:${font(state, 2)}`
+    ].join(';');
+    return `<section class="sz-page ${recto ? 'recto' : 'verso'} ${o.beschnittZeigen ? 'zeigen' : ''}" style="${st}"><div class="satz">${kopfHTML(c, o)}<div class="text">${inhalt}</div>${fussHTML(c, o)}</div>${o.beschnittZeigen ? '<i class="trim"></i>' : ''}</section>`;
+  }
+  // Ganzes Kapitel: Überschriften- und Bildnummern laufen über alle Seiten weiter
+  // k: {seiten:[Text], ersteSeite, kapitelNr, kapitelTitel, projekt, modul, badge, marke}
+  function kapitel(state, k, extra) {
+    let h = 0, b = 0, x = 0;
+    return (k.seiten || []).map((text, i) => {
+      const html = seite(state, { ...k, ...(extra || {}), text, seitenzahl: (k.ersteSeite || 1) + i, hStart: h, bildStart: b, boxStart: x });
+      const bl = parse(text);
+      h += bl.filter(q => q.t === 'h').length; b += bl.filter(q => q.t === 'bild').length; x += bl.filter(q => q.t === 'box').length;
+      return html;
+    });
+  }
+  function font(state, n) {
+    const b = state.brand || {}, f = String((n === 1 ? b.schrift1 : b.schrift2) || '').replace(/[^\w \-]/g, '').trim();
+    return (f ? `'${f}',` : '') + (n === 1 ? 'Manrope,' : "'Source Sans 3',") + 'sans-serif';
+  }
+
+  /* ---------- Stylesheet (alles relativ zur Grundschrift, Ränder über Variablen) ---------- */
+  const CSS = `
+.sz-page{position:relative;overflow:hidden;background:#fff;color:#1c2530;font-family:var(--f2);line-height:1.42;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:auto;-webkit-hyphens:auto;text-align:left}
+.sz-page *{box-sizing:border-box}
+.sz-page .satz{position:absolute;left:calc(var(--B) + var(--li));right:calc(var(--B) + var(--re));top:calc(var(--B) + var(--ob));bottom:calc(var(--B) + var(--un));display:flex;flex-direction:column;gap:1em}
+.sz-page .text{flex:1;min-height:0;overflow:hidden}
+.sz-page.zeigen::before{content:"";position:absolute;inset:0;border:var(--B) solid rgba(255,107,74,.13);pointer-events:none;z-index:5}
+.sz-page .trim{position:absolute;inset:var(--B);outline:.2mm dashed rgba(255,107,74,.8);pointer-events:none;z-index:6}
+.sz-page .flow{display:flow-root}.sz-page .flow>*+*{margin-top:.75em}.sz-page .flow>figure.links+*,.sz-page .flow>figure.rechts+*,.sz-page .flow>.fc.rand+*{margin-top:0}
+.sz-page .flow.zwei{columns:2;column-gap:1.5em}.sz-page .flow.zwei>*{break-inside:avoid}
+.sz-page .mitrand{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:1.2em;align-items:start}
+.sz-page .mitrand .fc.rand{float:none;width:auto;margin:0}
+.sz-page p{margin:0;orphans:2;widows:2}
+.sz-page b{font-weight:700}
+.sz-page .kopf .k1{font-size:.72em;color:#667;letter-spacing:.02em}
+.sz-page .kopf .k2{display:flex;justify-content:space-between;align-items:center;gap:1em;border-bottom:.22em solid var(--c2);padding-bottom:.4em;margin-top:.2em}
+.sz-page .kopf .k2 b{font:800 1.45em/1.1 var(--f1);color:var(--c1)}
+.sz-page .bad{background:var(--c1);color:#fff;font-size:.72em;padding:.2em .7em;border-radius:.2em;white-space:nowrap}
+.sz-page .kopf.band{background:var(--c1);color:#fff;margin:calc(-1 * (var(--B) + var(--ob))) calc(-1 * (var(--B) + var(--re))) 0 calc(-1 * (var(--B) + var(--li)));padding:calc(var(--B) + var(--ob) * .7) calc(var(--B) + var(--re)) 1em calc(var(--B) + var(--li))}
+.sz-page .kopf.band b{font:800 1.55em/1.15 var(--f1);display:block}.sz-page .kopf.band small{color:var(--c2);font-size:.75em}
+.sz-page .kopf.minimal{font-size:.78em;font-style:italic;color:#667;border-bottom:.06em solid #c9ced6;padding-bottom:.3em}
+.sz-page.recto .kopf.minimal{text-align:right}
+.sz-page .reg{position:absolute;top:12%;background:var(--c3);color:#fff;font:800 1em var(--f1);padding:1.2em .6em;z-index:2}
+.sz-page.recto .reg{right:calc(-1 * (var(--B) + var(--re)));border-radius:.4em 0 0 .4em;padding-right:calc(var(--B) + .6em)}
+.sz-page.verso .reg{left:calc(-1 * (var(--B) + var(--li)));border-radius:0 .4em .4em 0;padding-left:calc(var(--B) + .6em)}
+.sz-page h2{margin:0;font:800 1.2em/1.2 var(--f1);color:var(--c1);break-after:avoid}
+.sz-page .flow>h2+*{margin-top:.4em}.sz-page .flow>*+h2{margin-top:1.05em}
+.sz-page h2.koralle{color:var(--c3)}.sz-page h2.linie{border-bottom:.08em solid var(--c2);padding-bottom:.2em}.sz-page h2.balken{border-left:.3em solid var(--c3);padding-left:.5em}
+.sz-page h2.flip{font:600 1.6em/1.1 Caveat,cursive;color:var(--c1)}
+.sz-page h2 .nr{color:var(--c3);margin-right:.35em}.sz-page h2.nummer .nr{font-size:1.8em;vertical-align:-.18em}.sz-page h2.koralle .nr{color:var(--c1)}
+.sz-page ul{margin:0;padding:0;list-style:none}
+.sz-page li{position:relative;padding-left:1.5em}.sz-page li+li{margin-top:.3em}
+.sz-page li::before{position:absolute;left:0;top:0;color:var(--c3);font-weight:700}
+.sz-page ul.punkt li::before{content:"•"}.sz-page ul.haken li::before{content:"☐";color:var(--c1);font-weight:400}
+.sz-page ul.kreis{counter-reset:n}.sz-page ul.kreis li{counter-increment:n}.sz-page ul.kreis li::before{content:counter(n);background:var(--c3);color:#fff;border-radius:50%;width:1.25em;height:1.25em;font-size:.82em;display:grid;place-items:center;top:.12em}
+.sz-page ul.seil{border-left:.16em dashed var(--c2);margin-left:.4em;padding-left:.2em}.sz-page ul.seil li::before{content:"";width:.55em;height:.55em;border:.15em solid var(--c2);border-radius:50%;background:#fff;left:-.62em;top:.35em}
+.sz-page figure{margin:0;break-inside:avoid}
+.sz-page .flow>.bx:not(.postit),.sz-page .flow>.leitsatz,.sz-page .flow>table,.sz-page .flow>.skala,.sz-page .flow>.linien,.sz-page .flow>.fc:not(.rand),.sz-page .flow>figure.breit,.sz-page .flow>figure.angeschnitten{clear:both}
+.sz-page .flow>.bx.postit{clear:both}
+.sz-page td:empty{height:2.2em}
+.sz-page figure .ph{aspect-ratio:16/10;background:repeating-linear-gradient(135deg,var(--c4) 0 .5em,#fff 0 1em);border:.08em dashed #9aa3ad;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:.6em;font-size:.8em;color:#445;overflow:hidden}
+.sz-page figure .ph span{font:800 .8em var(--f1);color:var(--c3);text-transform:uppercase;letter-spacing:.08em}
+.sz-page figure.links{float:left;width:46%;margin:0 1.1em .5em 0}.sz-page figure.rechts{float:right;width:46%;margin:0 0 .5em 1.1em}
+.sz-page.recto figure.angeschnitten{margin-left:0;margin-right:calc(-1 * (var(--B) + var(--re)))}.sz-page.verso figure.angeschnitten{margin-left:calc(-1 * (var(--B) + var(--li)));margin-right:0}
+.sz-page figure.fein .ph{outline:.1em solid var(--c2)}.sz-page figure.fest .ph{outline:.3em solid var(--c1);outline-offset:-.3em}
+.sz-page figure.weich .ph{-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 60%,transparent 100%);border:0}
+.sz-page figure.rund .ph{border-radius:1em}.sz-page figure.schatten .ph{box-shadow:.4em .5em 0 rgba(13,27,42,.18)}
+.sz-page figure.polaroid{background:#fff;padding:.5em .5em 1.4em;box-shadow:0 .2em .6em rgba(0,0,0,.25);transform:rotate(-1.5deg)}
+.sz-page figcaption{font-size:.75em;font-style:italic;color:#667;margin-top:.3em}
+.sz-page .bx{padding:.65em .85em;border-radius:.3em;font-size:.93em;line-height:1.38;break-inside:avoid;position:relative}
+.sz-page .bx b:first-of-type{display:block;color:var(--bc);font-family:var(--f1);font-weight:800;margin-bottom:.15em}
+.sz-page .bx.flaeche{background:var(--bb,color-mix(in srgb,var(--bc) 13%,#fff))}.sz-page .bx.rahmen{border:.1em solid var(--bc)}.sz-page .bx.balken{border-left:.35em solid var(--bc);background:#fafafa}
+.sz-page .text{position:relative;z-index:0}
+.sz-page .bx.postit{background:var(--pc);transform:rotate(var(--rot));box-shadow:0 .1em .25em rgba(0,0,0,.18);border-radius:0 0 .15em .15em;margin-left:.3em;margin-right:.3em;margin-top:1em}
+.sz-page .bx.postit.wellig{border-radius:0 0 1.6em .4em/0 0 .5em .3em;box-shadow:0 .05em .15em rgba(0,0,0,.15)}
+.sz-page .bx.postit.wellig::after{content:"";position:absolute;z-index:-1;right:.5em;bottom:.45em;width:55%;height:35%;box-shadow:.25em .7em .7em rgba(0,0,0,.38);transform:rotate(3deg)}
+.sz-page .bx.postit.wellig::before{content:"";position:absolute;z-index:-1;left:.5em;bottom:.45em;width:40%;height:30%;box-shadow:-.2em .6em .6em rgba(0,0,0,.25);transform:rotate(-3deg)}
+.sz-page .bx.postit.ecke{background:linear-gradient(315deg,transparent 1.1em,var(--pc) 0);box-shadow:none;filter:drop-shadow(0 .12em .2em rgba(0,0,0,.2))}
+.sz-page .bx.postit.ecke::after{content:"";position:absolute;right:0;bottom:0;width:1.55em;height:1.55em;background:linear-gradient(315deg,transparent 50%,color-mix(in srgb,var(--pc) 70%,#000) 50%);border-radius:0 0 0 .2em}
+.sz-page .att{position:absolute;pointer-events:none}
+.sz-page .att.nadel{top:-.45em;left:50%;width:1em;height:1em;margin-left:-.5em;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9a9a,#d1202a 55%,#7a0d13);box-shadow:.15em .3em .25em rgba(0,0,0,.35)}
+.sz-page .att.tape{top:-.6em;left:50%;width:4.5em;height:1.2em;margin-left:-2.25em;background:rgba(255,255,255,.55);border:.05em solid rgba(0,0,0,.08);transform:rotate(-3deg)}
+.sz-page .att.klammer{top:-1.1em;right:1.4em;width:1.3em;height:3em;filter:drop-shadow(.08em .12em .08em rgba(0,0,0,.35))}
+.sz-page .leitsatz{font:800 1.3em/1.25 var(--f1);color:var(--c1);text-align:center;padding:.5em .4em;border-top:.12em solid var(--c2);border-bottom:.12em solid var(--c2);break-inside:avoid}
+.sz-page blockquote{margin:0;padding-left:.9em;border-left:.2em solid var(--c2);font-style:italic}.sz-page blockquote cite{display:block;font-style:normal;font-size:.8em;color:#667;margin-top:.2em}
+.sz-page .fc{background:#fff;border:.15em solid #c9ced6;border-top:1em solid #9aa3ad;padding:.5em .8em .8em;font:600 1.2em/1.28 Caveat,cursive;color:var(--c1);box-shadow:0 .25em .5em rgba(0,0,0,.12);break-inside:avoid}
+.sz-page .fc .fct{font-size:1.2em;color:var(--c3);margin-bottom:.15em}.sz-page .fc u{text-decoration:none;color:var(--c2)}
+.sz-page .fc.rand{float:right;width:40%;margin:0 0 .6em 1em;font-size:1.05em}
+.sz-page table{width:100%;border-collapse:collapse;font-size:.88em;break-inside:avoid}
+.sz-page th,.sz-page td{padding:.35em .5em;text-align:left;vertical-align:top}.sz-page th{font-family:var(--f1);font-weight:800}.sz-page td.n{text-align:right;font-variant-numeric:tabular-nums}
+.sz-page table.linien th{border-bottom:.15em solid var(--c1)}.sz-page table.linien td{border-bottom:.06em solid #d5dbe2}
+.sz-page table.kopf th{background:var(--c1);color:#fff}.sz-page table.kopf td{border-bottom:.06em solid #d5dbe2}
+.sz-page table.zebra th{border-bottom:.15em solid var(--c1)}.sz-page table.zebra tr:nth-child(odd) td{background:var(--c4)}
+.sz-page table.gitter th,.sz-page table.gitter td{border:.06em solid #9aa3ad}.sz-page table.gitter th{background:var(--c4)}
+.sz-page table.schreib th{background:var(--c1);color:#fff}.sz-page table.schreib td{border:.06em solid #9aa3ad;height:2.4em}
+.sz-page .skala{break-inside:avoid}.sz-page .skala .sk{display:grid;grid-template-columns:repeat(11,1fr);gap:.25em;margin-top:.3em}
+.sz-page .skala .sk span{border:.08em solid #9aa3ad;border-radius:.25em;text-align:center;font-size:.8em;padding:.25em 0;color:#556}
+.sz-page .linien i{display:block;height:2.1em;border-bottom:.06em solid #9aa3ad}
+.sz-page .fuss{font-size:.72em;color:#556}
+.sz-page .fuss .pn{text-align:center;border-bottom:.12em solid var(--c2);padding-bottom:.3em;margin-bottom:.45em;font-weight:700}
+.sz-page .fuss .tri{display:grid;grid-template-columns:1fr 1.4fr 1fr;text-align:center}.sz-page .fuss .tri span+span{border-left:.12em solid var(--c2)}
+.sz-page .fuss .tri b{color:var(--c1);font-family:var(--f1)}
+.sz-page .fuss.zahl{text-align:center;font-weight:700}
+.sz-page .fuss.aussen{display:flex;justify-content:space-between;gap:1em}.sz-page.verso .fuss.aussen{flex-direction:row-reverse}
+.sz-page .fuss.fband{background:var(--c1);color:#fff;display:flex;justify-content:space-between;margin:0 calc(-1 * (var(--B) + var(--re))) calc(-1 * (var(--B) + var(--un))) calc(-1 * (var(--B) + var(--li)));padding:1em calc(var(--B) + var(--re)) calc(var(--B) + var(--un) * .6) calc(var(--B) + var(--li))}
+.sz-page.verso .fuss.fband{flex-direction:row-reverse}
+`;
+
+  // Prüft eine gerenderte Seite (DOM) auf Überlauf
+  function laeuftUeber(sectionEl) {
+    const t = sectionEl.querySelector('.text');
+    if (!t) return false;
+    if (t.scrollHeight > t.clientHeight + 1) return true;
+    const lim = t.getBoundingClientRect().bottom + 1;
+    return [...t.querySelectorAll('.flow > *')].some(el => el.getBoundingClientRect().bottom > lim);
+  }
+
+  const API = { kapitel, FORMATE, PRODUKTFORMAT, BESCHNITT, MM, SYNTAX, CSS, parse, seite, laeuftUeber, format: s => FORMATE[(s.layout || {}).format] || FORMATE.a5 };
+  if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.Satz = API;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script type="application/json" id="bsp">{"_hinweis": "Beispieltext zum Testen des Setzers (Impulsbuch Anker, Kapitel 1.1, Seitenplan Minibuch). Von Claude als Entwurf geschrieben, nicht lektoriert. Die Fallgeschichte ist verdichtet.", "buch": "Impulsbuch Anker", "modul": "01 Anker", "kapitelNr": "1.1", "kapitelTitel": "Standort und Lebensbalance", "ersteSeite": 9, "seiten": ["## Wo stehe ich heute wirklich?\n[BILD] Ein Segelboot liegt vor Anker in einer stillen Bucht, Morgenlicht | Wer seinen Kurs ändern will, muss zuerst wissen, wo er liegt.\nMarkus führt seit elf Jahren ein kleines Ingenieurbüro. Volle Auftragsbücher hatte er lange. Dann gingen zwei Stammkunden kurz nacheinander. Er reagierte, wie viele reagieren: mehr Akquise, mehr Abende, mehr Wochenenden.\n\nNach einem halben Jahr hatte er drei neue Anfragen und keine Kraft mehr, sie gut zu beantworten. Ein Angebot schickte er zwei Wochen zu spät. Der Interessent hatte längst anders entschieden.\n\n*Verdichtetes Fallbeispiel aus mehreren Beratungen.*\n\nMarkus fehlte kein Verkaufstrick. Er wusste schlicht nicht mehr, wo er stand. Er hatte versucht, Segel zu setzen, obwohl sein Boot leckte.", "## Was dir dieses Kapitel bringt\nBevor du neue Kunden gewinnst, brauchst du eine ehrliche Standortbestimmung. Nicht als Nabelschau, sondern als Seekarte: Wie viel Kraft, Zeit und Rückhalt bringst du gerade mit?\n\nAm Ende dieses Kapitels weißt du,\n- welche Lebensbereiche dir Energie geben und welche sie abziehen,\n- wie viel Spielraum du für Kundengewinnung tatsächlich hast,\n- wo du zuerst ansetzt, damit sich der Rest leichter bewegt.\n\nUnd was kostet es, wenn du nichts tust? Meist nicht sofort viel. Aber jeden Monat ein bisschen mehr: an Energie, an Geduld, an Qualität im Kundengespräch. Kunden spüren, ob du aus der Fülle verkaufst oder aus dem Mangel.\n[LEITSATZ] Erst der Standort, dann der Kurs.\n[FRAGE] Wann hast du dir zuletzt bewusst Zeit genommen, deine eigene Lage zu betrachten, statt nur die Lage deiner Kunden?", "## Warum der Standort zuerst kommt\nKundengewinnung ist Beziehungsarbeit. Sie braucht Aufmerksamkeit, Zuhören, Nachfassen. Genau diese Fähigkeiten leiden zuerst, wenn wir erschöpft sind. Wer müde ist, redet mehr und fragt weniger.\n\nDeine Kapazität ist deshalb keine Privatsache, sondern eine unternehmerische Größe. Sie entscheidet, wie viele Gespräche du gut führen kannst, nicht nur, wie viele du führen könntest.\n\nHilfreich ist ein einfaches Bild: Jeder Lebensbereich ist entweder Rückenwind oder Gegenwind. Familie, Gesundheit, Team, Finanzen, Freundschaften, Weiterbildung. Selten ist alles im Lot. Das muss es auch nicht. Entscheidend ist, dass du weißt, wo der Wind herkommt.\n[STUDIE] Die Arbeitspsychologin Sabine Sonnentag erforscht seit vielen Jahren, wie Erholung wirkt. Ein wiederkehrender Befund: Wer nach der Arbeit gedanklich abschalten kann, ist am nächsten Tag leistungsfähiger und engagierter. Erholung ist also keine Belohnung für Leistung, sondern ihre Voraussetzung. *(Quelle im Lektorat prüfen.)*", "## Das Navigationsprinzip: die Energiebilanz\nStell dir deine Woche wie ein Logbuch vor. Für jeden Lebensbereich hältst du zwei Dinge fest: Was gibt mir Kraft? Was kostet mich Kraft?\n[FLIPCHART] Energiebilanz | Bereiche benennen | Plus und Minus notieren | Spielraum schätzen | Einen Hebel wählen\nDaraus ergibt sich dein Spielraum: die Zeit und Energie, die du realistisch in Kundengewinnung stecken kannst, ohne an anderer Stelle Schaden anzurichten.\n\nDer Spielraum ist oft kleiner, als wir hoffen. Das ist keine schlechte Nachricht. Wer mit fünf guten Stunden pro Woche plant, verkauft besser als jemand, der zwanzig erschöpfte Stunden verplant.\n[TIPP] Zähle nicht die Stunden, die du hast. Zähle die Stunden, in denen du gut bist. Die gehören deinen Kunden.", "## Markus, sechs Wochen später\nMarkus hat seine Energiebilanz gemacht. Das Ergebnis war unbequem: Das Büro lief, aber zwei Abende pro Woche gingen für Buchhaltung drauf, die er ungern machte und schlecht konnte.\n\nEr gab sie an eine Fachkraft ab. Die gewonnenen Abende nutzte er nicht für Akquise, sondern zum Schlafen. Erst danach plante er zwei feste Vormittage für Kundengespräche.\n\nDas Ergebnis: weniger Gespräche als im Frühjahr, aber bessere. Zwei davon wurden Aufträge.\n## Typische Stolpersteine\n- **„Ich habe keine Zeit für so etwas.“** Genau dann brauchst du es am dringendsten. Zehn Minuten genügen für den ersten Blick.\n- **„Bei mir ist alles im Lot.“** Prüfe es an einem Beleg: Wann hattest du zuletzt einen freien Sonntag ohne Mails?\n- **Alles auf einmal ändern wollen.** Ein Hebel reicht. Der richtige.", "## Szene am Steg\n[ZITAT] „Warum liegst du hier vor Anker? Draußen ist bester Wind!“ – „Weil ich erst mal das Leck finden will.“ – „Leck? Du segelst doch seit Jahren!“ – „Eben.“ | Arvid, Bootsbauer, zu einem eiligen Skipper\nArvid hat recht. Erfahrung schützt nicht vor Verschleiß. Im Gegenteil: Wer lange erfolgreich war, übersieht leichter, dass sich die Lage verändert hat.\n[BILD] Skizze: Arvid kniet mit Taschenlampe im Rumpf, der Skipper wartet ungeduldig mit Segelsack | Erst prüfen, dann losfahren.\nDie Pointe ist ernst gemeint. Wer ankert, verliert keine Zeit. Er gewinnt die Gewissheit, dass das Boot die nächste Strecke schafft.\n[MERKE] Ankern ist kein Stillstand. Ankern ist Vorbereitung.", "## Deine ersten drei Schritte\n- **Heute, 10 Minuten:** Schreib die sechs Lebensbereiche auf, die dir am wichtigsten sind.\n- **Diese Woche:** Notiere zu jedem Bereich ein Plus und ein Minus. Beobachte, statt zu bewerten.\n- **Am Sonntag:** Wähle einen einzigen Hebel, der dir spürbar Kraft zurückgibt.\n## Arbeitsblatt: Meine Energiebilanz\n[TABELLE] Lebensbereich | gibt mir Kraft | kostet mich Kraft\n| |\n| |\n| |\n| |\n[SKALA] Wie viel Spielraum habe ich gerade für Kundengewinnung? (0 = keinen, 10 = viel)\nMein wichtigster Hebel:\n[LINIEN] 2", "## Zum Mitnehmen\n[TIPP] Wenn ich auf meine Jahre im Vertrieb schaue, sehe ich eines: Die besten Abschlüsse habe ich nicht in den vollsten Wochen gemacht, sondern in den klarsten. Plane deine Kundengespräche dorthin, wo du ausgeruht bist. Alles andere ist Verwaltung.\n[AFFIRMATION] Ich kenne meinen Standort. Ich setze meine Kraft dort ein, wo sie wirkt.\n[KI] Prompt: „Hier ist meine Energiebilanz [einfügen]. Welche drei Muster fallen dir auf, und welcher einzelne Hebel würde mir am meisten Kraft zurückgeben? Stell mir zuerst zwei Rückfragen.“ Prüffrage: Passt der Vorschlag zu meinem Alltag?\n\nIm nächsten Kapitel schaust du auf das, was dich trägt: deine Werte. Nimm deine Energiebilanz mit. Sie zeigt dir, wo deine Werte gerade zu kurz kommen.\n[LEITSATZ] Der Erfolg beginnt in dir."]}</script>
 <script>
 {
 const G=JSON.parse(document.getElementById("gcfg").textContent);
@@ -227,7 +522,7 @@ idee:'Die Kernidee in einem Satz: Wem hilft das Projekt wobei? Wenn du sie nicht
 module:'Module gliedern die Themenwelt. Beim 8×8-System bekommt jedes Modul ein eigenes Impulsbuch und Workbook.',
 leser:'Eine konkrete Person mit Situation, Vorwissen und Einwänden. Für sie schreibst du, nicht für alle.',
 disg:'Optional: Inhalte in DISG-Varianten aufbereiten. Das ist eine Arbeitshilfe, keine Schublade für Menschen.',
-familie:'Die Produktfamilie legt fest, was aus der Wissensbasis entsteht und in welcher Reihenfolge. Günstige Einstiege bauen Vertrauen auf, höherpreisige Produkte begleiten die Umsetzung.'};
+satztext:'Jede Seite hat ihren eigenen Text. Einfache Auszeichnungen wie [TIPP] oder [FLIPCHART] machen daraus Kästen und Grafiken in deiner Gestaltung. So bleibt der Text sauber und der Satz einheitlich.',startseite:'Vor dem ersten Kapitel liegen Titelei, Inhaltsverzeichnis und Einleitung. Die Seitenzahl bestimmt, ob eine Seite links oder rechts liegt, und damit, wo der breitere Rand zur Bindung hin sitzt.',familie:'Die Produktfamilie legt fest, was aus der Wissensbasis entsteht und in welcher Reihenfolge. Günstige Einstiege bauen Vertrauen auf, höherpreisige Produkte begleiten die Umsetzung.'};
 
 const LDEF={format:'a4',kopf:'standard',fuss:'dreifeld',ueberschrift:'koralle',nummerierung:'mehrstufig',spalten:'eins',aufzaehlung:'seil',bildposition:'links',bildrand:'weich',bildunterschrift:'unten',tabelle:'kopf',flipchart:'rand',skizze:'marker',boxstil:'flaeche',pibefestigung:'nadel',pifarbe:'gelb',pilook:'wellig',boxen:['tipp','ki']};
 let S={layout:JSON.parse(JSON.stringify(LDEF)),mandant:{name:'',wer:'',angebot:'',zielgruppen:'',ziele:[],website:'',claim:''},brand:{farben:[],schrift1:'',schrift2:'',signatur:'',regeln:''},projekte:[],aktiv:null,step:0};
@@ -241,8 +536,8 @@ function fld(key,label,html){return `<div class="f"><label><span>${label}</span>
 const inp=(path,val,ph='')=>`<input id="i-${path.replace(/\W/g,'_')}" data-p="${path}" value="${esc(val)}" placeholder="${esc(ph)}">`;
 const ta=(path,val,ph='')=>`<textarea id="i-${path.replace(/\W/g,'_')}" data-p="${path}" placeholder="${esc(ph)}">${esc(val)}</textarea>`;
 
-const STEPS=[['Mandant','Wer bist du?'],['Marke','Brand-Kit'],['Gestaltung','Seiten & Elemente'],['Projekt','Themenwelt'],['Produkte','Produktfamilie'],['Kapitel','Kapitelwerkstatt']];
-function done(i){const m=S.mandant,b=S.brand,p=P();return [m.name&&m.wer,b.farben.length>0,S.layoutOk,p&&p.name&&p.idee,p&&p.produkte.length>0,p&&p.produkte.some(x=>x.exposes&&Object.keys(x.exposes).length)][i]}
+const STEPS=[['Mandant','Wer bist du?'],['Marke','Brand-Kit'],['Gestaltung','Seiten & Elemente'],['Projekt','Themenwelt'],['Produkte','Produktfamilie'],['Kapitel','Kapitelwerkstatt'],['Satz','Satz & Druck']];
+function done(i){const m=S.mandant,b=S.brand,p=P();return [m.name&&m.wer,b.farben.length>0,S.layoutOk,p&&p.name&&p.idee,p&&p.produkte.length>0,p&&p.produkte.some(x=>x.exposes&&Object.keys(x.exposes).length),p&&p.produkte.some(x=>x.texte&&Object.keys(x.texte).length)][i]}
 function steps(){$('steps').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-current="${i===S.step}" class="${done(i)?'done':''}"><b>${i+1}</b>${s[0]}<span> · ${s[1]}</span></button>`).join('')}
 
 function viewMandant(){const m=S.mandant;return `<h2>Wer bist du?</h2><p class="lead">Der Mandanten-Lotse lernt dich kennen. Alles, was du hier einträgst, nutzen die Agenten in jedem Projekt.</p>
@@ -365,6 +660,77 @@ ${fld('klib','Kapitelbausteine',`<div class="opt"><button data-kph="" aria-press
 <div class="lib">${lib.map(b=>`<button data-kadd="${b.nr}"><em>${b.nr}</em><span><b>${esc(b.name)}</b><small>${esc(b.aufgabe)}</small></span><i>${b.phase}${used.has(b.nr)?' ✓':''}</i></button>`).join('')}</div>`)}
 ${fld('kkap','Kapitel',`<div class="kaps">${kaps.map((u,i)=>`<button data-kk="${i}" aria-pressed="${kap.k===i}" class="${x.exposes[u.nr]?'done':''}"><b>${esc(u.nr)} ${esc(u.titel)}</b>${u.leitfrage?`<small>${esc(u.leitfrage)}</small>`:''}</button>`).join('')}</div><p class="info">Wähle ein Kapitel und lass rechts den Kapitel-Architekten das Exposé schreiben.</p>`)}`}
 
+/* ---------- Satz & Druck ---------- */
+const SATZ_CSS=document.createElement('style');SATZ_CSS.textContent=Satz.CSS+`
+.sv{position:relative;overflow:hidden;margin-top:6px;box-shadow:0 0 0 1px var(--line)}.sv>.sz-page{transform-origin:0 0;position:absolute;left:0;top:0}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.thumb{border:0;padding:0;background:none;cursor:pointer;text-align:center;font:600 13px "Source Sans 3",sans-serif;color:var(--mute)}
+.thumb .sv{margin:0 0 3px}.thumb[aria-pressed=true] .sv{box-shadow:0 0 0 2px var(--coral)}.thumb.ueber{color:#b3261e}.thumb.ueber .sv{box-shadow:0 0 0 2px #b3261e}
+.sptabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}.sptabs button{min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:6px;cursor:pointer;font:600 15px "Source Sans 3",sans-serif}
+.sptabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}.sptabs button.ueber{border-color:#b3261e;color:#b3261e}
+.sptabs button.leer{color:var(--mute);border-style:dashed}
+textarea.satz{min-height:320px;font:15px/1.45 ui-monospace,Menlo,Consolas,monospace}
+.syntax{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:8px 10px;margin:6px 0 0;color:var(--mute)}
+.druck{background:var(--bg);border-radius:8px;padding:12px;margin-top:12px;font-size:15px}.druck b{font-family:Manrope,sans-serif}`;
+document.head.appendChild(SATZ_CSS);
+let TX={},txT={},prevT=null,texterArm=null,satzOpt={beschnitt:false},druckMsg='',overPages=[];
+kap.sp=0;
+const KAPBOOKS=['impuls','sach','fach','mehr','roman','work'];
+function kapsOf(p,x){const m=modOf(p,x);return m?m.unterthemen:Array.from({length:8},(_,i)=>({nr:String(i+1),titel:'Kapitel '+(i+1),leitfrage:'',bausteine:[]}))}
+function curText(){const p=P();if(!p)return null;const books=p.produkte.filter(x=>KAPBOOKS.includes(x.typ));if(!books.length)return null;
+const x=books.find(b=>b.id===kap.pid)||books[0];kap.pid=x.id;const u=kapsOf(p,x)[kap.k]||kapsOf(p,x)[0];const key=x.id+'-'+u.nr;
+if(TX[key]===undefined){TX[key]=null;loadText(key)}
+return TX[key]?{p,x,u,nr:u.nr,key,t:TX[key]}:{p,x,u,nr:u.nr,key,t:null}}
+async function loadText(key){let d=null;try{if(col){const s=await col.doc('text-'+key).get();if(s&&s.exists)d=JSON.parse(JSON.stringify(s.data()))}}catch(e){}
+TX[key]={seiten:(d&&Array.isArray(d.seiten)?d.seiten:[]).concat(Array(8).fill('')).slice(0,8)};if(S.step===6)rerender()}
+function saveText(c){if(!c||!c.t)return;c.x.texte=c.x.texte||{};const has=c.t.seiten.some(s=>s.trim());if(has)c.x.texte[c.nr]=true;else delete c.x.texte[c.nr];
+clearTimeout(txT[c.key]);if(!col){setSave('Nicht gespeichert (Speicher nicht verfügbar)');return}setSave('Speichert …');
+txT[c.key]=setTimeout(async()=>{try{await col.doc('text-'+c.key).set({seiten:c.t.seiten,stand:new Date().toISOString()});setSave('Gespeichert ✓')}catch(e){setSave('Speichern fehlgeschlagen')}},700);persist()}
+function satzState(x){const st=JSON.parse(JSON.stringify({layout:S.layout,brand:S.brand,mandant:S.mandant}));const f=Satz.PRODUKTFORMAT[x.format];if(f)st.layout.format=f;return st}
+function satzPages(c){const st=satzState(c.x),m=modOf(c.p,c.x);
+return Satz.kapitel(st,{G,seiten:c.t.seiten,ersteSeite:(c.x.startSeite||9)+kap.k*8,kapitelNr:c.nr,kapitelTitel:c.u.titel,projekt:c.p.name,modul:m?String(m.nr).padStart(2,'0')+' '+m.name:'',badge:'Impuls',marke:'8×8'},{beschnittZeigen:satzOpt.beschnitt})}
+function sv(html,w,st){const F=Satz.format(st),pw=(F.w+2*Satz.BESCHNITT)*Satz.MM,ph=(F.h+2*Satz.BESCHNITT)*Satz.MM,k=w/pw;
+return `<div class="sv" style="width:${w}px;height:${Math.round(ph*k)}px">${html.replace(/^(<section class="[^"]*" style=")/,'$1transform:scale('+k.toFixed(4)+');')}</div>`}
+function satzPult(){const c=curText();if(!c)return '';if(!c.t)return '<h3>Druckvorschau</h3><p class="muted">Lädt …</p>';
+const st=satzState(c.x),F=Satz.format(st),pages=satzPages(c),W=Math.min(($('pult')||{}).clientWidth||360,560)-36,tw=Math.floor((W-24)/4);
+return `<h3>Druckvorschau · Seite ${(c.x.startSeite||9)+kap.k*8+kap.sp}</h3><p class="muted">${esc(F.name)} (${F.w} × ${F.h} mm) mit 3 mm Beschnitt. ${Satz.PRODUKTFORMAT[c.x.format]?'Format aus der Produktfamilie.':'Format aus der Gestaltung.'}</p>
+<div id="svbig">${sv(pages[kap.sp],W,st)}</div><div id="overS"></div>
+<div class="bar" style="margin-top:8px"><button class="btn sec" data-act="beschnitt" aria-pressed="${satzOpt.beschnitt}">${satzOpt.beschnitt?'Beschnitt ausblenden':'Beschnitt zeigen'}</button></div>
+<div class="thumbs" id="thumbs">${pages.map((h,i)=>`<button class="thumb" data-sp="${i}" aria-pressed="${kap.sp===i}">${sv(h,tw,st)}${(c.x.startSeite||9)+kap.k*8+i}</button>`).join('')}</div>
+<div class="druck"><b>Druck-PDF</b><p style="margin:6px 0">Der Setzer erzeugt eine PDF im Endformat plus 3 mm Beschnitt rundum, mit eingebetteten Schriften. So nehmen sie Druckereien und Print-on-Demand-Anbieter an. Bilder sind bis zur Bildredaktion Platzhalter.</p>${overPages.length?`<p class="over" style="margin:6px 0">Vor dem Druck kürzen: Seite ${overPages.join(', ')} läuft über.</p>`:''}<div class="bar"><button class="btn" data-act="druck" ${c.t.seiten.some(s=>s.trim())?'':'disabled'}>Druck-PDF anfordern</button></div>${druckMsg?`<p class="info" style="margin-top:8px">${esc(druckMsg)}</p>`:c.x.druckauftrag?`<p class="info" style="margin-top:8px">Letzter Druckauftrag: Kapitel ${esc(c.x.druckauftrag.kapitel)}, ${esc(new Date(c.x.druckauftrag.am).toLocaleString('de-DE'))}</p>`:''}</div>`}
+function satzCheck(){const c=curText();if(!c||!c.t)return;const th=[...document.querySelectorAll('#thumbs .sz-page')];
+overPages=[];th.forEach((el,i)=>{const o=Satz.laeuftUeber(el);el.closest('.thumb').classList.toggle('ueber',o);if(o)overPages.push(i+1);const tb=document.querySelector(`.sptabs [data-sp="${i}"]`);if(tb)tb.classList.toggle('ueber',o)});
+const o=$('overS');if(o)o.innerHTML=overPages.includes(kap.sp+1)?`<div class="over">Diese Seite läuft über. Kürzen statt Schrift verkleinern.<div class="bar" style="margin-top:6px"><button class="btn sec" data-act="kuerzen" ${busy||!sample?'disabled':''}>Texter kürzt diese Seite</button></div></div>`:''}
+function viewSatz(){const p=P();if(!p)return `<h2>Satz & Druck</h2><p class="lead">Lege zuerst ein Projekt an.</p>`;
+const books=p.produkte.filter(x=>KAPBOOKS.includes(x.typ));
+if(!books.length)return `<h2>Satz & Druck</h2><p class="lead">Lege zuerst in der Produktfamilie ein Buch an, z. B. ein Impulsbuch.</p><button class="btn" data-step="4">Zur Produktfamilie</button>`;
+const c=curText(),x=c.x,kaps=kapsOf(p,x);
+return `<h2>Satz & Druck</h2><p class="lead">Hier entsteht der Text jeder Seite. Rechts siehst du sofort, wie die Seite gedruckt aussieht.</p>
+${fld('kbuch','Buch',`<select id="kb2" data-kbuch="1">${books.map(b=>`<option value="${b.id}" ${b.id===x.id?'selected':''}>${esc(b.titel||TYPEN[b.typ][0])}${b.modul?' · '+esc(b.modul):''} · ${esc(b.format||'')}</option>`).join('')}</select>`)}
+${fld('kkap','Kapitel',`<div class="kaps">${kaps.map((u,i)=>`<button data-kk="${i}" aria-pressed="${kap.k===i}"><b>${esc(u.nr)} ${esc(u.titel)}</b>${x.texte&&x.texte[u.nr]?'<small>Text vorhanden</small>':''}</button>`).join('')}</div>`)}
+${fld('satztext','Seitentext',!c.t?'<p class="muted">Lädt …</p>':`<div class="sptabs">${c.t.seiten.map((s,i)=>`<button data-sp="${i}" aria-pressed="${kap.sp===i}" class="${s.trim()?'':'leer'}" aria-label="Seite ${i+1}">${i+1}</button>`).join('')}</div>
+${x.plan?`<p class="info">Seitenplan: ${x.plan.seiten[kap.sp].map(n=>esc(BK(n).name)).join(' + ')}</p>`:''}
+<textarea class="satz" id="i-satz" data-st="1" placeholder="## Überschrift&#10;Text der Seite …">${esc(c.t.seiten[kap.sp])}</textarea>
+<details><summary class="muted" style="cursor:pointer;min-height:40px;display:flex;align-items:center">Auszeichnungen für Kästen, Flipchart, Tabellen …</summary><div class="syntax">${esc(Satz.SYNTAX)}</div></details>
+${c.t.seiten.some(s=>s.trim())?'':`<div class="bar" style="margin-top:8px"><button class="btn sec" data-act="bsp">Beispieltext laden</button></div>`}`)}
+${fld('startseite','Erste Seitenzahl des Buchs',`<input id="i-ss" data-ss="1" inputmode="numeric" value="${esc(x.startSeite||9)}" style="max-width:8em"><p class="info">Kapitel ${esc(c.nr)} beginnt auf Seite ${(x.startSeite||9)+kap.k*8}. Rechte Seiten haben ungerade Zahlen, dort liegt der breitere Bundsteg links.</p>`)}`}
+function wordsFor(st){const F=Satz.format(st);return Math.round((F.w-30)*(F.h-45)/(118*164)*290)}
+async function runTexter(){const c=curText();if(!sample){agentOut='Die Agenten sind in dieser Ansicht nicht verfügbar.';return pult()}if(!c||!c.t)return;
+if(c.t.seiten.some(s=>s.trim())&&texterArm!==c.key){texterArm=c.key;agentOut='Der Texter ersetzt den vorhandenen Text dieses Kapitels. Tippe noch einmal auf „Agent fragen“, wenn du das willst.';return pult()}texterArm=null;
+busy=true;agentOut='Schreibt 8 Seiten … das dauert etwa eine Minute.';pult();
+const st=satzState(c.x),m=modOf(c.p,c.x),wmax=wordsFor(st);
+const plan=c.x.plan?c.x.plan.seiten.map((pg,i)=>`Seite ${i+1}: `+pg.map(n=>{const b=BK(n);return b.name+' ('+b.aufgabe+')'}).join(' + ')).join('\n'):'frei';
+const boxen=G.boxen.map(b=>`[${{tipp:'TIPP',ki:'KI',experte:'EXPERTE',merke:'MERKE',achtung:'ACHTUNG',studie:'STUDIE',uebung:'UEBUNG',frage:'FRAGE',affirmation:'AFFIRMATION',qr:'QR'}[b.id]}] = ${b.id==='tipp'?(S.brand.signatur||b.name):b.name}`).join(', ');
+try{const r=await sample.json(`${RULES}\n\nRolle: Texter der Buchfabrik. Schreibe den druckfertigen Text für EIN Kapitel mit genau 8 Seiten (${Satz.format(st).name}). Eine volle Textseite fasst höchstens ${wmax} Wörter; mit Kasten, Bild, Flipchart oder Tabelle deutlich weniger. Lieber knapp: Seiten dürfen nicht überlaufen.\n\nSTIL: Natürlich, menschlich, wie ein erfahrener Praktiker spricht. Du-Ansprache. Kurze und mittlere Sätze im Wechsel, konkrete Bilder, keine Floskeln, keine Aufzählungsflut, keine Sätze wie „In der heutigen schnelllebigen Zeit“. Nutze die maritime Bildwelt des Projekts sparsam. Fallgeschichten kennzeichnest du als verdichtet. ERFINDE KEINE Studien, Zahlen oder Zitate: Ein [STUDIE]-Kasten enthält entweder einen allgemein bekannten, sicheren Befund mit dem Zusatz *(Quelle im Lektorat prüfen)* oder einen Rechercheauftrag „Rechercheauftrag: …“. Persönliche Erfahrungen des Autors erfindest du nicht; im Signaturkasten formulierst du allgemein.\n\nAUSZEICHNUNG (nur diese verwenden; jede Seite beginnt mit einer ## Überschrift):\n${Satz.SYNTAX}\nKästen: ${boxen}. Bevorzugt: ${S.layout.boxen.join(', ')}. Höchstens 2 Kästen pro Seite.\n\nBUCH: ${c.x.titel||TYPEN[c.x.typ][0]}\nMODUL: ${m?JSON.stringify({nr:m.nr,name:m.name,leitfrage:m.leitfrage,leitsatz:m.leitsatz,triade:m.triade,figur:m.ratgeberfigur}):'–'}\nKAPITEL: ${JSON.stringify(c.u)}\nSEITENPLAN:\n${plan}\n${c.x.exposes&&c.x.exposes[c.nr]?'EXPOSÉ (verbindlich):\n'+c.x.exposes[c.nr]:''}\n\n${ctx()}\n\nAntwort NUR als JSON: {"seiten":["Text Seite 1", … genau 8 Einträge],"hinweis":"ein Satz an den Autor: was er prüfen oder ergänzen sollte"}`,{modelTier:'complex'});
+if(!r||!Array.isArray(r.seiten))throw {text:'Der Texter hat keine Seiten geliefert. Bitte noch einmal versuchen.'};
+c.t.seiten=r.seiten.map(String).concat(Array(8).fill('')).slice(0,8);saveText(c);kap.sp=0;agentOut=(r.hinweis||'Fertig.')+' Prüfe die Seiten rechts in der Vorschau. Rot markierte Seiten laufen über.'}
+catch(err){agentOut=err&&err.code==='not_granted'?'Du hast den Agenten keinen Zugriff erlaubt.':(err&&err.text)||'Der Texter konnte gerade nicht antworten'+(err&&err.code==='rate_limited'?' (zu viele Anfragen, bitte kurz warten).':'.')}
+busy=false;rerender()}
+async function runKuerzen(){const c=curText();if(!sample||!c||!c.t)return;busy=true;agentOut='Kürzt Seite '+(kap.sp+1)+' …';pult();
+try{const r=await sample.json(`${RULES}\n\nRolle: Lektor. Diese Buchseite läuft im Satz über. Kürze sie um etwa ein Viertel. Behalte Aussage, Ton, Überschrift und Auszeichnungen (## , - , [TIPP] usw.) bei. Streiche Wiederholungen und Füllsätze zuerst.\n\nSEITE:\n${c.t.seiten[kap.sp]}\n\nAntwort NUR als JSON: {"text":"gekürzte Seite"}`);
+if(r&&r.text){c.t.seiten[kap.sp]=String(r.text);saveText(c);agentOut='Gekürzt. Prüfe die Vorschau.'}}catch(err){agentOut='Kürzen hat nicht geklappt.'}
+busy=false;rerender()}
+
 let dict=null,dTarget=null,dState='idle';
 const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 function addMics(){if(!dict)return;document.querySelectorAll('main input:not([type]),main textarea').forEach(el=>{if(!el.id||el.parentElement.classList.contains('micw'))return;const w=document.createElement('span');w.className='micw';w.style.display='block';w.style.flex='1';el.replaceWith(w);w.appendChild(el);const b=document.createElement('button');b.type='button';b.className='mic'+(dTarget===el.id&&dState!=='idle'?' on':'');b.dataset.mic=el.id;b.setAttribute('aria-label','Diktieren');b.innerHTML=MIC;w.appendChild(b)})}
@@ -385,14 +751,15 @@ const AG=[
 ['Art Director','Prüft die Gestaltungsvorlage auf Lesbarkeit, Einheitlichkeit und Druck.','gest'],
 ['Programmleitung','Schärft die Kernidee und prüft Module und Persona.','prog'],
 ['Programmleitung','Schlägt eine Produktfamilie mit Produkttreppe vor.','fam'],
-['Kapitel-Architekt','Schreibt ein Seiten-Exposé für das gewählte Kapitel: was auf jede der 8 Seiten kommt.','kap']];
+['Kapitel-Architekt','Schreibt ein Seiten-Exposé für das gewählte Kapitel: was auf jede der 8 Seiten kommt.','kap'],
+['Texter','Schreibt aus Seitenplan, Exposé und Wissensbasis den Text für alle 8 Seiten, in der Länge, die auf die Seiten passt.','text']];
 let agentOut='',sugg=[],mentorOut='';
 function savedExpose(){if(S.step!==5)return '';const p=P(),x=p&&p.produkte.find(b=>b.id===kap.pid);if(!x||!x.exposes)return '';const m=modOf(p,x),nr=m?m.unterthemen[kap.k].nr:String(kap.k+1);return x.exposes[nr]||''}
-function pult(){setTimeout(addMics,0);const a=AG[S.step];$('pult').innerHTML=(S.step===2?pagePreview():'')+`<h3>${a[0]}</h3><p class="muted">${a[1]}</p><div class="bar"><button class="btn coral" data-act="agent" ${busy?'disabled':''}>${busy?'Arbeitet …':'Agent fragen'}</button></div>
+function pult(){setTimeout(addMics,0);const a=AG[S.step];$('pult').innerHTML=(S.step===2?pagePreview():S.step===6?satzPult():'')+`<h3>${a[0]}</h3><p class="muted">${a[1]}</p><div class="bar"><button class="btn coral" data-act="agent" ${busy?'disabled':''}>${busy?'Arbeitet …':'Agent fragen'}</button></div>
 <div class="out" id="aout">${esc(agentOut||savedExpose())}</div>${sugg.length?`<div>${sugg.map((s,i)=>`<div class="sugg"><b>${esc(s.titel)}</b><span class="muted">${esc(TYPEN[s.typ]?.[0]||s.typ)} · ${esc(s.format||'')} · ${s.preis?esc(s.preis)+' €':'kostenlos'}${s.modul?' · '+esc(s.modul):''}</span><p style="font-size:14px;margin:4px 0 0">${esc(s.begruendung)}</p></div>`).join('')}<div class="bar"><button class="btn" data-act="takeSugg">Alle übernehmen</button><button class="btn sec" data-act="dropSugg">Verwerfen</button></div></div>`:''}
 <h3 style="margin-top:20px">Mentor</h3><p class="muted">Frag, warum etwas wichtig ist oder wie Profis es machen.</p><div class="bar" style="flex-wrap:nowrap"><input id="mq" placeholder="Deine Frage …"><button class="btn sec" data-act="mentor" ${busy?'disabled':''}>Fragen</button></div><div class="out" id="mout">${esc(mentorOut)}</div>`}
 
-function render(){notice();steps();document.querySelector('.grid').classList.toggle('gest',S.step===2);$('form').innerHTML=[viewMandant,viewBrand,viewGestaltung,viewProjekt,viewProdukte,viewKapitel][S.step]()+`<div class="nav">${S.step?`<button class="btn sec" data-step="${S.step-1}">← Zurück</button>`:'<span></span>'}${S.step<5?`<button class="btn" data-step="${S.step+1}">Weiter →</button>`:''}</div>`;pult();addMics();requestAnimationFrame(checkOver)}
+function render(){notice();steps();document.querySelector('.grid').classList.toggle('gest',S.step===2);$('form').innerHTML=[viewMandant,viewBrand,viewGestaltung,viewProjekt,viewProdukte,viewKapitel,viewSatz][S.step]()+`<div class="nav">${S.step?`<button class="btn sec" data-step="${S.step-1}">← Zurück</button>`:'<span></span>'}${S.step<6?`<button class="btn" data-step="${S.step+1}">Weiter →</button>`:''}</div>`;pult();addMics();requestAnimationFrame(checkOver);if(S.step===6)requestAnimationFrame(satzCheck)}
 
 function setPath(path,v){const [o,k]=path.split('.');if(o==='p'){P()[k]=v}else S[o][k]=v}
 $('form').addEventListener('input',e=>{const t=e.target,p=P();
@@ -401,7 +768,9 @@ else if(t.dataset.z){const z=S.mandant.ziele;t.checked?z.push(t.dataset.z):z.spl
 else if(t.dataset.c){S.brand.farben[+t.dataset.c][t.dataset.k]=t.value}
 else if(t.dataset.m){p.module[+t.dataset.m]=t.value}
 else if(t.dataset.wsel){p.wissen=t.value;if(W[t.value]&&!p.module.some(Boolean))p.module=W[t.value].module.map(m=>m.name);persist();return rerender()}
-else if(t.dataset.kbuch){kap.pid=t.value;kap.k=0;agentOut='';return rerender()}
+else if(t.dataset.kbuch){kap.pid=t.value;kap.k=0;kap.sp=0;agentOut='';return rerender()}
+else if(t.dataset.st){const c=curText();if(c){c.t.seiten[kap.sp]=t.value;saveText(c)}clearTimeout(prevT);prevT=setTimeout(()=>{pult();requestAnimationFrame(satzCheck)},250);return}
+else if(t.dataset.ss){const c=curText();if(c){c.x.startSeite=Math.max(1,parseInt(t.value,10)||1)}persist();clearTimeout(prevT);prevT=setTimeout(()=>{pult();requestAnimationFrame(satzCheck)},250);return}
 else if(t.dataset.bx){const L=S.layout.boxen,k=t.dataset.bx;t.checked?L.includes(k)||L.push(k):L.splice(L.indexOf(k),1);S.layoutOk=true;persist();return rerender()}
 else if(t.dataset.sk){skIn[t.dataset.sk]=t.value;return}
 else if(t.dataset.pr){const x=p.produkte[+t.dataset.pr];x[t.dataset.k]=t.value;if(t.dataset.k==='typ'){x.format=TYPEN[t.value][1][0];x.preis=TYPEN[t.value][2];rerender()}}
@@ -418,7 +787,12 @@ if(d.kv){const x=p.produkte.find(b=>b.id===kap.pid),v=KB.seitenplaene.find(q=>q.
 else if(d.kph!==undefined){kap.ph=d.kph;return rerender()}
 else if(d.kadd){const x=p.produkte.find(b=>b.id===kap.pid),pg=x.plan.seiten[kap.page];if(!pg.includes(+d.kadd))pg.push(+d.kadd);x.plan.vorlage='eigen'}
 else if(d.krm){const [i,n]=d.krm.split(':').map(Number),x=p.produkte.find(b=>b.id===kap.pid),pg=x.plan.seiten[i];pg.splice(pg.indexOf(n),1);x.plan.vorlage='eigen'}
-else if(d.kk!==undefined){kap.k=+d.kk;agentOut='';return rerender()}
+else if(d.kk!==undefined){kap.k=+d.kk;kap.sp=0;agentOut='';return rerender()}
+else if(d.sp!==undefined){kap.sp=+d.sp;return rerender()}
+else if(d.act==='bsp'){const c=curText();if(c){const B=JSON.parse($('bsp').textContent);c.t.seiten=B.seiten.slice();saveText(c);agentOut='Beispieltext geladen. Er zeigt alle Elemente des Setzers und ist ein Entwurf, kein lektorierter Text.'}return rerender()}
+else if(d.act==='beschnitt'){satzOpt.beschnitt=!satzOpt.beschnitt;return pult(),requestAnimationFrame(satzCheck)}
+else if(d.act==='kuerzen'){return runKuerzen()}
+else if(d.act==='druck'){const c=curText();if(c){c.x.druckauftrag={kapitel:c.nr,am:new Date().toISOString()};druckMsg='Druckauftrag für Kapitel '+c.nr+' gespeichert. Sag Claude im Chat: „Setz Kapitel '+c.nr+' als PDF.“ Der Setzer erzeugt dann die Druckdatei.'}persist();return rerender()}
 else if(d.lg){S.layout[d.lg]=d.lo;if(d.lg.startsWith('pi'))S.layout.boxstil='postit';S.layoutOk=true}
 else if(d.skf){skIn.form=d.skf;return rerender()}
 else if(d.cdel){S.brand.farben.splice(+d.cdel,1)}
@@ -448,6 +822,7 @@ const RULES='Du arbeitest als Agent in der „Buchfabrik“, einer Software, die
 async function runAgent(){if(!sample){agentOut='Die Agenten sind in dieser Ansicht nicht verfügbar.';return pult()}
 busy=true;agentOut='Denkt nach …';sugg=[];pult();const out=()=>$('aout');
 try{
+if(S.step===6){busy=false;return runTexter()}
 if(S.step===5){const p=P(),x=p&&p.produkte.find(b=>b.id===kap.pid);if(!x||!x.plan){agentOut='Bitte zuerst ein Buch wählen.';busy=false;return pult()}
 const m=modOf(p,x),u=m?m.unterthemen[kap.k]:{nr:String(kap.k+1),titel:'Kapitel '+(kap.k+1)};
 const plan=x.plan.seiten.map((pg,i)=>`Seite ${i+1}: `+pg.map(n=>{const b=BK(n);return b.name+' ('+b.aufgabe+')'}).join(' + ')).join('\n');

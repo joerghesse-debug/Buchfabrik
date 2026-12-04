@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Bettet den gemeinsamen Setzer (satz/satz.js) und das Beispielkapitel ins Studio ein.
+Nach jeder Änderung an satz/satz.js oder beispiele/kapitel-1-1.json ausführen:
+    python3 tools/einbetten.py
+"""
+import json, re, pathlib
+R = pathlib.Path(__file__).resolve().parent.parent
+studio = R / 'app/studio.html'
+s = studio.read_text()
+satz = (R / 'satz/satz.js').read_text().replace('</script', '<\\/script')
+bsp = json.dumps(json.loads((R / 'beispiele/kapitel-1-1.json').read_text()), ensure_ascii=False).replace('<', '\\u003c')
+def put(tag, body):
+    global s
+    pat = re.compile(r'(<script[^>]*id="%s"[^>]*>).*?(</script>)' % tag, re.S)
+    assert pat.search(s), tag
+    s = pat.sub(lambda m: m.group(1) + body + m.group(2), s, count=1)
+put('satzjs', '\n' + satz + '\n')
+put('bsp', bsp)
+studio.write_text(s)
+print('eingebettet:', len(satz), 'Zeichen Setzer,', len(bsp), 'Zeichen Beispiel')

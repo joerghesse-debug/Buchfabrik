@@ -1,0 +1,95 @@
+{
+  "aktiv": "4g71rzz",
+  "brand": {
+    "farben": [
+      {
+        "hex": "#0D1B2A",
+        "name": "Dunkelblau",
+        "rolle": "Text und Orientierung"
+      },
+      {
+        "hex": "#C89A27",
+        "name": "Gold",
+        "rolle": "Akzent, Linien"
+      },
+      {
+        "hex": "#FF6B4A",
+        "name": "Koralle",
+        "rolle": "Struktur, Zwischenüberschriften"
+      },
+      {
+        "hex": "#E6EEF6",
+        "name": "Hellblau",
+        "rolle": "Flächen"
+      },
+      {
+        "hex": "#F7F4EE",
+        "name": "Elfenbein",
+        "rolle": "Tippfelder"
+      }
+    ],
+    "regeln": "Weißer Hintergrund auf Innenseiten\nPorträts immer vom Originalfoto aus\nText nicht verkleinern, lieber kürzen oder Folgeseite\nQR-Codes nur mit echtem Ziel\nLogo Variante 2 links, Kontakt mittig, 8×8-Logo rechts im Fuß",
+    "schrift1": "Manrope",
+    "schrift2": "Source Sans 3",
+    "signatur": "Jörgs Lotsentipp"
+  },
+  "layout": {
+    "aufzaehlung": "seil",
+    "bildposition": "links",
+    "bildrand": "weich",
+    "bildunterschrift": "unten",
+    "boxen": [
+      "tipp",
+      "ki"
+    ],
+    "boxstil": "flaeche",
+    "flipchart": "rand",
+    "format": "a4",
+    "fuss": "dreifeld",
+    "kopf": "standard",
+    "nummerierung": "mehrstufig",
+    "pibefestigung": "nadel",
+    "pifarbe": "gelb",
+    "pilook": "wellig",
+    "skizze": "marker",
+    "spalten": "eins",
+    "tabelle": "kopf",
+    "ueberschrift": "koralle"
+  },
+  "mandant": {
+    "angebot": "Vertriebstraining, Strategiecoaching, 8×8-ResonanzSystem",
+    "claim": "Experte für volle Auftragsbücher mit Wunschkunden",
+    "name": "Jörg Hesse",
+    "website": "www.joerghesse.de",
+    "wer": "Vertriebstrainer, Strategiecoach und Lotse.",
+    "ziele": [
+      "Sichtbarkeit & Expertenstatus",
+      "Neue Kunden gewinnen",
+      "Zusatzumsatz mit Produkten"
+    ],
+    "zielgruppen": ""
+  },
+  "projekte": [
+    {
+      "disg": "keine",
+      "id": "4g71rzz",
+      "idee": "Volle Auftragsbücher mit Wunschkunden durch NachfrageSog.",
+      "leser": "",
+      "module": [
+        "Anker",
+        "Kompass",
+        "Sextant",
+        "Segel",
+        "Fernrohr",
+        "Schatzplan",
+        "Leuchtturm",
+        "Hafen"
+      ],
+      "name": "8×8-ResonanzSystem",
+      "produkte": [],
+      "sketche": [],
+      "wissen": "resonanz"
+    }
+  ],
+  "step": 1
+}

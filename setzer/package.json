@@ -1,0 +1,12 @@
+{
+  "name": "buchfabrik-setzer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Setzt Kapitel der Buchfabrik als druckfertige PDF (Endformat + 3 mm Beschnitt, Schriften eingebettet).",
+  "main": "setzen.js",
+  "dependencies": {
+    "@fontsource/caveat": "^5.0.0",
+    "@fontsource/manrope": "^5.0.0",
+    "@fontsource/source-sans-3": "^5.0.0"
+  }
+}
