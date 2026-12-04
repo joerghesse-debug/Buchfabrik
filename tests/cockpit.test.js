@@ -38,7 +38,7 @@ for(const t of ['flyer','poster','folien','tages','webinar','seminar']){await p.
 // book stations
 await p.click('.steps [data-step="5"]');const bid=await p.$eval('[data-popen]',e=>e.dataset.popen);await p.click(`[data-popen="${bid}"]`);await p.waitForTimeout(80);
 const rail=await p.$$eval('.rail button',e=>e.map(x=>x.textContent));
-await p.click('[data-ckai=markt]');await p.waitForTimeout(100);res.marktQ=await p.evaluate(()=>__q[__q.length-1].includes('DU BIST: Wettbewerbsanalyst')||__q[__q.length-1].slice(0,0)+'?'+/DU BIST: ([^\n]*)/.exec(__q[__q.length-1])?.[1]);
+await p.click('[data-cks=markt]');await p.click('[data-ckai=markt]');await p.waitForTimeout(100);res.marktQ=await p.evaluate(()=>__q[__q.length-1].includes('DU BIST: Wettbewerbsanalyst')||__q[__q.length-1].slice(0,0)+'?'+/DU BIST: ([^\n]*)/.exec(__q[__q.length-1])?.[1]);
 await p.click('[data-ckweb]');await p.waitForTimeout(700);
 await p.click('[data-cks=inhalt]');res.bookInhalt=await p.$eval('.kpi',e=>e.innerText);
 await p.click('[data-cks=lektorat]');res.lek=await p.$eval('.gate',e=>e.textContent).catch(()=>'nogate');

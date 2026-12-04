@@ -8,3 +8,8 @@ Die Tests öffnen das Studio in Chromium und bilden `window.claude` nach (Speich
     node ../tests/agententeam.test.js
 
 Erwartung: Am Ende steht `errors []` (bzw. `errs: []`).
+
+`manuskript.test.js` braucht die Lese-Bibliotheken lokal (statt cdnjs):
+
+    npm i --prefix /tmp/libs mammoth@1.6.0 pdfjs-dist@3.11.174
+    LIBS=/tmp/libs/node_modules node manuskript.test.js

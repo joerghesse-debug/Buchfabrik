@@ -37,3 +37,9 @@ Befunde, Anforderungen und nächste Schritte je Dimension stehen in `config/mast
 | Runde | Datum | Schnitt | Änderung |
 |---|---|---|---|
 | 1 | 04.12.2026 | 5,4 | Produkt-Cockpit, 19 Produktarten, Duplikat-Bereinigung, Master-Check eingeführt |
+
+## Runde 2 (04.12.2026): Schnitt 5,4, unverändert
+
+Neu ist die Station **Vorlage** im Cockpit. Sie übernimmt vorhandene Manuskripte (.docx, .pdf, .txt, .md oder eingefügten Text), gliedert sie in Abschnitte, ordnet sie Kapiteln zu (KI-Vorschlag oder von Hand) und liefert eine Manuskript-Analyse mit Stärken, KI-Spuren, Belegbedarf, Lücken und Arbeitsplan. Kapitel-Architekt und Texter arbeiten dann auf dem zugeordneten Text auf.
+
+Die Noten bleiben gleich: Die Funktion ist nur mit nachgebildeter KI getestet. Ob Word- und PDF-Lesen in der iPhone-App lädt, ist offen.
