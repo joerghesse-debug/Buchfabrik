@@ -101,3 +101,25 @@ Die Titel- und Markenrecherche liefert eine Ersteinschätzung (Buchhandel, Amazo
 4. **MVP 3 – Markt & Vermarktung:** Wettbewerbs- und Titelrecherche, Vermarktungsplan, Verkaufstexte
 5. **MVP 4 – Weitere Produkttypen:** Kartenspiel, Kalender, Promptbook, danach Planspiel, Musik, Kurs
 6. **Produkt:** Mandantenverwaltung, Tarife, Lernpfad für Autoren
+
+## Arbeitsprinzip: Idee → KI-Entwurf → Ändern → Freigeben (ab v0.3)
+
+Auf jeder Ebene gleich, damit der Autor die Kontrolle behält:
+
+1. **Idee/Briefing** in eigenen Worten (gern diktiert)
+2. **KI-Entwurf** daraus
+3. **Ändern** von Hand oder **Rückmeldung** („was soll anders werden / was fehlt“) → Überarbeitung, Handänderungen bleiben erhalten
+4. **Freigeben** – erst freigegebene Stufen dienen der nächsten als Grundlage; spätere Änderung setzt den Status zurück auf „Entwurf“
+
+Ebenen im Studio (Schritt „Konzept“ und folgende):
+
+| Ebene | Briefing | KI-Entwurf | Wirkung der Freigabe |
+|---|---|---|---|
+| Projektidee | freie Beschreibung | Projektkonzept, Kernidee, Persona | Grundlage aller Agenten |
+| Module | Wünsche, Anzahl, Vorlage (Wissensbasis oder frei) | Modulliste mit Leitfragen | wird Modulliste des Projekts |
+| Material | Schwerpunkte, Gewichtung (Studien, Experten, Praxis …), gezielte Personen | Materialsammlung mit Belegstatus | fließt in Modulkonzepte, Exposés, Texte |
+| Modul-Konzept | Schwerpunkte, persönliche Sicht | Kernbotschaft, Leitsatz, Beschreibung, 8 Kapitel | ersetzt Kapitelstruktur der Wissensbasis |
+| Kapitel | Zweck des Kapitels | Seiten-Exposé | Bauplan für den Texter |
+
+**Belegstatus im Material:** KI-Wissen gut bekannt (Quelle prüfen) · KI-Wissen unsicher · Rechercheauftrag · belegt (Web-Recherche) · eigenes Material.
+Die KI im Studio kann nicht im Internet suchen. Web-Recherche mit echten Quellen wird angefordert und (vorerst) von Claude in einer Sitzung erledigt, Ergebnisse landen mit Links in der Materialsammlung (Dokument `material-<projekt>`).
