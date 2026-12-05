@@ -43,7 +43,7 @@ const id=user?await user.id():null;
 if(db&&id){col=db.collection('data/users/'+id);const snap=await col.doc('stand').get();clearTimeout(timer);
 const d=snap&&snap.exists?JSON.parse(JSON.stringify(snap.data())):null;
 const wids=[...new Set(['resonanz'].concat(((d&&d.projekte)||[]).map(p=>p.wissen).filter(Boolean)))];
-await Promise.all([col.doc('agenten').get().then(a=>{if(a&&a.exists)AT=JSON.parse(JSON.stringify(a.data()))}).catch(()=>{}),...wids.map(w=>col.doc('wissen-'+w).get().then(x=>{if(x&&x.exists)W[w]=JSON.parse(JSON.stringify(x.data()))}).catch(()=>{})),d?loadSide(d):null]);if(d&&d.mandant){S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};S.projekte.forEach(p=>p.sketche=p.sketche||[]);}setSave(d&&d.mandant?'Gespeichert ✓':'Bereit');render()}
+await Promise.all([col.doc('agenten').get().then(a=>{if(a&&a.exists)AT=JSON.parse(JSON.stringify(a.data()))}).catch(()=>{}),...wids.map(w=>col.doc('wissen-'+w).get().then(x=>{if(x&&x.exists)W[w]=JSON.parse(JSON.stringify(x.data()))}).catch(()=>{})),d?loadSide(d):null]);if(d&&d.mandant){S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};S.projekte.forEach(p=>p.sketche=p.sketche||[]);}applyTypen();setSave(d&&d.mandant?'Gespeichert ✓':'Bereit');render()}
 else{clearTimeout(timer);setSave('Nicht angemeldet: Eingaben werden nicht gespeichert.')}}
 catch(e){clearTimeout(timer);setSave('Speicher nicht verfügbar.')}})();
 }

@@ -1,5 +1,5 @@
 function viewKapitel(){const p=P();if(!p)return `<h2>Kapitelwerkstatt</h2><p class="lead">Lege zuerst ein Projekt an.</p>`;
-const books=p.produkte.filter(x=>['impuls','sach','fach','mehr','roman','work'].includes(x.typ));
+const books=p.produkte.filter(x=>KAPBOOKS.includes(x.typ));
 if(!books.length)return `<h2>Kapitelwerkstatt</h2><p class="lead">Lege zuerst in der Produktfamilie ein Buch an, z. B. ein Impulsbuch.</p><button class="btn" data-step="5">Zur Produktfamilie</button>`;
 let x=books.find(b=>b.id===kap.pid)||books[0];kap.pid=x.id;
 if(!x.plan){const v=KB.seitenplaene[0];x.plan={vorlage:v.id,seiten:JSON.parse(JSON.stringify(v.seiten))}}

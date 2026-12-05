@@ -25,6 +25,7 @@ if(t.dataset.msfile)return;
 if(t.dataset.ckfb!==undefined){ckFb[t.dataset.ckfb]=t.value;return}
 if(t.dataset.ckp){ck.pid=t.value;ck.msg='';return rerender()}
 if(t.dataset.ckk){ck.kap=t.value;return}
+if(t.dataset.pt&&ptE){const k=t.dataset.pt;if(k==='cover')ptE.cover=t.checked;else if(k==='formate')ptE.formate=t.value.split(',').map(v=>v.trim()).filter(Boolean);else ptE[k]=t.value;if(k==='art')rerender();return}
 
 if(t.dataset.kapz){const x=p.produkte.find(b=>b.id===kap.pid);x.kapbrief=x.kapbrief||{};x.kapbrief[t.dataset.kapz]=t.value;persist();return}
 if(t.dataset.kapex){const x=p.produkte.find(b=>b.id===kap.pid);x.exposes[t.dataset.kapex]=t.value;if(x.exfrei&&x.exfrei[t.dataset.kapex]){delete x.exfrei[t.dataset.kapex];const c=$('exchip');if(c){c.className='kzs entwurf';c.textContent='Geändert, bitte erneut freigeben'}}persist();return}
@@ -72,6 +73,12 @@ if(d.idrdel){const dd=IDD(p);if(dd){dd.recherche=dd.recherche.filter(x=>x.id!==d
 if(d.idpok){const dd=IDD(p);if(dd&&dd.papier.entwurf){dd.papier.status='frei';dd.papier.frei=new Date().toISOString();saveIDD(p);idw.msg='Ideenpapier freigegeben. Weiter zum Konzept.'}return rerender()}
 if(d.kzpap){const dd=IDX[p.id],st=KZ(p).idee;if(dd&&dd.papier.entwurf){st.briefing=dd.papier.entwurf;persist();kz.msg='Ideenpapier übernommen. Jetzt „KI-Entwurf erstellen“, um daraus das Projektkonzept zu machen.'}return rerender()}
 if(d.mc!==undefined){mcOpen=d.mc==='1';bkOpen=false;teamOpen=false;render();scrollTo(0,0);return}
+if(d.ptnew){ptE=ptNeu();ptMsg='';return rerender()}
+if(d.ptedit){const t=(S.typen||[]).find(x=>x.id===d.ptedit);if(t){ptE=JSON.parse(JSON.stringify(t));ptMsg=''}return rerender()}
+if(d.ptcancel){ptE=null;ptMsg='';return rerender()}
+if(d.ptsave){ptSave();return rerender()}
+if(d.ptki){return ptKI()}
+if(d.ptdel){const t=(S.typen||[]).find(x=>x.id===d.ptdel);if(!t)return;const n=ptUsed(t.id);if(n){ptArm='';ptMsg='„'+t.name+'“ wird noch von '+n+' Produkt'+(n>1?'en':'')+' genutzt. Ändere dort zuerst den Typ oder lösche die Produkte.';return rerender()}if(ptArm!==t.id){ptArm=t.id;ptMsg='';return rerender()}ptArm='';S.typen=S.typen.filter(x=>x.id!==t.id);applyTypen();if(ptE&&ptE.id===t.id)ptE=null;ptMsg='„'+t.name+'“ gelöscht.';persist();return rerender()}
 if(d.padd){const x=newProd(d.padd,'',TYPEN[d.padd][0]);p.produkte.push(x);prodPick=false;prodMsg='„'+TYPEN[d.padd][0]+'“ angelegt. Titel ändern oder gleich mit Öffnen ins Cockpit.';persist();return rerender()}
 if(d.popen){ck.pid=d.popen;ck.st='vorlage';ck.msg='';teamOpen=false;mcOpen=false;S.step=6;agentOut='';render();scrollTo(0,0);persist();return}
 if(d.msadd){const x=ckProd(),t=msUI.paste.trim();if(x&&t){msUI.paste='';await msAdd(x,t,'Eingefügter Text '+new Date().toLocaleDateString('de-DE'))}else{ck.msg='Füge zuerst Text ein.';rerender()}return}

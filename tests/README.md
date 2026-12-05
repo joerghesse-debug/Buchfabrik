@@ -6,6 +6,7 @@ Die Tests öffnen das Studio in Chromium und bilden `window.claude` nach (Speich
     node ../tests/cockpit.test.js
     node ../tests/bereinigen.test.js
     node ../tests/agententeam.test.js
+    node ../tests/produktarten.test.js   # eigene Produktarten anlegen, nutzen, nach Neustart wiederfinden, löschen
 
 Erwartung: Am Ende steht `errors []` (bzw. `errs: []`).
 

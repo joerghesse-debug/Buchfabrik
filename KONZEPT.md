@@ -72,6 +72,10 @@ Hinterlegt in `config/produkttypen.json` und `config/formate.json`. Jeder Produk
 | Musik-Album | 12 Titel | CD, digital |
 | Online-Kurs | 8 Module | digital |
 
+### Eigene Produktarten (Produktbibliothek)
+
+Im Studio unter **3 Produkte → Produktbibliothek erweitern** legt der Autor beliebig viele eigene Produktarten an: Name, Beschreibung, Gruppe, Formate, Richtpreis, Erstellungsart (Dokument, Serie, Flyer, Poster, Folien oder Buch mit Kapiteln), zuständiger Agent, Aufbau-Vorgabe, Briefing-Fragen, Cover ja/nein. Die Programmleitung füllt auf Wunsch alles aus Name und einem Satz aus. Gespeichert wird in `stand.typen`, beim Start mischt `applyTypen()` die Arten in TYPEN, GRUPPEN, WT, BUCH, COVER und KAPBOOKS. Danach stehen sie in allen Projekten zur Auswahl, im Vorschlag der Programmleitung und im Cockpit. Eine Art, die noch von Produkten genutzt wird, lässt sich nicht löschen.
+
 Warum 64 Seiten so gut passen: Im Offsetdruck werden Bücher meist in Bogen zu 16 Seiten gedruckt. 64 Seiten sind genau 4 Bogen. Die Seitenzahl sollte immer durch 4 teilbar sein, besser durch 8 oder 16. Die genauen Vorgaben kommen aus dem Druckerei-Profil.
 
 ## Die sechs Blattarten (Workbook-Standard)
