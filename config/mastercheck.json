@@ -1,8 +1,8 @@
 {
   "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
-  "stand": "04.12.2026",
-  "runde": 4,
-  "urteil": "Die Fabrik deckt jetzt den ganzen Weg ab, von der Idee bis zur Vermarktung, und kann 19 Produktarten anlegen. Ein Produkt, das man verkaufen kann, ist trotzdem noch nicht entstanden. Echte KI-Ergebnisse in deinem Konto sind bisher nicht geprüft, das Stilprofil ist leer, und für Umschlag-PDF und Upload fehlt noch die Technik. Die Gesamtnote ist ehrlich gelb mit roten Stellen.",
+  "stand": "05.12.2026",
+  "runde": 5,
+  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
   "dimensionen": [
     {
       "id": "technik",
@@ -10,6 +10,7 @@
       "note": 7,
       "kurz": "Stabil und sparsamer beim Laden. Große Inhalte liegen in eigenen Dokumenten. Es gibt sechs Testskripte, sie laufen aber nicht automatisch.",
       "befunde": [
+        "Neu: Der Quelltext ist in 15 Bausteine aufgeteilt (app/src). tools/einbetten.py baut daraus die Studio-Datei, tools/pruefen.sh baut und führt alle 7 Tests aus.",
         "Behoben: Der Stand lag in einem einzigen Dokument (Grenze 256 KB). Mit 15 bis 20 Büchern samt Exposés wäre das Speichern dauerhaft gescheitert. Exposés, Kapitelziele, Konzept und Sketche liegen jetzt in eigenen Dokumenten; alte Daten werden beim ersten Speichern automatisch umgezogen.",
         "Behoben: Beim Start wurden alle Dokumente geladen, also auch alle Kapiteltexte und Manuskripte. Jetzt lädt das Studio nur, was es braucht, parallel. Je mehr Inhalte du hast, desto größer der Unterschied.",
         "Behoben: Gelöschte Produkte ließen Texte, Cockpit-Entwürfe und Manuskripte als Datenmüll zurück. Jetzt wird alles mitgelöscht. Produkte mit Inhalt fragen vorher nach.",
@@ -23,9 +24,7 @@
       "gelb": "Keine Fehler in der Konsole, Speichern bestätigt, alle Schritte auf dem iPhone bedienbar.",
       "gruen": "Testpaket im Repository, das vor jeder Veröffentlichung läuft; Ende-zu-Ende-Test im echten Konto; Export aller Daten als Sicherung; PDF-Erzeugung ohne Umweg über den Chat.",
       "naechste": [
-        "Tests automatisch vor jeder Veröffentlichung laufen lassen.",
-        "Sicherung: alle Daten eines Mandanten als Datei exportieren.",
-        "Studio-Datei in Module aufteilen, sobald die Struktur steht."
+        "pruefen.sh fest vor jeder Veröffentlichung ausführen (macht Claude), später als GitHub-Action."
       ]
     },
     {
@@ -73,27 +72,30 @@
       "note": 7,
       "kurz": "Alle 15 Phasen haben jetzt eine Arbeitsfläche. Umschlag-PDF und Upload fehlen.",
       "befunde": [
+        "Neu: Der Ablauf beginnt mit der Ideenwerkstatt. Kern und Zielgruppe, Vorher–Nachher, Sammeln, Recherche und Ideenpapier kommen vor jeder Produktentscheidung. Einrichtung (Mandant, Marke, Gestaltung) ist davon getrennt.",
         "Neu: Station Vorlage. Vorhandene Manuskripte (Word, PDF, Text, eingefügt) werden gegliedert, Kapiteln zugeordnet und von Kapitel-Architekt und Texter als Grundlage genutzt.",
         "Neu im Cockpit: Markt & Titel, Lektorat, Cover & Umschlag, Veröffentlichung, Vermarktung, für jede Produktart.",
         "Bücher: Konzept, Kapitelwerkstatt, Texter, Satz und Innenteil-PDF sind durchgängig.",
         "Es fehlt die druckfertige Umschlag-PDF mit Rückenbreite. Die Vorschau ist schematisch.",
         "ISBN-Kauf, VLB-Meldung und Upload zu KDP oder BoD macht weiterhin der Mensch. Das Studio liefert Daten und Checkliste.",
-        "Eine Kalkulation je Produkt (Druckkosten, Marge, Honorar) fehlt."
+        "Eine Kalkulation je Produkt (Druckkosten, Marge, Honorar) fehlt.",
+        "Neu: Übersicht über alle Produkte und Stationen mit „Als Nächstes“, direkt anspringbar."
       ],
       "gelb": "Jede Phase hat eine Arbeitsfläche mit Freigabe.",
       "gruen": "Ein Buch läuft komplett durch bis zu Innenteil- und Umschlag-PDF; Kalkulation je Produkt; Freigabe-Übersicht über alle Produkte.",
       "naechste": [
         "Umschlag-PDF im Setzer (Rückenbreite aus Seitenzahl und Papier).",
-        "Kalkulation in der Station Veröffentlichung.",
-        "Übersicht: welche Produkte stehen auf welcher Station."
+        "Kalkulation in der Station Veröffentlichung."
       ]
     },
     {
       "id": "bedienung",
       "name": "Bedienbarkeit (iPhone)",
-      "note": 5,
-      "kurz": "Du hast vorhin nicht arbeiten können. Das ist jetzt behoben, aber noch nicht von dir bestätigt.",
+      "note": 6,
+      "kurz": "Klarer Ablauf: erst Idee, dann Produkt. Reifegrad und Übersicht zeigen, was fehlt. Von dir noch nicht auf dem iPhone erprobt.",
       "befunde": [
+        "Neu: Schritte nummeriert nach Ablauf (1 Idee bis 6 Satz), Einrichtung mit Zahnrad abgesetzt. Reifegrad-Anzeige in der Ideenwerkstatt.",
+        "Neu: Kapiteltexte haben Fassungen. Vor jedem Neuschreiben, Kürzen und Wiederherstellen wird automatisch gesichert.",
         "Bisher: 'Je Modul' legte bei jedem Tipp alles neu an. Dadurch gibt es in deinem Konto rund 96 doppelte Produkte. Jetzt wird nur noch Fehlendes angelegt, und ein Knopf entfernt Doppelte.",
         "Bisher gab es für die meisten Produktarten keinen Ort zum Arbeiten. Jetzt hat jedes Produkt den Knopf Öffnen und kommt damit ins Cockpit.",
         "Neun Schritte passen auf dem iPhone nicht nebeneinander; die Leiste muss seitlich gewischt werden.",
@@ -102,8 +104,7 @@
       "gelb": "Du kannst jedes Produkt auf dem iPhone anlegen, öffnen und eine Station bis zur Freigabe bearbeiten.",
       "gruen": "Eine Person ohne Einweisung schafft ein Produkt von Anlegen bis Freigabe ohne Hilfe; nichts doppelt; jeder Knopf erklärt, was er tut.",
       "naechste": [
-        "Du: Doppelte entfernen, ein Produkt anlegen, öffnen, eine Station freigeben, Rückmeldung geben.",
-        "Startseite 'Was ist als Nächstes dran?' über alle Produkte."
+        "Du: Doppelte entfernen, ein Produkt anlegen, öffnen, eine Station freigeben, Rückmeldung geben."
       ]
     },
     {
@@ -149,20 +150,18 @@
     {
       "id": "reife",
       "name": "Produktreife & Mandantenfähigkeit",
-      "note": 4,
-      "kurz": "Für dich als ersten Mandanten nutzbar. Für weitere Mandanten fehlt das Fundament.",
+      "note": 5,
+      "kurz": "Für dich nutzbar, mit Sicherung und sauberem Löschen. Für weitere Mandanten fehlen Rollen und gemeinsame Arbeit.",
       "befunde": [
         "Daten liegen pro angemeldetem Nutzer getrennt; mehrere Projekte sind möglich.",
         "Keine Rollen (Autor, Lektor, Grafik), keine gemeinsame Arbeit an einem Projekt, keine Freigabe durch Dritte.",
-        "Keine Datensicherung als Datei, keine Versionen von Texten.",
-        "Ein leeres zweites Projekt liegt in deinem Konto; Projekte lassen sich noch nicht löschen.",
-        "Behoben: Löschen räumt jetzt alle zugehörigen Daten mit auf."
+        "Neu: Datensicherung als Datei (herunterladen und wieder einspielen). Ideen und Projekte lassen sich mit allen Inhalten löschen."
       ],
       "gelb": "Ein zweiter Mandant kann allein starten; Daten lassen sich sichern.",
       "gruen": "Rollen und gemeinsame Projekte; Versionen und Wiederherstellen; Mandanten-Vorlagen; Datenschutz geklärt.",
       "naechste": [
-        "Projekt löschen und Datensicherung einbauen.",
-        "Versionen für Kapiteltexte."
+        "Rollen und gemeinsame Projekte für weitere Mandanten.",
+        "Datenschutz klären (wo liegen Daten, wer sieht sie)."
       ]
     }
   ],
@@ -190,6 +189,12 @@
       "datum": "05.12.2026",
       "schnitt": "5,5",
       "notiz": "Code-Durchsicht: Speichergrenze behoben (Auslagerung), schnellerer Start, Löschen mit Rückfrage und Aufräumen, Manuskript parallel laden. Technik 6 → 7."
+    },
+    {
+      "runde": 5,
+      "datum": "05.12.2026",
+      "schnitt": "5,8",
+      "notiz": "Ideenwerkstatt als erster Schritt, Fassungen, Datensicherung, Projekt löschen, Übersicht, Quelltext in Bausteine aufgeteilt. Bedienbarkeit 5 → 6, Reife 4 → 5."
     }
   ]
 }

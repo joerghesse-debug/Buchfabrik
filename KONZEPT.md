@@ -123,3 +123,24 @@ Ebenen im Studio (Schritt „Konzept“ und folgende):
 
 **Belegstatus im Material:** KI-Wissen gut bekannt (Quelle prüfen) · KI-Wissen unsicher · Rechercheauftrag · belegt (Web-Recherche) · eigenes Material.
 Die KI im Studio kann nicht im Internet suchen. Web-Recherche mit echten Quellen wird angefordert und (vorerst) von Claude in einer Sitzung erledigt, Ergebnisse landen mit Links in der Materialsammlung (Dokument `material-<projekt>`).
+
+## Ablauf im Studio (ab 05.12.2026)
+
+**Einrichtung (einmalig):** Mandant (wer bin ich, Stilprofil), Marke (Farben inkl. CMYK, Schriften), Gestaltung.
+
+**Ablauf je Idee:**
+1. **Idee (Ideenwerkstatt):** Die Idee wird entwickelt, ohne dass schon feststeht, was daraus wird.
+   - Kernidee, Zielgruppe, Persona
+   - Vorher–Nachher: Schmerzpunkte ↔ Wunschziele, Leistungsbild, Versprechen
+   - Sammeln über Tage: Gedanken, Quellen, Dokumente
+   - Rechercheaufträge: Wissenschaft, Praxis, Mitbewerber, Markt, Experten; Vorrecherche aus KI-Wissen (ungeprüft) oder Web-Recherche über Claude im Chat
+   - Ideenpapier mit Freigabe; der Reifegrad zeigt, was fehlt
+2. **Konzept:** Projektkonzept (aus dem Ideenpapier), Module, Material, Modulkonzepte.
+3. **Produkte:** Entscheidung, was entsteht; Übersicht aller Produkte und Stationen.
+4. **Cockpit:** je Produkt Vorlage, Markt & Titel, Inhalt, Lektorat, Cover, Veröffentlichung, Vermarktung.
+5. **Kapitel** und 6. **Satz & Druck** für Bücher.
+
+## Entwicklung
+
+- Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.
+- `tools/pruefen.sh` baut `app/studio.html` (über `tools/einbetten.py`) und führt alle Tests in `tests/` aus. Das läuft vor jeder Veröffentlichung.

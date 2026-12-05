@@ -38,6 +38,7 @@ Befunde, Anforderungen und nächste Schritte je Dimension stehen in `config/mast
 |---|---|---|---|
 | 1 | 04.12.2026 | 5,4 | Produkt-Cockpit, 19 Produktarten, Duplikat-Bereinigung, Master-Check eingeführt |
 | 4 | 05.12.2026 | 5,5 | Speichergrenze behoben, schnellerer Start, sauberes Löschen |
+| 5 | 05.12.2026 | 5,8 | Ideenwerkstatt zuerst, Fassungen, Sicherung, Übersicht, Quelltext aufgeteilt |
 
 ## Runde 2 (04.12.2026): Schnitt 5,4, unverändert
 
@@ -57,3 +58,11 @@ Ergebnisse der Code-Durchsicht:
 - **Löschen:** Produkte mit Inhalt fragen vorher nach. Texte, Cockpit-Entwürfe und Manuskripte werden mitgelöscht, auch beim Entfernen von Duplikaten.
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
+
+## Runde 5 (05.12.2026): Schnitt 5,8
+
+- **Ablauf neu geordnet:** Einrichtung (Mandant, Marke, Gestaltung) steht getrennt mit Zahnrad. Danach folgen 1 Idee → 2 Konzept → 3 Produkte → 4 Cockpit → 5 Kapitel → 6 Satz.
+- **Ideenwerkstatt:** Kern & Zielgruppe, Vorher–Nachher (Schmerzpunkt → Wunschziel, Leistungsbild, Versprechen), Sammeln (Gedanken, Quellen, Dokumente), Recherche (Wissenschaft, Praxis, Mitbewerber, Markt, Experten), Ideenpapier mit Freigabe und Reifegrad. Alle Agenten bekommen die Idee als Kontext.
+- **Fassungen** für Kapiteltexte, **Datensicherung** (Export/Import), **Idee/Projekt löschen**, **Übersicht** aller Produkte und Stationen.
+- **Quelltext** in 15 Bausteinen (`app/src`), dazu `tools/pruefen.sh` (bauen und 7 Tests).
+- Noten: Bedienbarkeit 5 → 6, Reife 4 → 5. Inhalt bleibt 4, bis echte Ergebnisse geprüft sind.
