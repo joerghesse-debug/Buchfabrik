@@ -1,21 +1,24 @@
 {
   "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
   "stand": "04.12.2026",
-  "runde": 3,
+  "runde": 4,
   "urteil": "Die Fabrik deckt jetzt den ganzen Weg ab, von der Idee bis zur Vermarktung, und kann 19 Produktarten anlegen. Ein Produkt, das man verkaufen kann, ist trotzdem noch nicht entstanden. Echte KI-Ergebnisse in deinem Konto sind bisher nicht geprüft, das Stilprofil ist leer, und für Umschlag-PDF und Upload fehlt noch die Technik. Die Gesamtnote ist ehrlich gelb mit roten Stellen.",
   "dimensionen": [
     {
       "id": "technik",
       "name": "Technische Qualität",
-      "note": 6,
-      "kurz": "Stabil in den Browsertests, aber eine einzige große Datei ohne Testpaket im Repository.",
+      "note": 7,
+      "kurz": "Stabil und sparsamer beim Laden. Große Inhalte liegen in eigenen Dokumenten. Es gibt sechs Testskripte, sie laufen aber nicht automatisch.",
       "befunde": [
+        "Behoben: Der Stand lag in einem einzigen Dokument (Grenze 256 KB). Mit 15 bis 20 Büchern samt Exposés wäre das Speichern dauerhaft gescheitert. Exposés, Kapitelziele, Konzept und Sketche liegen jetzt in eigenen Dokumenten; alte Daten werden beim ersten Speichern automatisch umgezogen.",
+        "Behoben: Beim Start wurden alle Dokumente geladen, also auch alle Kapiteltexte und Manuskripte. Jetzt lädt das Studio nur, was es braucht, parallel. Je mehr Inhalte du hast, desto größer der Unterschied.",
+        "Behoben: Gelöschte Produkte ließen Texte, Cockpit-Entwürfe und Manuskripte als Datenmüll zurück. Jetzt wird alles mitgelöscht. Produkte mit Inhalt fragen vorher nach.",
         "Alle Ansichten laufen ohne Fehler auf Desktop und mit 390 px Breite (Browsertests mit nachgebildeter KI).",
         "Speichern pro Nutzer funktioniert; du hast es im Konto bestätigt. Produkt-Inhalte liegen in eigenen Dokumenten (prod-…).",
         "Die Studio-Datei ist rund 245 KB groß, und alles steckt in einer Datei. Jede Änderung kann Nebenwirkungen haben.",
-        "Drei Browsertests liegen jetzt im Repository (tests/). Sie laufen aber nicht automatisch vor jeder Veröffentlichung.",
         "Die Druck-PDF entsteht nur über den Setzer im Chat, nicht per Knopf im Studio.",
-        "Word- und PDF-Lesen lädt Bibliotheken aus dem Netz (cdnjs). Getestet mit lokalen Kopien. Ob sie in der App auf dem iPhone laden, ist ungeprüft. Text einfügen geht immer."
+        "Word- und PDF-Lesen lädt Bibliotheken aus dem Netz (cdnjs). Getestet mit lokalen Kopien. Ob sie in der App auf dem iPhone laden, ist ungeprüft. Text einfügen geht immer.",
+        "Sechs Testskripte im Repository (tests/), darunter ein Speichertest mit 16 Büchern und Altdaten. Sie laufen nicht automatisch."
       ],
       "gelb": "Keine Fehler in der Konsole, Speichern bestätigt, alle Schritte auf dem iPhone bedienbar.",
       "gruen": "Testpaket im Repository, das vor jeder Veröffentlichung läuft; Ende-zu-Ende-Test im echten Konto; Export aller Daten als Sicherung; PDF-Erzeugung ohne Umweg über den Chat.",
@@ -152,7 +155,8 @@
         "Daten liegen pro angemeldetem Nutzer getrennt; mehrere Projekte sind möglich.",
         "Keine Rollen (Autor, Lektor, Grafik), keine gemeinsame Arbeit an einem Projekt, keine Freigabe durch Dritte.",
         "Keine Datensicherung als Datei, keine Versionen von Texten.",
-        "Ein leeres zweites Projekt liegt in deinem Konto; Projekte lassen sich noch nicht löschen."
+        "Ein leeres zweites Projekt liegt in deinem Konto; Projekte lassen sich noch nicht löschen.",
+        "Behoben: Löschen räumt jetzt alle zugehörigen Daten mit auf."
       ],
       "gelb": "Ein zweiter Mandant kann allein starten; Daten lassen sich sichern.",
       "gruen": "Rollen und gemeinsame Projekte; Versionen und Wiederherstellen; Mandanten-Vorlagen; Datenschutz geklärt.",
@@ -180,6 +184,12 @@
       "datum": "04.12.2026",
       "schnitt": "5,4",
       "notiz": "Druckfarben (CMYK, Sonderfarben, Druckprofil) im Brand-Kit; Setzer erzeugt CMYK-PDF. Gestaltung bleibt 6, bis echte Werte eingetragen sind und eine Druckerei das Ergebnis bestätigt hat."
+    },
+    {
+      "runde": 4,
+      "datum": "05.12.2026",
+      "schnitt": "5,5",
+      "notiz": "Code-Durchsicht: Speichergrenze behoben (Auslagerung), schnellerer Start, Löschen mit Rückfrage und Aufräumen, Manuskript parallel laden. Technik 6 → 7."
     }
   ]
 }

@@ -37,6 +37,7 @@ Befunde, Anforderungen und nächste Schritte je Dimension stehen in `config/mast
 | Runde | Datum | Schnitt | Änderung |
 |---|---|---|---|
 | 1 | 04.12.2026 | 5,4 | Produkt-Cockpit, 19 Produktarten, Duplikat-Bereinigung, Master-Check eingeführt |
+| 4 | 05.12.2026 | 5,5 | Speichergrenze behoben, schnellerer Start, sauberes Löschen |
 
 ## Runde 2 (04.12.2026): Schnitt 5,4, unverändert
 
@@ -47,3 +48,12 @@ Die Noten bleiben gleich: Die Funktion ist nur mit nachgebildeter KI getestet. O
 ## Runde 3 (04.12.2026): Schnitt 5,4, unverändert
 
 Neu sind die Druckfarben im Brand-Kit: CMYK-Werte, Sonderfarben (Pantone/HKS) und ein Druckprofil. Das Studio prüft den Farbauftrag und warnt bei Text aus vier Farben. Der Setzer erzeugt mit `--cmyk` eine CMYK-PDF mit den exakt festgelegten Werten sowie TrimBox und BleedBox. Geprüft ist das mit Ghostscript und qpdf: keine RGB-Farben mehr, Werte übernommen. Gestaltung bleibt bei 6, bis echte CMYK-Werte eingetragen sind und eine Druckerei einen Andruck bestätigt hat.
+
+## Runde 4 (05.12.2026): Schnitt 5,5 (Technik 6 → 7)
+
+Ergebnisse der Code-Durchsicht:
+- **Kritischer Fehler behoben:** Bisher lag alles in einem einzigen Dokument mit 256 KB Grenze. Bei vielen Büchern mit Exposés wäre das Speichern ganz ausgefallen. Große Teile liegen jetzt in eigenen Dokumenten: Exposés und Kapitelziele (`xp-<Produkt>`), Konzept und Sketche (`pk-<Projekt>`). Alte Daten ziehen automatisch um. Schlägt das Laden eines Teils fehl, bleibt er im Stand, damit nichts überschrieben wird.
+- **Schnellerer Start:** Das Studio lädt nicht mehr alle Dokumente, sondern nur Stand, Agenten-Training, Wissensbasen und ausgelagerte Teile, und zwar parallel.
+- **Löschen:** Produkte mit Inhalt fragen vorher nach. Texte, Cockpit-Entwürfe und Manuskripte werden mitgelöscht, auch beim Entfernen von Duplikaten.
+- **Manuskripte** laden ihre Teile parallel.
+- Neuer Test `tests/speicher.test.js`.
