@@ -1,4 +1,4 @@
-$('form').addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.bdfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';bdFiles(fs);return}if(t.id==='dprof'){rerender();return}if(t.dataset&&t.dataset.idfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';idFiles(fs);return}if(t.dataset&&t.dataset.bkfile&&t.files&&t.files[0]){const f=t.files[0];t.value='';readBackup(f);return}if(t.dataset&&t.dataset.msfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';msFiles(fs)}});
+$('form').addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.fbfile&&t.files&&t.files[0]){const f=t.files[0];t.value='';fbFile(f);return}if(t.dataset&&t.dataset.bdfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';bdFiles(fs);return}if(t.id==='dprof'){rerender();return}if(t.dataset&&t.dataset.idfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';idFiles(fs);return}if(t.dataset&&t.dataset.bkfile&&t.files&&t.files[0]){const f=t.files[0];t.value='';readBackup(f);return}if(t.dataset&&t.dataset.msfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';msFiles(fs)}});
 function setPath(path,v){const [o,k]=path.split('.');if(o==='p'){P()[k]=v}else S[o][k]=v}
 $('form').addEventListener('input',e=>{const t=e.target,p=P();
 if(t.dataset.kz){const path=t.dataset.kz,f=path.split('|').pop();setDeep(KZ(p),path,t.value);const st=stageOf(p,path);
@@ -27,6 +27,8 @@ if(t.dataset.ckp){ck.pid=t.value;ck.msg='';return rerender()}
 if(t.dataset.ckk){ck.kap=t.value;return}
 if(anInput(t))return;
 if(mwInput(t))return;
+if(pvInput(t))return;
+if(mkInput(t))return;
 if(t.dataset.bd){bdInput(t);return}
 if(t.dataset.bwahl){S.layout.bwahl=S.layout.bwahl||{};t.value?S.layout.bwahl[t.dataset.bwahl]=t.value:delete S.layout.bwahl[t.dataset.bwahl];persist();return}
 if(t.dataset.fm&&fmE){fmE[t.dataset.fm]=t.value;if(t.dataset.fm==='w'||t.dataset.fm==='h'){const e2=$('fm-pt');if(e2)e2.placeholder='automatisch: '+String(Satz.formatAus(fmE).pt).replace('.',',')+' pt'}return}
@@ -61,7 +63,7 @@ if(d.act==='bkexp'){return exportAll()}
 if(d.act==='bkimp'){return importAll()}
 if(d.act==='snap'){const c=curText();verOpen=true;if(c){await snapText(c,'von Hand gesichert');}return pult()}
 if(d.verback!==undefined){const c=curText(),v=c&&TV[c.key]&&TV[c.key].v[+d.verback];verOpen=true;if(!v)return;if(verArm!==+d.verback){verArm=+d.verback;return pult()}verArm=-1;await snapText(c,'vor dem Wiederherstellen');c.t.seiten=v.seiten.slice().concat(Array(8).fill('')).slice(0,8);saveText(c);agentOut='Fassung vom '+new Date(v.am).toLocaleString('de-DE')+' wiederhergestellt. Die vorherige Fassung ist gesichert.';return rerender()}
-if(d.ovgo){const [pid,st]=d.ovgo.split('|');ck.pid=pid;ck.st=st;ck.msg='';S.step=6;render();scrollTo(0,0);persist();return}
+if(d.ovgo){const [pid,st]=d.ovgo.split('|');ck.pid=pid;ck.msg='';if(st==='veroeff'||st==='vermarktung'){mk.tab=st;S.step=10}else{ck.st=st;S.step=6};render();scrollTo(0,0);persist();return}
 if(d.pdrop){const q=S.projekte.find(x=>x.id===d.pdrop);if(!q)return;if(projArm!==q.id){projArm=q.id;return rerender()}projArm='';S.projekte=S.projekte.filter(x=>x.id!==q.id);S.aktiv=S.projekte[0]?S.projekte[0].id:null;dropProject(q);idw.msg='„'+(q.name||'Ohne Namen')+'“ gelöscht.';persist();return rerender()}
 if(d.idt){idw.tab=d.idt;idw.msg='';return rerender()}
 if(d.idai){return runIdee(d.idai)}
@@ -82,6 +84,8 @@ if(d.mc!==undefined){mcOpen=d.mc==='1';bkOpen=false;teamOpen=false;render();scro
 {const r=anClick(d);if(r==='async')return;if(r)return rerender()}
 if(await bdClick(d))return;
 if(await mwClick(d))return;
+if(p&&pvClick(d,p))return;
+if(await mkClick(d))return;
 if(eoClick(d))return rerender();
 if(d.ckbd){const x=ckProd(),st=x&&SG(x,ck.st);if(st){st.boards=st.boards||[];const i=st.boards.indexOf(d.ckbd);i<0?st.boards.push(d.ckbd):st.boards.splice(i,1);savePD(x)}return rerender()}
 if(d.ptnew){ptE=ptNeu();ptMsg='';return rerender()}
@@ -106,7 +110,7 @@ if(d.ckdlh){return ckDownload(d.ckdlh,true)}
 if(d.ckcsv){return ckCsv()}
 if(d.ckgo){const x=ckProd();if(x)kap.pid=x.id;teamOpen=false;S.step=+d.ckgo;render();scrollTo(0,0);persist();return}
 if(d.ckweb){const x=ckProd(),dd=x&&PD(x);if(dd){dd.webanfrage={am:new Date().toISOString(),briefing:(SG(x,'markt')||{}).briefing||''};savePD(x);ck.msg='Recherche angefordert. Sag Claude im Chat: „Mach die Markt- und Titelrecherche für '+(x.titel||'mein Produkt')+'.“'}return rerender()}
-if(d.ckder){const src=ckProd();if(src){const t=d.ckder,n=newProd(t,src.modul,TYPEN[t][0]+' zu '+(src.titel||'')); n.quelle=src.id;p.produkte.push(n);ck.pid=n.id;ck.st='inhalt';ck.msg='„'+n.titel+'“ angelegt und mit „'+(src.titel||'')+'“ verknüpft. Schreib ein kurzes Briefing und lass den Entwurf erstellen.';persist()}return rerender()}
+if(d.ckder){const src=ckProd();if(src){const t=d.ckder,n=newProd(t,src.modul,TYPEN[t][0]+' zu '+(src.titel||'')); n.quelle=src.id;p.produkte.push(n);ck.pid=n.id;ck.st='inhalt';S.step=6;ck.msg='„'+n.titel+'“ angelegt und mit „'+(src.titel||'')+'“ verknüpft. Schreib ein kurzes Briefing und lass den Entwurf erstellen.';persist()}return rerender()}
 if(d.team!==undefined){mcOpen=false;bkOpen=false;teamOpen=d.team==='1';if(teamOpen)teamSel='';render();scrollTo(0,0);return}
 if(d.tsel!==undefined){teamOpen=true;teamSel=d.tsel;if(d.tsel){expSel=d.tsel;expOut=''}render();scrollTo(0,0);return}
 if(d.exp){expSel=d.exp;expOut='';return pult()}

@@ -16,7 +16,7 @@ catch(e){bk.msg=e&&e.code==='declined'?'Speichern abgebrochen.':'Sicherung fehlg
 async function readBackup(f){try{const j=JSON.parse(await f.text());if(j.app!=='buchfabrik'||!j.docs||!j.docs.stand)throw 0;bk.file=j;bk.arm=false;bk.msg='Sicherung vom '+new Date(j.am).toLocaleString('de-DE')+' mit '+Object.keys(j.docs).length+' Dokumenten gelesen. Prüfe und spiele sie ein.'}catch(e){bk.file=null;bk.msg='Diese Datei ist keine ResonanzDesigner-Sicherung.'}rerender()}
 async function importAll(){const j=bk.file;if(!j||!col)return;if(!bk.arm){bk.arm=true;return rerender()}bk.arm=false;bk.busy=true;bk.msg='Spielt ein …';rerender();let n=0,fail=0;
 for(const [k,v] of Object.entries(j.docs)){try{await col.doc(k).set(v);n++}catch(e){fail++}}
-PRD={};MS={};MAT={};TX={};TV={};IDX={};for(const k in sideSaved)delete sideSaved[k];for(const k in sideFail)delete sideFail[k];
+PRD={};MS={};MAT={};FBD={};TX={};TV={};IDX={};for(const k in sideSaved)delete sideSaved[k];for(const k in sideFail)delete sideFail[k];
 const d=JSON.parse(JSON.stringify(j.docs.stand));S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};if(j.docs.agenten)AT=JSON.parse(JSON.stringify(j.docs.agenten));
 Object.keys(j.docs).filter(k=>k.startsWith('wissen-')).forEach(k=>W[k.slice(7)]=j.docs[k]);await loadSide(S);S.projekte.forEach(p=>p.sketche=p.sketche||[]);applyTypen();applyEigene();if(j.docs.boards)BRD={liste:j.docs.boards.liste||[]};
 bk.busy=false;bk.file=null;bk.msg=n+' Dokumente eingespielt'+(fail?', '+fail+' fehlgeschlagen':'')+'. Dein Stand entspricht jetzt der Sicherung.';rerender()}

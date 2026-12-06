@@ -59,6 +59,13 @@ Ergebnisse der Code-Durchsicht:
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
 
+## Runde 9 (06.12.2026): Schnitt 6,4
+
+- **Produktvorlagen:** neun vorbereitete Produkte (Impulsbuch, Experten- und Gemeinschaftsbuch 8×8, Workbook, Promptbook, Leistungsbild, Landkarte, Kalender, Kartenset); beim Anlegen Name, Ziel und Merkmale; Steckbrief im Cockpit; eigene Vorlagen.
+- **Stufe 7 Markt:** Veröffentlichung und Vermarktung als eigene Stufe; Kundenfeedback mit QR-Code, Karte, Papierbogen, Einlesen und grafischer Auswertung; Agent Kundenstimme; Wirkung aller Produkte.
+- **Abgleich mit dem Konzept:** alle 20 Schritte sind abgebildet, dazu Schritt 21–22 Wirkung. Offen siehe KONZEPT.md.
+- Noten: Prozess 7 → 8, Vertrieb & Vermarktung 5 → 6. Offen: echtes Formular mit echten Kunden durchspielen.
+
 ## Runde 8 (06.12.2026): Schnitt 6,1
 
 - **Markenwerkstatt** unter ⚙ Marke: Wahl zwischen vorhandenem Markenkit und neuer Entwicklung. Briefing → drei Richtungen (Farben, Schriften, Bildsprache, Claim) → Logo-Entwürfe als SVG → Übernehmen ins Markenkit samt Boards „Logo-Entwürfe“ und „Markenkit“.

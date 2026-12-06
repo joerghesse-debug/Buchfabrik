@@ -1,5 +1,6 @@
 // Modul Ansprache: Navigation (⚙ zwischen Gestaltung und Idee), Einstellungen, KI-Vorschlag, Wirkungscheck, Vorgaben in Texter- und Cockpit-Aufträgen, DISG-Box im Satz.
-const {chromium}=require('playwright');const fs=require('fs'),path=require('path');(async()=>{const b=await chromium.launch();const errs=[];
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');const pvAdd=async(p,t)=>{await p.evaluate(()=>document.querySelectorAll('.pick details').forEach(d=>d.open=true));await p.click(`[data-pvsel="t:${t}"]`);await p.waitForTimeout(30);await p.click('[data-pvok]');await p.waitForTimeout(30)};
+(async()=>{const b=await chromium.launch();const errs=[];
 const W=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../config/projekte/resonanzsystem.json')));
 const init=([w,pre])=>{const store=pre||{'wissen-resonanz':w};window.__store=store;window.__q=[];
 const col={doc:id=>({get:async()=>({exists:!!store[id],data:()=>store[id]}),set:async d=>{store[id]=JSON.parse(JSON.stringify(d))},delete:async()=>{delete store[id]}}),get:async()=>({docs:Object.keys(store).map(k=>({id:k,data:()=>store[k]}))})};
@@ -31,7 +32,7 @@ const kbtn=await p.$('[data-kk="1"]');if(kbtn){await kbtn.click();await p.waitFo
 await p.click('#pult [data-act=agent]');await p.waitForTimeout(500);
 r.texter=await p.evaluate(()=>{const q=__q.filter(x=>x.includes('Texter im ResonanzDesigner')).pop()||'';return {da:!!q,kurz:q.includes('ZIELGRUPPENANSPRACHE'),olf:q.includes('Olfaktorisch stark'),disg:(q.match(/öffnet für den Typ (\w)/)||[])[1]||'',formel:q.includes('Kompass-Formel'),milton:q.includes('Milton'),fern:q.includes('FERNROHR')}});
 // Cockpit Werbetext → PASTOR
-await p.click('.steps [data-step="5"]');await p.click('[data-act=pick]');await p.click('[data-padd=flyer]');await p.waitForTimeout(50);
+await p.click('.steps [data-step="5"]');await p.click('[data-act=pick]');await pvAdd(p,'flyer');await p.waitForTimeout(50);
 const fid=await p.evaluate(()=>[...document.querySelectorAll('[data-pr][data-k=typ]')].find(x=>x.value==='flyer').closest('tr').querySelector('[data-popen]').dataset.popen);await p.click(`[data-popen="${fid}"]`);await p.waitForTimeout(80);await p.click('[data-cks=inhalt]');await p.click('[data-ckai=inhalt]');await p.waitForTimeout(150);
 r.ck=await p.evaluate(()=>{const q=__q[__q.length-1];return {pastor:q.includes('PASTOR'),werbe:q.includes('(Werbetexte)')}});
 // KI-Vorschlag

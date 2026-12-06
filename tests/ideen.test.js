@@ -1,4 +1,5 @@
-const {chromium}=require('playwright');const path=require('path');(async()=>{const b=await chromium.launch();const errs=[];
+const {chromium}=require('playwright');const path=require('path');const pvAdd=async(p,t)=>{await p.evaluate(()=>document.querySelectorAll('.pick details').forEach(d=>d.open=true));await p.click(`[data-pvsel="t:${t}"]`);await p.waitForTimeout(30);await p.click('[data-pvok]');await p.waitForTimeout(30)};
+(async()=>{const b=await chromium.launch();const errs=[];
 for(const [w,n] of [[1280,'d'],[390,'m']]){const p=await b.newPage({viewport:{width:w,height:1000}});p.on('pageerror',e=>errs.push(n+': '+e.message));p.on('console',m=>{if(m.type()==='error')errs.push(n+' console: '+m.text())});
 await p.addInitScript(()=>{const store={};window.__store=store;window.__q=[];window.__dl=[];const col={doc:id=>({get:async()=>({exists:!!store[id],data:()=>store[id]}),set:async d=>{store[id]=JSON.parse(JSON.stringify(d))},delete:async()=>{delete store[id]}}),get:async()=>({docs:Object.keys(store).map(k=>({id:k,data:()=>store[k]}))})};
 const sample=async(q,o)=>{window.__q.push(q);const t=q.includes('Ideenpapier')?'## Kernidee\nRuhig verkaufen.\n## Für wen\nHandwerker':q.includes('Ordne die Sammlung')?'## Kerngedanken\n- Vertrauen':'[prüfen] Studie X';o&&o.onText&&o.onText({text:t});return {text:t}};
@@ -24,7 +25,7 @@ await p.click('.druck [data-step="4"]');await p.waitForTimeout(100);await p.clic
 // Agenten bekommen Idee im Kontext
 await p.click('[data-act=agent]');await p.waitForTimeout(150);r.ctxIdee=await p.evaluate(()=>__q[__q.length-1].includes('IDEE AUS DER IDEENWERKSTATT'));
 // Produkt, Übersicht, Fassungen
-await p.click('.steps [data-step="5"]');await p.click('[data-act=pick]');await p.click('[data-padd=impuls]');await p.waitForTimeout(150);r.ov=await p.$$eval('.ov .cell',e=>e.length);
+await p.click('.steps [data-step="5"]');await p.click('[data-act=pick]');await pvAdd(p,'impuls');await p.waitForTimeout(150);r.ov=await p.$$eval('.ov .cell',e=>e.length);
 await p.click('.ov .cell >> nth=1');await p.waitForTimeout(100);r.ovJump=await p.$eval('.kzh h3',e=>e.textContent);
 await p.click('.steps [data-step="8"]');await p.waitForTimeout(300);await p.click('[data-act=bsp]');await p.waitForTimeout(300);await p.click('[data-act=agent]');await p.waitForTimeout(150);await p.click('[data-act=agent]');await p.waitForTimeout(500);
 r.versionen=await p.$eval('#pult details summary',e=>e.textContent);await p.click('#pult details summary');await p.click('[data-verback="0"]');await p.click('[data-verback="0"]');await p.waitForTimeout(400);

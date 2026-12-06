@@ -2,7 +2,7 @@
 const AC=JSON.parse($('acfg').textContent),AGT={};AC.abteilungen.forEach(d=>d.agenten.forEach(a=>AGT[a.id]={...a,abt:d.name}));
 let AT={},atT=null,expSel='mentor',teamOpen=false,teamSel='',expOut='',expBusy=false,trIn={},lastMainId='';
 const KZA={idee:'programmleitung',module:'strukturarchitekt',material:'rechercheur',modkonz:'programmleitung'};
-const MAIN=()=>{if(S.step===6&&typeof ck!=='undefined'){const x=ckProd();if(x)return stageAgent(x,ck.st)}return AC.studio_hauptagent[String(S.step)]||'mentor'};
+const MAIN=()=>{if(S.step===6&&typeof ck!=='undefined'){const x=ckProd();if(x)return stageAgent(x,ck.st)}if(S.step===10&&typeof mk!=='undefined'){const x=ckProd();if(x&&(mk.tab==='veroeff'||mk.tab==='vermarktung'))return stageAgent(x,mk.tab);return 'kundenstimme'}return AC.studio_hauptagent[String(S.step)]||'mentor'};
 const AN=id=>(AGT[id]&&AGT[id].name)||id;
 function T(id){return AT[id]=AT[id]||{profil:'',zusatz:'',regeln:[],beispiele:[]}}
 function trained(id){const t=AT[id];return !!t&&(!!t.profil||!!t.zusatz||(t.regeln||[]).length>0||(t.beispiele||[]).length>0)}
@@ -16,9 +16,10 @@ function stepContent(){const p=P();let s='';try{switch(S.step){
 case 0:s=JSON.stringify(S.mandant);break;case 1:s=JSON.stringify(S.brand);break;case 2:s=JSON.stringify(S.layout);break;
 case 3:{if(!p)break;const d=IDX[p.id];s='KERNIDEE: '+(p.idee||'–')+'\nPERSONA: '+(p.leser||'–')+'\n'+ideenText(p)+(d?'\nSAMMLUNG:\n'+sammelText(d,4000)+'\nRECHERCHE:\n'+rechercheText(d,3000):'');break}
 case 4:{if(!p)break;const k=KZ(p);s='PROJEKTIDEE ('+k.idee.status+'):\n'+(k.idee.entwurf||k.idee.briefing)+'\nMODULE ('+k.module.status+'): '+JSON.stringify(k.module.liste)+'\nMATERIAL:\n'+materialText(p,'',25)+'\nMODULKONZEPTE: '+JSON.stringify(Object.fromEntries(Object.entries(k.modkonz).map(([n,m])=>[n,{status:m.status,kern:m.kern,briefing:m.briefing,kapitel:(m.kapitel||[]).map(c=>c.titel)}])));break}
-case 5:s=p?JSON.stringify(p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis}))):'';break;
+case 5:s=p?JSON.stringify(p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis,ziel:x.ziel||undefined,merkmale:x.merkmale||undefined}))):'';break;
 case 6:s=ckContent();break;
 case 9:s=JSON.stringify(AN_());break;
+case 10:{const x=ckProd();if(!x)break;const pd=PRD[x.id],fb=FBD[x.id];s='PRODUKT: '+pname(x)+'\n'+steckText(x)+['veroeff','vermarktung'].map(k=>{const st=pd&&pd.stages&&pd.stages[k];return (STG[k][0]).toUpperCase()+' ('+(st?st.status:'offen')+'):\n'+(st&&st.entwurf||'–').slice(0,2500)}).join('\n')+(fb&&fb.antworten.length?'\nKUNDENFEEDBACK:\n'+fbSummary(x,fb,3000):'\nKUNDENFEEDBACK: noch keine Antworten');break}
 case 7:{const x=p&&p.produkte.find(b=>b.id===kap.pid);if(!x)break;const m=modOf(p,x),u=m?m.unterthemen[kap.k]:null,nr=u&&u.nr;s='BUCH: '+(x.titel||'')+'\nKAPITEL: '+JSON.stringify(u)+'\nZIEL DES AUTORS: '+((x.kapbrief||{})[nr]||'–')+'\nSEITENPLAN: '+JSON.stringify(x.plan&&x.plan.seiten.map(pg=>pg.map(n=>BK(n).name)))+'\nEXPOSÉ:\n'+((x.exposes||{})[nr]||'–');break}
 case 8:{const c=curText();if(!c||!c.t)break;s='KAPITEL '+c.nr+' '+c.u.titel+'\nAKTUELLE SEITE '+(kap.sp+1)+':\n'+c.t.seiten[kap.sp]+'\n\nALLE SEITEN DES KAPITELS:\n'+c.t.seiten.map((x,i)=>'SEITE '+(i+1)+':\n'+x).join('\n\n');break}}}catch(e){}
 return s.slice(0,9000)}

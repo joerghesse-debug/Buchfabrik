@@ -26,7 +26,8 @@
             5,
             6,
             7,
-            8
+            8,
+            10
           ]
         },
         {
@@ -50,7 +51,8 @@
             5,
             6,
             7,
-            8
+            8,
+            10
           ]
         },
         {
@@ -646,7 +648,8 @@
           "grenzen": "Keine Rechts- oder Steuerberatung.",
           "schritte": [
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -663,7 +666,8 @@
           "schritte": [
             5,
             6,
-            8
+            8,
+            10
           ]
         }
       ]
@@ -687,7 +691,8 @@
             3,
             5,
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -706,7 +711,8 @@
             3,
             5,
             6,
-            9
+            9,
+            10
           ]
         },
         {
@@ -725,7 +731,8 @@
             5,
             6,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -742,7 +749,8 @@
           "schritte": [
             5,
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -758,7 +766,8 @@
           "grenzen": "Keine gekauften Rezensionen.",
           "schritte": [
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -775,7 +784,8 @@
           "schritte": [
             5,
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -792,7 +802,8 @@
           "schritte": [
             5,
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -808,7 +819,8 @@
           "grenzen": "Keine erfundenen Kontakte.",
           "schritte": [
             6,
-            8
+            8,
+            10
           ]
         },
         {
@@ -829,6 +841,22 @@
             5,
             6
           ]
+        },
+        {
+          "id": "kundenstimme",
+          "name": "Kundenstimme",
+          "aufgabe": "Wertet Kundenfeedback aus und macht daraus konkrete Verbesserungen für Produkt und Vermarktung.",
+          "kann": [
+            "Fasst Bewertungen und Freitexte zusammen",
+            "Findet, was Kunden wirklich stört oder begeistert",
+            "Ordnet Verbesserungen nach Wichtigkeit",
+            "Sammelt echte Kundenstimmen für die Vermarktung"
+          ],
+          "arbeitsweise": "Liest alle Antworten, zählt Nennungen, trennt Einzelmeinung von Muster und benennt für jede Verbesserung die zuständige Station.",
+          "grenzen": "Erfindet keine Antworten und verallgemeinert nicht aus wenigen Stimmen. Kundenzitate nur mit Erlaubnis verwenden.",
+          "schritte": [
+            10
+          ]
         }
       ]
     }
@@ -843,7 +871,8 @@
     "6": "verlagsleitung",
     "7": "strukturarchitekt",
     "8": "autor",
-    "9": "ansprache"
+    "9": "ansprache",
+    "10": "marketingleitung"
   },
   "produktionsweg": [
     {

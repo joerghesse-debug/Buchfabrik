@@ -1,7 +1,7 @@
 {
  "_hinweis": "Master-Check des ResonanzDesigners. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
  "stand": "06.12.2026",
- "runde": 8,
+ "runde": 9,
  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
  "dimensionen": [
   {
@@ -70,9 +70,10 @@
   {
    "id": "prozess",
    "name": "Prozess-Vollständigkeit",
-   "note": 7,
+   "note": 8,
    "kurz": "Alle 15 Phasen haben jetzt eine Arbeitsfläche. Umschlag-PDF und Upload fehlen.",
    "befunde": [
+    "Neu: Stufe 7 Markt schließt den Kreis von der Idee bis zur Wirkung beim Kunden. Alle Schritte des Grundkonzepts sind abgebildet.",
     "Neu: Der Ablauf beginnt mit der Ideenwerkstatt. Kern und Zielgruppe, Vorher–Nachher, Sammeln, Recherche und Ideenpapier kommen vor jeder Produktentscheidung. Einrichtung (Mandant, Marke, Gestaltung) ist davon getrennt.",
     "Neu: Station Vorlage. Vorhandene Manuskripte (Word, PDF, Text, eingefügt) werden gegliedert, Kapiteln zugeordnet und von Kapitel-Architekt und Texter als Grundlage genutzt.",
     "Neu im Cockpit: Markt & Titel, Lektorat, Cover & Umschlag, Veröffentlichung, Vermarktung, für jede Produktart.",
@@ -136,9 +137,10 @@
   {
    "id": "vertrieb",
    "name": "Vertrieb & Vermarktung",
-   "note": 5,
+   "note": 6,
    "kurz": "Plan, Ableitungen und WhatsApp-Serie sind da. Kein Kanal ist direkt angebunden, Ergebnisse werden nicht gemessen.",
    "befunde": [
+    "Neu: Kundenfeedback je Produkt mit QR-Code, Einlesen der Antworten und grafischer Auswertung. Noch nicht mit echten Kunden erprobt.",
     "Vermarktungsplan je Produkt mit Launch-Wochen, Kanälen und Beispielbeiträgen.",
     "Aus jedem Produkt lassen sich Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar ableiten und verknüpfen.",
     "Tagesimpulse als Tabelle (CSV) mit Datum; WhatsApp selbst kann das Studio nicht befüllen. Du überträgst die Texte in deinen Kalender.",
@@ -217,6 +219,12 @@
    "datum": "06.12.2026",
    "schnitt": "6,1",
    "notiz": "Markenwerkstatt: neues Markenkit mit KI entwickeln oder vorhandenes eintragen. Logo-Designer als neuer Agent. Gestaltung & Marke 7 → 8."
+  },
+  {
+   "runde": 9,
+   "datum": "06.12.2026",
+   "schnitt": "6,4",
+   "notiz": "Produktvorlagen mit Ziel und Merkmalen. Stufe 7 Markt mit Veröffentlichung, Vermarktung, Kundenfeedback (QR, Auswertung) und Wirkung. Prozess 7 → 8, Vertrieb 5 → 6."
   }
  ]
 }

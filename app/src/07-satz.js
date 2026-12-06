@@ -95,5 +95,6 @@ const AG=[
 ['Produkt-Cockpit','Arbeitet an der gewählten Station des gewählten Produkts: Entwurf schreiben oder überarbeiten.','ck'],
 ['Kapitel-Architekt','Schreibt ein Seiten-Exposé für das gewählte Kapitel: was auf jede der 8 Seiten kommt.','kap'],
 ['Texter','Schreibt aus Seitenplan, Exposé und Wissensbasis den Text für alle 8 Seiten, in der Länge, die auf die Seiten passt.','text'],
-['Ansprache-Coach','Prüft, ob deine Ansprache-Einstellungen zu Zielgruppe, Idee und Fernrohr passen, und sagt, was er ändern würde.','ansp']];
+['Ansprache-Coach','Prüft, ob deine Ansprache-Einstellungen zu Zielgruppe, Idee und Fernrohr passen, und sagt, was er ändern würde.','ansp'],
+['Markt-Team','Entwirft Veröffentlichung und Vermarktung des gewählten Produkts oder wertet das Kundenfeedback aus.','markt']];
 

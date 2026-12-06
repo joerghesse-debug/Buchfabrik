@@ -1,5 +1,6 @@
 // Produktbibliothek: eigene Produktart anlegen (mit KI-Vorschlag), nutzen, nach Neustart wiederfinden, löschen.
-const {chromium}=require('playwright');const fs=require('fs'),path=require('path');(async()=>{const b=await chromium.launch();const errs=[];
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');const pvAdd=async(p,t)=>{await p.evaluate(()=>document.querySelectorAll('.pick details').forEach(d=>d.open=true));await p.click(`[data-pvsel="t:${t}"]`);await p.waitForTimeout(30);await p.click('[data-pvok]');await p.waitForTimeout(30)};
+(async()=>{const b=await chromium.launch();const errs=[];
 const W=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../config/projekte/resonanzsystem.json')));
 const init=([w,pre])=>{const store=pre||{'wissen-resonanz':w};window.__store=store;window.__q=[];const col={doc:id=>({get:async()=>({exists:!!store[id],data:()=>store[id]}),set:async d=>{store[id]=JSON.parse(JSON.stringify(d))},delete:async()=>{delete store[id]}}),get:async()=>({docs:Object.keys(store).map(k=>({id:k,data:()=>store[k]}))})};
 const sample=async(q,o)=>{window.__q.push(q);const t='## Folge 1: Anker\nKernbotschaft: Standort\nSprechtext: Hallo';o&&o.onText&&o.onText({text:t});return {text:t}};
@@ -16,7 +17,7 @@ await p.fill('#pt-preis','14,90');await p.click('[data-ptsave]');await p.waitFor
 // Doppelter Name wird abgelehnt
 await p.click('[data-ptnew]');await p.fill('#pt-name','Sachbuch');await p.click('[data-ptsave]');r.dup=await p.$eval('#ptlib .kzmsg',e=>e.textContent);await p.click('[data-ptcancel]');
 await p.click('[data-act=pick]');r.groups=await p.$$eval('.pick h4',e=>e.map(x=>x.textContent));
-const tid=await p.$eval('.pick [data-padd^="e_"]',e=>e.dataset.padd);await p.click(`[data-padd="${tid}"]`);await p.waitForTimeout(50);
+const tid=await p.$eval('.pick [data-pvsel^="t:e_"]',e=>e.dataset.pvsel.slice(2));await pvAdd(p,tid);await p.waitForTimeout(50);
 r.row=await p.evaluate(t=>{const s=[...document.querySelectorAll('[data-pr][data-k=typ]')].find(x=>x.value===t);const tr=s.closest('tr');return {fmt:tr.querySelector('[data-k=format]').value,preis:tr.querySelector('[data-k=preis]').value,id:tr.querySelector('[data-popen]').dataset.popen}},tid);
 await p.click(`[data-popen="${r.row.id}"]`);await p.waitForTimeout(80);r.rail=await p.$$eval('.rail button',e=>e.map(x=>x.textContent.trim()));
 await p.click('[data-cks=inhalt]');r.hint=await p.$eval('#ck-b-inhalt',e=>e.placeholder);await p.fill('#ck-b-inhalt','8 Folgen');await p.click('[data-ckai=inhalt]');await p.waitForTimeout(150);
@@ -42,6 +43,6 @@ await p.click(`[data-ptdel="${tid}"]`);await p.click(`[data-ptdel="${tid}"]`);aw
 res.reload.after=await p.evaluate(()=>({typen:__store.stand.typen.length,msg:document.querySelector('#ptlib .kzmsg')?.textContent}));
 // Buch-Art taucht in der Kapitelwerkstatt auf
 await p.click('[data-ptnew]');await p.fill('#pt-name','Praxisleitfaden');await p.selectOption('#pt-art','buch');await p.waitForTimeout(50);await p.click('[data-ptsave]');
-await p.click('[data-act=pick]');const bt=await p.$eval('.pick [data-padd^="e_"]',e=>e.dataset.padd);await p.click(`[data-padd="${bt}"]`);
+await p.click('[data-act=pick]');const bt=await p.$eval('.pick [data-pvsel^="t:e_"]',e=>e.dataset.pvsel.slice(2));await pvAdd(p,bt);
 await p.click('.steps [data-step="7"]');await p.waitForTimeout(100);res.reload.kap=await p.$$eval('#kb option',e=>e.map(x=>x.textContent).join('|')).catch(()=>'kein Buch');
 console.log(JSON.stringify(res,null,1));console.log('errors',errs);await b.close()})();

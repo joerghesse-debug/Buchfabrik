@@ -1,4 +1,5 @@
-const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const errs=[];
+const {chromium}=require('playwright');const fs=require('fs');const pvAdd=async(p,t)=>{await p.evaluate(()=>document.querySelectorAll('.pick details').forEach(d=>d.open=true));await p.click(`[data-pvsel="t:${t}"]`);await p.waitForTimeout(30);await p.click('[data-pvok]');await p.waitForTimeout(30)};
+(async()=>{const b=await chromium.launch();const errs=[];
 const W=JSON.parse(fs.readFileSync(require('path').resolve(__dirname,'../config')+'/projekte/resonanzsystem.json'));
 const R={flyer:'# Volle Auftragsbücher\nUnterzeile: Seminar für Selbstständige\n- Klarer Plan\n- Mehr Wunschkunden\nAngebot: 1 Tag, 490 €\nAufruf: Jetzt Platz sichern\nKontakt: joerghesse.de',
 poster:'# Der Weg zum Wunschkunden\nUnterzeile: in 5 Schritten\n1. Standort | Energie prüfen\n2. Werte | was trägt\n3. Ziel | wohin\nMerksatz: Erst der Standort, dann der Kurs.',
@@ -17,7 +18,7 @@ const nAfter=await p.evaluate(()=>document.querySelectorAll('[data-popen]').leng
 // create duplicates manually and dedupe
 await p.evaluate(()=>{});
 await p.click('[data-act=pick]');const groups=await p.$$eval('.pick h4',e=>e.map(x=>x.textContent));
-for(const t of ['flyer','poster','folien','tages','webinar','kurs','seminar']){if(!(await p.$('.pick')))await p.click('[data-act=pick]');await p.click(`[data-padd="${t}"]`);await p.waitForTimeout(30)}
+for(const t of ['flyer','poster','folien','tages','webinar','kurs','seminar']){if(!(await p.$('.pick')))await p.click('[data-act=pick]');await pvAdd(p,t);await p.waitForTimeout(30)}
 const types=await p.$$eval("[data-pr][data-k=typ]",e=>e.map(x=>x.value));console.log(types.join(","));const nTotal=await p.evaluate(()=>document.querySelectorAll('[data-popen]').length);
 if(n==='m')await p.screenshot({path:require('path').join(require('os').tmpdir(),'pr_m.png'),fullPage:true});
 const res={nAfter,msg,groups,nTotal};
@@ -43,7 +44,7 @@ await p.click('[data-ckweb]');await p.waitForTimeout(700);
 await p.click('[data-cks=inhalt]');res.bookInhalt=await p.$eval('.kpi',e=>e.innerText);
 await p.click('[data-cks=lektorat]');res.lek=await p.$eval('.gate',e=>e.textContent).catch(()=>'nogate');
 await p.click('[data-cks=cover]');await p.click('[data-ckai=cover]');await p.waitForTimeout(100);res.cover=await p.$eval('.rcover',e=>!!e).catch(()=>false);if(n==='d')await p.screenshot({path:require('path').join(require('os').tmpdir(),'ck_cover.png'),fullPage:true});
-await p.click('[data-cks=vermarktung]');await p.click('[data-ckder=flyer]');await p.waitForTimeout(80);res.derived=await p.$eval('#ck-prod',e=>e.selectedOptions[0].textContent);res.deriveInfo=await p.$eval('.info',e=>e.textContent);
+await p.click('.steps [data-step="10"]');await p.waitForTimeout(80);await p.click('[data-mkt=vermarktung]');await p.waitForTimeout(80);await p.click('[data-ckder=flyer]');await p.waitForTimeout(80);res.derived=await p.$eval('#ck-prod',e=>e.selectedOptions[0].textContent);res.deriveInfo=await p.$eval('.info',e=>e.textContent);
 await p.click('[data-ckai=inhalt]');await p.waitForTimeout(100);res.quelleInPrompt=await p.evaluate(()=>__q[__q.length-1].includes('QUELLE: Impulsbuch'));
 // main pult agent on cockpit
 res.pultMain=await p.$eval('#pult h3',e=>e.textContent);

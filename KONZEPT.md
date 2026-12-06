@@ -56,6 +56,34 @@ Mandant  (wer bin ich, was tue ich, Ziele, Zielgruppen, Brand-Kit, Stilprofile)
 19. Vermarktungsplan: Produkttreppe, Kanäle, Zeitplan
 20. Verkaufstexte, Shop- und Amazon-Listing, Launch, Social Media aus Tagesimpulsen, Newsletter-Strecken, Presse
 
+**E. Wirkung (ab 06.12.2026)**
+21. Kundenfeedback je Produkt: QR-Code auf Produkt, Karte oder Folie → kurzer Fragebogen → Auswertung mit Grafiken und Ampel
+22. Verbesserungen fließen zurück ins Lektorat und in die nächste Auflage
+
+### Abgleich: Konzept ↔ Studio (Stand 06.12.2026)
+
+| Konzept | Im Studio | Offen |
+|---|---|---|
+| 1–2 Vorstellung, Ziele | ⚙ Mandant | – |
+| 3 Brand-Kit | ⚙ Marke (eintragen oder Markenwerkstatt), Boards | Logo-Reinzeichnung durch Designer |
+| 4 Stilprofil | ⚙ Mandant (Stil, Textproben, No-Gos), ⚙ Ansprache | – |
+| 5 Themenwelt, Module | 1 Idee, 2 Konzept | – |
+| 6 Zielgruppe, DISG | 1 Idee, ⚙ Ansprache | – |
+| 7 Wettbewerbsanalyse | 1 Idee → Recherche (Mitbewerber, Markt), Cockpit „Markt & Titel“ | Web-Recherche nur über Claude im Chat |
+| 8 Wissensbasis, Faktenprüfung | 1 Idee (Sammeln, Recherche), 2 Konzept (Material), Agent Faktenprüfer | – |
+| 9 Produktfamilie, Produkttreppe | 3 Produkte | – |
+| 10–11 Typ, Format, Umfang | 3 Produkte (Vorlagen, Produktbibliothek, eigene Formate) | – |
+| 12 Titel- und Markenrecherche | 4 Cockpit „Markt & Titel“ | Ob ein Titel frei ist, kann die KI nicht prüfen: DPMA und VLB von Hand |
+| 13 Struktur | 5 Kapitel (Kapitelbausteine, Seitenplan) | – |
+| 14 Schreiben, Stilwächter | 4 Cockpit „Inhalt“, 6 Satz (Texter) | – |
+| 15 Lektorat | 4 Cockpit „Lektorat“ | – |
+| 16 Gestaltung, Cover | 4 Cockpit „Cover“, ⚙ Gestaltung | Bildmontage, druckfertiges Cover-PDF |
+| 17 Satz und Herstellung | 6 Satz & Druck, Setzer | Druck-PDF nur über den Setzer im Chat, nicht per Knopf |
+| 18 Veröffentlichung | 7 Markt → Veröffentlichung | Hochladen bei KDP, BoD, VLB bleibt Handarbeit (Checkliste) |
+| 19–20 Vermarktung | 7 Markt → Vermarktung, abgeleitete Produkte | Versand von Beiträgen und Newslettern außerhalb |
+| 21–22 Wirkung | 7 Markt → Kundenfeedback, Wirkung | Kunden füllen ein externes Online-Formular aus (kein Zugang zum Studio) |
+| Mandantenfähigkeit | Jeder Nutzer hat getrennte Daten | Verkauf an andere Autoren: eigene Plattform nötig |
+
 ## Produkttypen und Formate
 
 Hinterlegt in `config/produkttypen.json` und `config/formate.json`. Jeder Produkttyp bringt Standardstruktur, passende Formate, Richtpreisspanne, Rolle in der Produkttreppe und Besonderheiten mit, z. B.:
@@ -142,9 +170,10 @@ Die KI im Studio kann nicht im Internet suchen. Web-Recherche mit echten Quellen
    - Rechercheaufträge: Wissenschaft, Praxis, Mitbewerber, Markt, Experten; Vorrecherche aus KI-Wissen (ungeprüft) oder Web-Recherche über Claude im Chat
    - Ideenpapier mit Freigabe; der Reifegrad zeigt, was fehlt
 2. **Konzept:** Projektkonzept (aus dem Ideenpapier), Module, Material, Modulkonzepte.
-3. **Produkte:** Entscheidung, was entsteht; Übersicht aller Produkte und Stationen.
-4. **Cockpit:** je Produkt Vorlage, Markt & Titel, Inhalt, Lektorat, Cover, Veröffentlichung, Vermarktung.
+3. **Produkte:** Entscheidung, was entsteht. Anlegen über Vorlagen (ab 06.12.2026) mit Name, Ziel und besonderen Merkmalen; Übersicht aller Produkte und Stationen.
+4. **Cockpit:** je Produkt Steckbrief (Ziel, Merkmale), Vorlage, Markt & Titel, Inhalt, Lektorat, Cover.
 5. **Kapitel** und 6. **Satz & Druck** für Bücher.
+7. **Markt** (ab 06.12.2026): Veröffentlichung, Vermarktung, Kundenfeedback mit QR-Code und Auswertung, Wirkung aller Produkte.
 
 ## Gestaltungsboards, eigene Formate und Boxen (ab 06.12.2026)
 
@@ -180,6 +209,21 @@ Vierter Einrichtungsschritt (⚙ Ansprache, intern Schritt 9, in der Navigation 
 - Logos sind Skizzen zur Abstimmung; die Reinzeichnung macht ein Designer.
 - Der Setzer bettet Markenschriften ein, wenn das `@fontsource`-Paket installiert ist; alle Schriften der Markenwerkstatt sind installiert.
 - Technik: Dokument `markenwerkstatt`, Baustein `app/src/03e-markenwerkstatt.js`.
+
+## Produktvorlagen (ab 06.12.2026)
+
+Unter **3 Produkte → + Produkt anlegen** stehen zuerst die Vorlagen: Impulsbuch 8×8, 8×8 Expertenbuch, 8×8 Gemeinschaftsbuch (8 Experten), Workbook, Promptbook, Leistungsbild, Landkarte (Themenübersicht), Kalender, Kartenset. Jede Vorlage bringt Produktart, Format, Umfang, Richtpreis, Ziel und Merkmale als Startwerte mit. Beim Anlegen fragt das Studio: Wie heißt das Produkt? Was ist das Ziel? Was sind die besonderen Merkmale? Die Programmleitung kann Ziel und Merkmale vorschlagen. Neue Produktarten: Leistungsbild, Landkarte. Ziel und Merkmale stehen im Cockpit als **Steckbrief** und gehen in jedes Briefing; „Als eigene Vorlage speichern“ legt eigene Vorlagen an (`stand.vorlagen`). Baustein `app/src/02c-vorlagen.js`.
+
+## Stufe 7 Markt und Kundenfeedback (ab 06.12.2026)
+
+Neue Stufe nach Satz & Druck (intern Schritt 10). Veröffentlichung und Vermarktung sind aus dem Cockpit hierher gezogen (gleiche Daten, gleiche Agenten). Neu:
+
+- **Kundenfeedback je Produkt:** Fragebogen mit Standardfragen (Sterne, Weiterempfehlung 0–10, Auswahl, Freitext; du oder Sie nach Mandant), eigene Fragen.
+- **QR-Code:** führt zum Online-Formular des Autors (Google Formulare, Tally, Microsoft Forms). Ein Formular für alle Produkte; der **Produktcode** (z. B. P-AB12CD) kommt über `{code}` im Link mit. Downloads: Feedbackkarte A6, Papierbogen A4, QR als SVG. QR-Erzeugung über qrcode-generator 1.4.4 (cdnjs, Ersatz jsdelivr).
+- **Antworten:** CSV oder eingefügte Tabelle einlesen (Spalten werden den Fragen zugeordnet, doppelte Zeilen erkannt, fremde Produktcodes übersprungen) oder von Hand erfassen.
+- **Auswertung:** Kennzahlen, Ampel ab 5 Antworten, Diagramme je Frage, Verlauf je Monat. Neuer Agent **Kundenstimme** fasst zusammen; Verbesserungen lassen sich ins Lektorat-Briefing übernehmen.
+- **Wirkung:** alle Produkte nebeneinander (Veröffentlichung, Vermarktung, Antworten, Ø, NPS, Ampel).
+- Warum ein externes Formular: Kunden haben keinen Zugang zum Studio (es läuft in deinem Claude-Konto). Daten: Dokument `fb-<Produkt>`.
 
 ## Entwicklung
 
