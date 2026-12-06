@@ -34,7 +34,7 @@ let db=null,col=null,open=null,saveT=null,busy=false;
 const P=()=>S.projekte.find(p=>p.id===S.aktiv);
 
 function setSave(t){$('save').textContent=t}
-const PX=['exposes','kapbrief'],PJ=['konzept','sketche','ideen'],sideSaved={},sideFail={};
+const PX=['exposes','kapbrief','ansprache'],PJ=['konzept','sketche','ideen'],sideSaved={},sideFail={};
 function splitStand(){const side={};const projekte=S.projekte.map(p=>{const q={...p};const pk={};if(!sideFail['pk-'+p.id])PJ.forEach(k=>{if(p[k]!==undefined){pk[k]=p[k];delete q[k]}});if(Object.keys(pk).length)side['pk-'+p.id]=pk;
 q.produkte=(p.produkte||[]).map(x=>{const y={...x},xp={};if(!sideFail['xp-'+x.id])PX.forEach(k=>{if(x[k]!==undefined){xp[k]=x[k];delete y[k]}});if(Object.keys(xp).length)side['xp-'+x.id]=xp;return y});return q});
 return {stand:{layout:S.layout,mandant:S.mandant,brand:S.brand,typen:S.typen||[],formate:S.formate||[],boxen:S.boxen||[],ansprache:S.ansprache,vorlagen:S.vorlagen||[],fbLink:S.fbLink||'',projekte,aktiv:S.aktiv,step:S.step,v:2},side}}
@@ -52,7 +52,7 @@ function fld(key,label,html){return `<div class="f"><label><span>${label}</span>
 const inp=(path,val,ph='')=>`<input id="i-${path.replace(/\W/g,'_')}" data-p="${path}" value="${esc(val)}" placeholder="${esc(ph)}">`;
 const ta=(path,val,ph='')=>`<textarea id="i-${path.replace(/\W/g,'_')}" data-p="${path}" placeholder="${esc(ph)}">${esc(val)}</textarea>`;
 
-const STEPS=[['Mandant','Wer bist du?'],['Marke','Brand-Kit'],['Gestaltung','Seiten & Elemente'],['Idee','Ideenwerkstatt'],['Konzept','Projektkonzept · Module'],['Produkte','Produktfamilie'],['Cockpit','Markt & Titel bis Cover'],['Kapitel','Kapitelwerkstatt'],['Satz','Satz & Druck'],['Ansprache','Wirkung & Zielgruppe'],['Markt','Veröffentlichung · Vermarktung · Feedback']];
+const STEPS=[['Mandant','Wer bist du?'],['Marke','Brand-Kit'],['Gestaltung','Seiten & Elemente'],['Idee','Ideenwerkstatt'],['Konzept','Projektkonzept · Module'],['Produkte','Produktfamilie'],['Cockpit','Markt & Titel bis Cover'],['Kapitel','Kapitelwerkstatt'],['Satz','Satz & Druck'],['Kommunikation','Markenkommunikation'],['Markt','Veröffentlichung · Vermarktung · Feedback']];
 const ORD=[0,1,2,9,3,4,5,6,7,8,10];const stepNr=i=>ORD.filter(j=>!isSetup(j)).indexOf(i)+1;const isSetup=i=>i<3||i===9;
 function done(i){const m=S.mandant,b=S.brand,p=P();return [m.name&&m.wer,b.farben.length>0,S.layoutOk,p&&p.name&&p.idee&&IDX[p.id]&&IDX[p.id].papier&&IDX[p.id].papier.status==='frei',p&&p.konzept&&p.konzept.idee&&p.konzept.idee.status==='frei',p&&p.produkte.length>0,p&&p.produkte.some(x=>PRD[x.id]&&Object.values(PRD[x.id].stages||{}).some(t=>t.status==='frei')),p&&p.produkte.some(x=>x.exposes&&Object.keys(x.exposes).length),p&&p.produkte.some(x=>x.texte&&Object.keys(x.texte).length),!!(S.ansprache&&S.ansprache.ok),p&&p.produkte.some(x=>PRD[x.id]&&['veroeff','vermarktung'].some(k=>PRD[x.id].stages&&PRD[x.id].stages[k]&&PRD[x.id].stages[k].status==='frei'))][i]}
 function steps(){$('steps').innerHTML=ORD.map(i=>{const s=STEPS[i];return `<button data-step="${i}" aria-current="${i===S.step&&!mcOpen&&!bkOpen&&!teamOpen}" class="${done(i)?'done':''}${isSetup(i)?' setup':''}"><b>${isSetup(i)?'⚙':stepNr(i)}</b>${s[0]}<span> · ${s[1]}</span></button>`}).join('');const nav=$('steps'),cur=nav.querySelector('[aria-current=true]');if(cur&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,cur.offsetLeft-nav.offsetLeft-24)}

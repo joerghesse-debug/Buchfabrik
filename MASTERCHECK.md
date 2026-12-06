@@ -59,6 +59,10 @@ Ergebnisse der Code-Durchsicht:
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
 
+## Nachtrag zu Runde 10 (06.12.2026)
+
+- **Markenkommunikation** einmal festlegen, je Produkt übernehmen oder individuell anpassen; **4 DISG-Fassungen** eines Produkts per Knopf. Noten unverändert.
+
 ## Runde 10 (06.12.2026): Schnitt 6,5
 
 - **Kostenlose Impulse** als PDF (Name frei wählbar, acht Arten, A4-Vorschau mit QR-Code zum nächsten Schritt).

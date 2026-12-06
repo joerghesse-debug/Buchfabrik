@@ -123,7 +123,7 @@ if(d.atdel!==undefined){T(teamSel).regeln.splice(+d.atdel,1);saveAT();return rer
 if(d.atbdel!==undefined){T(teamSel).beispiele.splice(+d.atbdel,1);saveAT();return rerender()}
 if(d.atadd){const v=(trIn._neu||'').trim();if(v){T(teamSel).regeln.push({text:v,am:new Date().toISOString()});trIn._neu='';saveAT()}return rerender()}
 if(d.atreset){delete AT[teamSel];saveAT();return rerender()}
-if(d.step!==undefined){mcOpen=false;bkOpen=false;projArm='';teamOpen=false;S.step=+d.step;agentOut='';sugg=[];render();scrollTo(0,0);persist();return}
+if(d.step!==undefined){anFor=null;mcOpen=false;bkOpen=false;projArm='';teamOpen=false;S.step=+d.step;agentOut='';sugg=[];render();scrollTo(0,0);persist();return}
 if(d.h){open=open===d.h?null:d.h;rerender();return}
 if(d.kzt){kz.tab=d.kzt;kz.msg='';return rerender()}
 if(d.kzai){return runKZ(d.kzai)}

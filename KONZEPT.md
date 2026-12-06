@@ -234,6 +234,13 @@ Neue Stufe nach Satz & Druck (intern Schritt 10). Veröffentlichung und Vermarkt
 - **Vorlagen** gruppiert: Bücher & Arbeitsmaterial, Kostenlose Impulse (7 Tipps, 8 Gründe, Checkliste, Selbsttest), Vortrag & Video (Live, Zoom, Lernvideo, Flipchart-Serie), Seminar, Print, Kalender & Karten, Eigene.
 - Baustein `app/src/08c-medien.js`.
 
+## Markenkommunikation und Produktkommunikation (ab 06.12.2026)
+
+- ⚙ Ansprache heißt jetzt **⚙ Kommunikation · Markenkommunikation**. Sie wird einmal festgelegt (VAKOG, DISG, BASF-WEG, NLP, Textformeln, Fernrohr, Regeln).
+- Jedes Produkt **übernimmt** die Markenkommunikation automatisch (Änderungen wirken sofort mit) oder wird **individuell angepasst**: Dann bekommt es eine Kopie (`x.ansprache`, liegt im Seitendokument `xp-…`), die nur dort gilt. Bearbeitet wird sie im selben Editor mit Hinweisbalken „Du bearbeitest die Kommunikation von …“. Zurück zur Markenkommunikation: zweimal tippen.
+- Alle Agenten-Aufträge zu einem Produkt (Cockpit, Markt, Kapitel, Satz) nutzen automatisch dessen Kommunikation (`AN_()` über `focusProd()`).
+- Neuer DISG-Modus **„Ganz für einen Typ“**. **4 DISG-Fassungen anlegen** erzeugt aus einem Produkt vier verknüpfte Fassungen (D, I, S, G). Jede hat ihre eigene Kommunikation und baut auf dem Original auf (Steckbrief, Seitenplan, Exposés werden übernommen, Texte entstehen je Fassung neu).
+
 ## Entwicklung
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.
