@@ -167,6 +167,20 @@ Vierter Einrichtungsschritt (⚙ Ansprache, intern Schritt 9, in der Navigation 
 - **Ansprache-Coach** (neuer Agent): schlägt Einstellungen für die Zielgruppe vor, prüft Texte im Wirkungscheck, schreibt sie nach den Vorgaben um.
 - Technik: `stand.ansprache`; Kurzfassung in jedem Agenten-Kontext (`anspracheKurz`), Detailvorgabe je Aufgabe (`anspracheText(bereich, kapitel)`) im Texter und im Cockpit (`bereichOf`).
 
+## Markenwerkstatt: neues Markenkit entwickeln (ab 06.12.2026)
+
+⚙ Marke beginnt mit einer Wahl:
+
+- **Vorhandenes Markenkit eintragen** – das bisherige Formular (Farben, Schriften, Signatur, Regeln) plus Boards.
+- **Neues Markenkit entwickeln** – die Markenwerkstatt in vier Schritten:
+  1. **Briefing**: Name, wofür, Zielgruppe, Markenwerte (Auswahl), Symbole, was gefällt / was nicht, Inspirations-Boards (Bilder werden der KI mitgegeben).
+  2. **Drei Richtungen** vom Markenentwickler: Name, Gefühl, 4–5 Farben mit Rolle, Schriftpaar (kuratierte Google-Schriften, live angezeigt), Bildsprache, Claim. Feedback „Überarbeiten“.
+  3. **Logo-Entwürfe** vom neuen Agenten Logo-Designer als SVG (Wortmarke, Bild-Wort-Marke, Signet, Monogramm, Emblem), auf hell und dunkel, Favoriten, Download, Überarbeiten. SVG wird beim Anzeigen bereinigt (Whitelist).
+  4. **Übernehmen**: schreibt Farben (mit CMYK), Schriften, Claim und Regeln in `stand.brand`, legt die Boards „Logo-Entwürfe …“ und „Markenkit …“ (A4-Markenblatt) an und setzt das Logo-Board als Standard.
+- Logos sind Skizzen zur Abstimmung; die Reinzeichnung macht ein Designer.
+- Der Setzer bettet Markenschriften ein, wenn das `@fontsource`-Paket installiert ist; alle Schriften der Markenwerkstatt sind installiert.
+- Technik: Dokument `markenwerkstatt`, Baustein `app/src/03e-markenwerkstatt.js`.
+
 ## Entwicklung
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.

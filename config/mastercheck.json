@@ -1,7 +1,7 @@
 {
  "_hinweis": "Master-Check des ResonanzDesigners. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
  "stand": "06.12.2026",
- "runde": 7,
+ "runde": 8,
  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
  "dimensionen": [
   {
@@ -111,9 +111,10 @@
   {
    "id": "marke",
    "name": "Gestaltung & Marke",
-   "note": 7,
+   "note": 8,
    "kurz": "Brand-Kit, Gestaltungsboards mit Originaldateien, eigene Formate und Boxen fließen in Seiten, Vorschauen und Agenten-Aufträge. Covers und Poster sind noch Entwürfe.",
    "befunde": [
+    "Neu: Markenwerkstatt entwickelt ein Markenkit von Grund auf (Richtungen, Farben, Schriften, Logo-Entwürfe) und legt passende Boards an. Der Setzer bettet die Markenschriften ein.",
     "Neu: Gestaltungsboards je Zweck (Logos, Fotos, Icons, Figuren, Flipcharts, Vorlagen, Stilelemente) mit Originaldateien. Der Art Director liest Boards per Bild-KI aus; Standard-Boards gelten für alle Agenten, im Cockpit je Station zusätzlich wählbar. Logo und Autorenfoto erscheinen in Flyer- und Cover-Vorschau.",
     "Neu: eigene Formate (A3 bis A0, Spielkarten, Postkarten, beliebige Maße) im Studio und im Setzer, eigene Boxen mit Kürzel.",
     "Neu: CMYK-Werte, Sonderfarben und Druckprofil im Brand-Kit, mit Prüfung von Farbauftrag und Text aus vier Farben. Der Setzer schreibt die festgelegten CMYK-Werte exakt in die Druck-PDF (--cmyk), mit Endformat- und Beschnittrahmen (TrimBox/BleedBox).",
@@ -210,6 +211,12 @@
    "datum": "06.12.2026",
    "schnitt": "6,0",
    "notiz": "Umbenennung in ResonanzDesigner. Neuer Einrichtungsschritt Ansprache (VAKOG, DISG, BASF-WEG, NLP, Textformeln, Fernrohr) mit Ansprache-Coach. KI-Steuerung 6 → 7."
+  },
+  {
+   "runde": 8,
+   "datum": "06.12.2026",
+   "schnitt": "6,1",
+   "notiz": "Markenwerkstatt: neues Markenkit mit KI entwickeln oder vorhandenes eintragen. Logo-Designer als neuer Agent. Gestaltung & Marke 7 → 8."
   }
  ]
 }

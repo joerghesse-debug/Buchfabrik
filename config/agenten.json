@@ -528,6 +528,21 @@
           ]
         },
         {
+          "id": "logodesigner",
+          "name": "Logo-Designer",
+          "aufgabe": "Zeichnet Logo-Skizzen als SVG zur gewählten Markenrichtung: Wortmarke, Bild- und Wortmarke, Signet, Monogramm, Emblem.",
+          "kann": [
+            "Zeichnet mehrere Logo-Arten passend zu Farben und Schriften",
+            "Überarbeitet Favoriten nach deiner Rückmeldung",
+            "Achtet darauf, dass Zeichen klein und einfarbig funktionieren"
+          ],
+          "arbeitsweise": "Arbeitet mit einfachen, klaren Formen und nur mit den Farben und Schriften der gewählten Markenrichtung.",
+          "grenzen": "Liefert Skizzen, keine Reinzeichnung. Für Druck und Markenanmeldung arbeitet eine Designerin das Favoriten-Logo aus; vorher prüft die Titel- und Markenrecherche ähnliche Zeichen.",
+          "schritte": [
+            1
+          ]
+        },
+        {
           "id": "illustrator",
           "name": "Illustrator",
           "aufgabe": "Comics, Flipcharts, Bildwelten; Personen immer vom Originalfoto aus.",

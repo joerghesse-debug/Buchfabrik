@@ -59,6 +59,12 @@ Ergebnisse der Code-Durchsicht:
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
 
+## Runde 8 (06.12.2026): Schnitt 6,1
+
+- **Markenwerkstatt** unter ⚙ Marke: Wahl zwischen vorhandenem Markenkit und neuer Entwicklung. Briefing → drei Richtungen (Farben, Schriften, Bildsprache, Claim) → Logo-Entwürfe als SVG → Übernehmen ins Markenkit samt Boards „Logo-Entwürfe“ und „Markenkit“.
+- **Setzer** bettet jetzt auch die gewählten Markenschriften ein (32 weitere Schriften installiert).
+- Noten: Gestaltung & Marke 7 → 8. Offen: Logo-Qualität mit der echten KI prüfen; Logos bleiben Skizzen für einen Designer.
+
 ## Runde 7 (06.12.2026): Schnitt 6,0
 
 - **Neuer Name:** ResonanzDesigner, Teil der Resonanz-Familie.

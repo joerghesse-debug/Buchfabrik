@@ -36,14 +36,24 @@ const face = (fam, pkg, file, w, st = 'normal') => {
   const p = path.join(fdir(pkg), file);
   return fs.existsSync(p) ? `@font-face{font-family:"${fam}";font-weight:${w};font-style:${st};src:url("data:font/woff2;base64,${fs.readFileSync(p).toString('base64')}") format("woff2")}` : '';
 };
-const FONTS = [
+// Markenschriften aus dem Stand (z. B. aus der Markenwerkstatt) zusätzlich einbetten,
+// sofern das passende @fontsource-Paket installiert ist.
+const pkgOf = n => String(n || '').trim().toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/ +/g, '-');
+const marke = [stand.brand?.schrift1, stand.brand?.schrift2].map(f => String(f || '').replace(/[^\w \-]/g, '').trim()).filter(Boolean);
+const FLISTE = [
   ['Manrope', 'manrope', [600, 700, 800]],
   ['Source Sans 3', 'source-sans-3', [400, 600, 700]],
   ['Caveat', 'caveat', [600]]
-].flatMap(([fam, pkg, ws]) => ws.flatMap(w => [
+];
+for (const f of marke) {
+  if (FLISTE.some(x => x[0] === f)) continue;
+  if (fs.existsSync(fdir(pkgOf(f)))) FLISTE.push([f, pkgOf(f), [400, 600, 700, 800]]);
+  else console.warn(`Hinweis: Schrift „${f}“ ist im Setzer nicht installiert (npm i @fontsource/${pkgOf(f)}). Ersatzschrift wird verwendet.`);
+}
+const FONTS = FLISTE.flatMap(([fam, pkg, ws]) => ws.flatMap(w => [
   face(fam, pkg, `${pkg}-latin-${w}-normal.woff2`, w),
   face(fam, pkg, `${pkg}-latin-ext-${w}-normal.woff2`, w),
-  pkg === 'source-sans-3' ? face(fam, pkg, `${pkg}-latin-${w}-italic.woff2`, w, 'italic') : ''
+  pkg !== 'manrope' && pkg !== 'caveat' ? face(fam, pkg, `${pkg}-latin-${w}-italic.woff2`, w, 'italic') : ''
 ])).join('\n');
 
 const seiten = Satz.kapitel(stand, {
