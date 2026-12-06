@@ -2,7 +2,7 @@
 /* Buchfabrik Setzer: Kapitel → druckfertige PDF
    Aufruf:
      node setzen.js --stand stand.json --kapitel ../beispiele/kapitel-1-1.json --out kapitel.pdf
-       [--format a5]        Endformat überschreiben (a4, a5, s1352, s1219, s1522, s1724, a6)
+       [--format a5]        Endformat überschreiben (a4, a5, s1352, s1219, s1522, s1724, a6 oder eigenes Format f_… aus stand.formate)
        [--vorschau ordner]  zusätzlich PNG je Seite (Korrektur am Bildschirm)
        [--beschnitt-zeigen] Beschnittzone und Schnittkante einzeichnen (nur Korrekturabzug!)
        [--cmyk]             Druck-PDF in CMYK: Brand-Farben exakt mit den CMYK-Werten aus dem Brand-Kit,
@@ -26,6 +26,7 @@ const stand = JSON.parse(fs.readFileSync(arg('stand', path.join(ROOT, 'beispiele
 const kap = JSON.parse(fs.readFileSync(arg('kapitel', path.join(ROOT, 'beispiele/kapitel-1-1.json')), 'utf8'));
 const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/gestaltung.json'), 'utf8'));
 const out = arg('out', 'kapitel.pdf');
+Satz.eigene(stand, G);
 if (arg('format')) stand.layout = { ...(stand.layout || {}), format: arg('format') };
 const F = Satz.format(stand);
 

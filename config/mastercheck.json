@@ -1,200 +1,208 @@
 {
-  "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
-  "stand": "05.12.2026",
-  "runde": 5,
-  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
-  "dimensionen": [
-    {
-      "id": "technik",
-      "name": "Technische Qualität",
-      "note": 7,
-      "kurz": "Stabil und sparsamer beim Laden. Große Inhalte liegen in eigenen Dokumenten. Es gibt sechs Testskripte, sie laufen aber nicht automatisch.",
-      "befunde": [
-        "Neu: Der Quelltext ist in 15 Bausteine aufgeteilt (app/src). tools/einbetten.py baut daraus die Studio-Datei, tools/pruefen.sh baut und führt alle 7 Tests aus.",
-        "Behoben: Der Stand lag in einem einzigen Dokument (Grenze 256 KB). Mit 15 bis 20 Büchern samt Exposés wäre das Speichern dauerhaft gescheitert. Exposés, Kapitelziele, Konzept und Sketche liegen jetzt in eigenen Dokumenten; alte Daten werden beim ersten Speichern automatisch umgezogen.",
-        "Behoben: Beim Start wurden alle Dokumente geladen, also auch alle Kapiteltexte und Manuskripte. Jetzt lädt das Studio nur, was es braucht, parallel. Je mehr Inhalte du hast, desto größer der Unterschied.",
-        "Behoben: Gelöschte Produkte ließen Texte, Cockpit-Entwürfe und Manuskripte als Datenmüll zurück. Jetzt wird alles mitgelöscht. Produkte mit Inhalt fragen vorher nach.",
-        "Alle Ansichten laufen ohne Fehler auf Desktop und mit 390 px Breite (Browsertests mit nachgebildeter KI).",
-        "Speichern pro Nutzer funktioniert; du hast es im Konto bestätigt. Produkt-Inhalte liegen in eigenen Dokumenten (prod-…).",
-        "Die Studio-Datei ist rund 245 KB groß, und alles steckt in einer Datei. Jede Änderung kann Nebenwirkungen haben.",
-        "Die Druck-PDF entsteht nur über den Setzer im Chat, nicht per Knopf im Studio.",
-        "Word- und PDF-Lesen lädt Bibliotheken aus dem Netz (cdnjs). Getestet mit lokalen Kopien. Ob sie in der App auf dem iPhone laden, ist ungeprüft. Text einfügen geht immer.",
-        "Sechs Testskripte im Repository (tests/), darunter ein Speichertest mit 16 Büchern und Altdaten. Sie laufen nicht automatisch."
-      ],
-      "gelb": "Keine Fehler in der Konsole, Speichern bestätigt, alle Schritte auf dem iPhone bedienbar.",
-      "gruen": "Testpaket im Repository, das vor jeder Veröffentlichung läuft; Ende-zu-Ende-Test im echten Konto; Export aller Daten als Sicherung; PDF-Erzeugung ohne Umweg über den Chat.",
-      "naechste": [
-        "pruefen.sh fest vor jeder Veröffentlichung ausführen (macht Claude), später als GitHub-Action."
-      ]
-    },
-    {
-      "id": "inhalt",
-      "name": "Inhaltliche Qualität",
-      "note": 4,
-      "kurz": "Die Regeln gegen erfundene Fakten und KI-Floskeln stehen. Ein echter, geprüfter Text fehlt noch.",
-      "befunde": [
-        "Kein einziges Kapitel und kein Produkt in deinem Konto hat bisher einen freigegebenen KI-Text.",
-        "Dein Stilprofil (Ansprache, Textproben, No-Go-Liste) ist leer. Ohne Textproben klingen Texte zwangsläufig allgemeiner.",
-        "Belegpflicht ist in den Anweisungen verankert, aber Quellen prüft im Studio niemand automatisch. Web-Recherche geht nur über den Chat.",
-        "Die neue Lektoratsrunde prüft mit fünf Rollen, setzt aber keine Korrekturen selbst um. Das ist bewusst so, kostet dich aber Zeit.",
-        "Neu: Bei halbfertigen Büchern arbeitet der Texter auf deinem vorhandenen Text auf. Das senkt das Risiko, dass etwas erfunden wird. Ob der Ton danach nach dir klingt, ist ungeprüft."
-      ],
-      "gelb": "Stilprofil mit mindestens 3 echten Textproben; ein Kapitel, das du als 'klingt nach mir' freigibst; jede Studie mit Quelle.",
-      "gruen": "Drei Kapitel und zwei Nicht-Buch-Produkte von dir freigegeben, Lektoratsrunde ohne schweren Befund, Faktenliste mit geprüften Quellen, Testleser-Rückmeldung eingeholt.",
-      "naechste": [
-        "Stilprofil ausfüllen: 3 Textproben aus deinen Newslettern oder WhatsApp-Impulsen einfügen.",
-        "Kapitel 1.1 mit dem Texter schreiben, Lektoratsrunde laufen lassen, Ergebnis bewerten.",
-        "Web-Recherche für Modul Anker im Chat beauftragen."
-      ]
-    },
-    {
-      "id": "ki",
-      "name": "KI-Funktionalität",
-      "note": 6,
-      "kurz": "Benannte Agenten auf jeder Station, trainierbar. Die neuen Cockpit-Aufträge sind nur mit nachgebildeter KI getestet.",
-      "befunde": [
-        "43 Agenten mit Profil, Regeln und Beispielen; jeder bekommt sein Profil und deine Trainingsregeln bei jedem Auftrag mit.",
-        "Jede Station: Briefing, Entwurf, Rückmeldung, Überarbeitung, Freigabe. Handänderungen bleiben bei der Überarbeitung erhalten.",
-        "Die Vorschauen (Folien, Poster, Flyer, Serie, Cover) verlassen sich darauf, dass die KI den vorgegebenen Aufbau einhält. Weicht sie ab, sieht die Vorschau leer oder schief aus. Der Text bleibt aber immer bearbeitbar.",
-        "Die KI im Studio kann nicht im Internet suchen. Marktdaten, Titelfreiheit und Preise sind deshalb Wissen der KI oder Recherche im Chat.",
-        "Die Kapitel-Zuordnung durch die KI sieht nur Titel und Anfang jedes Abschnitts. Bei unklaren Überschriften kann sie danebenliegen, deshalb lässt sie sich von Hand korrigieren."
-      ],
-      "gelb": "Jede Station liefert in deinem Konto einen brauchbaren Entwurf; Überarbeiten verändert gezielt nur das Gewünschte.",
-      "gruen": "Bei 10 echten Aufträgen hält die KI den Aufbau ein; trainierte Regeln wirken nachweisbar; Recherche-Ergebnisse fließen automatisch ins Material.",
-      "naechste": [
-        "Im Konto je einen Entwurf für Flyer, Poster, Folien und Tagesimpulse erstellen und mir Abweichungen melden.",
-        "Vorschau robuster machen, falls die KI vom Aufbau abweicht (nach den ersten echten Ergebnissen)."
-      ]
-    },
-    {
-      "id": "prozess",
-      "name": "Prozess-Vollständigkeit",
-      "note": 7,
-      "kurz": "Alle 15 Phasen haben jetzt eine Arbeitsfläche. Umschlag-PDF und Upload fehlen.",
-      "befunde": [
-        "Neu: Der Ablauf beginnt mit der Ideenwerkstatt. Kern und Zielgruppe, Vorher–Nachher, Sammeln, Recherche und Ideenpapier kommen vor jeder Produktentscheidung. Einrichtung (Mandant, Marke, Gestaltung) ist davon getrennt.",
-        "Neu: Station Vorlage. Vorhandene Manuskripte (Word, PDF, Text, eingefügt) werden gegliedert, Kapiteln zugeordnet und von Kapitel-Architekt und Texter als Grundlage genutzt.",
-        "Neu im Cockpit: Markt & Titel, Lektorat, Cover & Umschlag, Veröffentlichung, Vermarktung, für jede Produktart.",
-        "Bücher: Konzept, Kapitelwerkstatt, Texter, Satz und Innenteil-PDF sind durchgängig.",
-        "Es fehlt die druckfertige Umschlag-PDF mit Rückenbreite. Die Vorschau ist schematisch.",
-        "ISBN-Kauf, VLB-Meldung und Upload zu KDP oder BoD macht weiterhin der Mensch. Das Studio liefert Daten und Checkliste.",
-        "Eine Kalkulation je Produkt (Druckkosten, Marge, Honorar) fehlt.",
-        "Neu: Übersicht über alle Produkte und Stationen mit „Als Nächstes“, direkt anspringbar."
-      ],
-      "gelb": "Jede Phase hat eine Arbeitsfläche mit Freigabe.",
-      "gruen": "Ein Buch läuft komplett durch bis zu Innenteil- und Umschlag-PDF; Kalkulation je Produkt; Freigabe-Übersicht über alle Produkte.",
-      "naechste": [
-        "Umschlag-PDF im Setzer (Rückenbreite aus Seitenzahl und Papier).",
-        "Kalkulation in der Station Veröffentlichung."
-      ]
-    },
-    {
-      "id": "bedienung",
-      "name": "Bedienbarkeit (iPhone)",
-      "note": 6,
-      "kurz": "Klarer Ablauf: erst Idee, dann Produkt. Reifegrad und Übersicht zeigen, was fehlt. Von dir noch nicht auf dem iPhone erprobt.",
-      "befunde": [
-        "Neu: Schritte nummeriert nach Ablauf (1 Idee bis 6 Satz), Einrichtung mit Zahnrad abgesetzt. Reifegrad-Anzeige in der Ideenwerkstatt.",
-        "Neu: Kapiteltexte haben Fassungen. Vor jedem Neuschreiben, Kürzen und Wiederherstellen wird automatisch gesichert.",
-        "Bisher: 'Je Modul' legte bei jedem Tipp alles neu an. Dadurch gibt es in deinem Konto rund 96 doppelte Produkte. Jetzt wird nur noch Fehlendes angelegt, und ein Knopf entfernt Doppelte.",
-        "Bisher gab es für die meisten Produktarten keinen Ort zum Arbeiten. Jetzt hat jedes Produkt den Knopf Öffnen und kommt damit ins Cockpit.",
-        "Neun Schritte passen auf dem iPhone nicht nebeneinander; die Leiste muss seitlich gewischt werden.",
-        "Lange Seiten mit vielen Feldern; Diktat geht auf dem iPhone über das Tastatur-Mikrofon."
-      ],
-      "gelb": "Du kannst jedes Produkt auf dem iPhone anlegen, öffnen und eine Station bis zur Freigabe bearbeiten.",
-      "gruen": "Eine Person ohne Einweisung schafft ein Produkt von Anlegen bis Freigabe ohne Hilfe; nichts doppelt; jeder Knopf erklärt, was er tut.",
-      "naechste": [
-        "Du: Doppelte entfernen, ein Produkt anlegen, öffnen, eine Station freigeben, Rückmeldung geben."
-      ]
-    },
-    {
-      "id": "marke",
-      "name": "Gestaltung & Marke",
-      "note": 6,
-      "kurz": "Brand-Kit fließt in Seiten und Vorschauen. Covers und Poster sind noch einfache Entwürfe, keine fertige Gestaltung.",
-      "befunde": [
-        "Neu: CMYK-Werte, Sonderfarben und Druckprofil im Brand-Kit, mit Prüfung von Farbauftrag und Text aus vier Farben. Der Setzer schreibt die festgelegten CMYK-Werte exakt in die Druck-PDF (--cmyk), mit Endformat- und Beschnittrahmen (TrimBox/BleedBox).",
-        "Farben und Schriften aus dem Brand-Kit steuern Buchseiten, Flyer, Poster, Folien und Serienkarten.",
-        "Die Seitengestaltung der Bücher ist durchdacht (Boxen, Flipchart, Signatur 'Lotsentipp').",
-        "Cover-, Flyer- und Postervorschau sind einfache Vorlagen. Eine Grafikerin würde sie überarbeiten.",
-        "Bilder entstehen nicht im Studio; es gibt Bildideen und Motivbeschreibungen.",
-        "Reihenoptik über alle 8 Impulsbücher ist nicht festgelegt.",
-        "Ohne das ICC-Profil der Druckerei rechnet der Setzer Grautöne und Bilder mit einem allgemeinen Profil um. Das ist nur ein Richtwert. Eine PDF/X-Datei mit eingebettetem Ausgabeprofil entsteht noch nicht."
-      ],
-      "gelb": "Alle Produkte zeigen Marke und Farben einheitlich.",
-      "gruen": "Reihenoptik festgelegt; Cover-Vorlage, die als Thumbnail bei Amazon lesbar ist; Druckdaten für Flyer und Poster mit Beschnitt; alle Markenfarben mit festgelegten CMYK-Werten; PDF/X mit Ausgabeprofil der Druckerei.",
-      "naechste": [
-        "CMYK-Werte aus deinem Corporate Design eintragen (oder von der Grafikerin), Druckprofil mit der Druckerei klären, ICC-Profil der Druckerei hinterlegen.",
-        "Reihenoptik der Impulsbücher festlegen (Markenentwickler + Art Director).",
-        "Flyer und Poster über den Setzer mit Beschnitt als PDF."
-      ]
-    },
-    {
-      "id": "vertrieb",
-      "name": "Vertrieb & Vermarktung",
-      "note": 5,
-      "kurz": "Plan, Ableitungen und WhatsApp-Serie sind da. Kein Kanal ist direkt angebunden, Ergebnisse werden nicht gemessen.",
-      "befunde": [
-        "Vermarktungsplan je Produkt mit Launch-Wochen, Kanälen und Beispielbeiträgen.",
-        "Aus jedem Produkt lassen sich Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar ableiten und verknüpfen.",
-        "Tagesimpulse als Tabelle (CSV) mit Datum; WhatsApp selbst kann das Studio nicht befüllen. Du überträgst die Texte in deinen Kalender.",
-        "Keine Verbindung zu Amazon, Shop, Newsletter oder CRM; keine Kennzahlen."
-      ],
-      "gelb": "Für jedes Produkt gibt es Plan, Texte und Material für mindestens zwei Kanäle.",
-      "gruen": "Produkttreppe endet nachweisbar im Angebot (Seminar, Beratung); jedes Produkt hat einen Handlungsaufruf mit QR oder Link; Kennzahlen werden erfasst.",
-      "naechste": [
-        "Je Produkt einen Handlungsaufruf (QR, Link) festlegen.",
-        "Kennzahlenblatt je Launch."
-      ]
-    },
-    {
-      "id": "reife",
-      "name": "Produktreife & Mandantenfähigkeit",
-      "note": 5,
-      "kurz": "Für dich nutzbar, mit Sicherung und sauberem Löschen. Für weitere Mandanten fehlen Rollen und gemeinsame Arbeit.",
-      "befunde": [
-        "Daten liegen pro angemeldetem Nutzer getrennt; mehrere Projekte sind möglich.",
-        "Keine Rollen (Autor, Lektor, Grafik), keine gemeinsame Arbeit an einem Projekt, keine Freigabe durch Dritte.",
-        "Neu: Datensicherung als Datei (herunterladen und wieder einspielen). Ideen und Projekte lassen sich mit allen Inhalten löschen."
-      ],
-      "gelb": "Ein zweiter Mandant kann allein starten; Daten lassen sich sichern.",
-      "gruen": "Rollen und gemeinsame Projekte; Versionen und Wiederherstellen; Mandanten-Vorlagen; Datenschutz geklärt.",
-      "naechste": [
-        "Rollen und gemeinsame Projekte für weitere Mandanten.",
-        "Datenschutz klären (wo liegen Daten, wer sieht sie)."
-      ]
-    }
-  ],
-  "verlauf": [
-    {
-      "runde": 1,
-      "datum": "04.12.2026",
-      "schnitt": "5,4",
-      "notiz": "Erster Master-Check nach Einbau von Produkt-Cockpit, 19 Produktarten und Ampeln."
-    },
-    {
-      "runde": 2,
-      "datum": "04.12.2026",
-      "schnitt": "5,4",
-      "notiz": "Manuskript-Import (Station Vorlage) ergänzt. Noten unverändert, weil echte Ergebnisse in deinem Konto noch fehlen."
-    },
-    {
-      "runde": 3,
-      "datum": "04.12.2026",
-      "schnitt": "5,4",
-      "notiz": "Druckfarben (CMYK, Sonderfarben, Druckprofil) im Brand-Kit; Setzer erzeugt CMYK-PDF. Gestaltung bleibt 6, bis echte Werte eingetragen sind und eine Druckerei das Ergebnis bestätigt hat."
-    },
-    {
-      "runde": 4,
-      "datum": "05.12.2026",
-      "schnitt": "5,5",
-      "notiz": "Code-Durchsicht: Speichergrenze behoben (Auslagerung), schnellerer Start, Löschen mit Rückfrage und Aufräumen, Manuskript parallel laden. Technik 6 → 7."
-    },
-    {
-      "runde": 5,
-      "datum": "05.12.2026",
-      "schnitt": "5,8",
-      "notiz": "Ideenwerkstatt als erster Schritt, Fassungen, Datensicherung, Projekt löschen, Übersicht, Quelltext in Bausteine aufgeteilt. Bedienbarkeit 5 → 6, Reife 4 → 5."
-    }
-  ]
+ "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
+ "stand": "06.12.2026",
+ "runde": 6,
+ "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
+ "dimensionen": [
+  {
+   "id": "technik",
+   "name": "Technische Qualität",
+   "note": 7,
+   "kurz": "Stabil und sparsamer beim Laden. Große Inhalte liegen in eigenen Dokumenten. Es gibt sechs Testskripte, sie laufen aber nicht automatisch.",
+   "befunde": [
+    "Neu: Der Quelltext ist in 15 Bausteine aufgeteilt (app/src). tools/einbetten.py baut daraus die Studio-Datei, tools/pruefen.sh baut und führt alle 7 Tests aus.",
+    "Behoben: Der Stand lag in einem einzigen Dokument (Grenze 256 KB). Mit 15 bis 20 Büchern samt Exposés wäre das Speichern dauerhaft gescheitert. Exposés, Kapitelziele, Konzept und Sketche liegen jetzt in eigenen Dokumenten; alte Daten werden beim ersten Speichern automatisch umgezogen.",
+    "Behoben: Beim Start wurden alle Dokumente geladen, also auch alle Kapiteltexte und Manuskripte. Jetzt lädt das Studio nur, was es braucht, parallel. Je mehr Inhalte du hast, desto größer der Unterschied.",
+    "Behoben: Gelöschte Produkte ließen Texte, Cockpit-Entwürfe und Manuskripte als Datenmüll zurück. Jetzt wird alles mitgelöscht. Produkte mit Inhalt fragen vorher nach.",
+    "Alle Ansichten laufen ohne Fehler auf Desktop und mit 390 px Breite (Browsertests mit nachgebildeter KI).",
+    "Speichern pro Nutzer funktioniert; du hast es im Konto bestätigt. Produkt-Inhalte liegen in eigenen Dokumenten (prod-…).",
+    "Die Studio-Datei ist rund 245 KB groß, und alles steckt in einer Datei. Jede Änderung kann Nebenwirkungen haben.",
+    "Die Druck-PDF entsteht nur über den Setzer im Chat, nicht per Knopf im Studio.",
+    "Word- und PDF-Lesen lädt Bibliotheken aus dem Netz (cdnjs). Getestet mit lokalen Kopien. Ob sie in der App auf dem iPhone laden, ist ungeprüft. Text einfügen geht immer.",
+    "Sechs Testskripte im Repository (tests/), darunter ein Speichertest mit 16 Büchern und Altdaten. Sie laufen nicht automatisch."
+   ],
+   "gelb": "Keine Fehler in der Konsole, Speichern bestätigt, alle Schritte auf dem iPhone bedienbar.",
+   "gruen": "Testpaket im Repository, das vor jeder Veröffentlichung läuft; Ende-zu-Ende-Test im echten Konto; Export aller Daten als Sicherung; PDF-Erzeugung ohne Umweg über den Chat.",
+   "naechste": [
+    "pruefen.sh fest vor jeder Veröffentlichung ausführen (macht Claude), später als GitHub-Action."
+   ]
+  },
+  {
+   "id": "inhalt",
+   "name": "Inhaltliche Qualität",
+   "note": 4,
+   "kurz": "Die Regeln gegen erfundene Fakten und KI-Floskeln stehen. Ein echter, geprüfter Text fehlt noch.",
+   "befunde": [
+    "Kein einziges Kapitel und kein Produkt in deinem Konto hat bisher einen freigegebenen KI-Text.",
+    "Dein Stilprofil (Ansprache, Textproben, No-Go-Liste) ist leer. Ohne Textproben klingen Texte zwangsläufig allgemeiner.",
+    "Belegpflicht ist in den Anweisungen verankert, aber Quellen prüft im Studio niemand automatisch. Web-Recherche geht nur über den Chat.",
+    "Die neue Lektoratsrunde prüft mit fünf Rollen, setzt aber keine Korrekturen selbst um. Das ist bewusst so, kostet dich aber Zeit.",
+    "Neu: Bei halbfertigen Büchern arbeitet der Texter auf deinem vorhandenen Text auf. Das senkt das Risiko, dass etwas erfunden wird. Ob der Ton danach nach dir klingt, ist ungeprüft."
+   ],
+   "gelb": "Stilprofil mit mindestens 3 echten Textproben; ein Kapitel, das du als 'klingt nach mir' freigibst; jede Studie mit Quelle.",
+   "gruen": "Drei Kapitel und zwei Nicht-Buch-Produkte von dir freigegeben, Lektoratsrunde ohne schweren Befund, Faktenliste mit geprüften Quellen, Testleser-Rückmeldung eingeholt.",
+   "naechste": [
+    "Stilprofil ausfüllen: 3 Textproben aus deinen Newslettern oder WhatsApp-Impulsen einfügen.",
+    "Kapitel 1.1 mit dem Texter schreiben, Lektoratsrunde laufen lassen, Ergebnis bewerten.",
+    "Web-Recherche für Modul Anker im Chat beauftragen."
+   ]
+  },
+  {
+   "id": "ki",
+   "name": "KI-Funktionalität",
+   "note": 6,
+   "kurz": "Benannte Agenten auf jeder Station, trainierbar. Die neuen Cockpit-Aufträge sind nur mit nachgebildeter KI getestet.",
+   "befunde": [
+    "43 Agenten mit Profil, Regeln und Beispielen; jeder bekommt sein Profil und deine Trainingsregeln bei jedem Auftrag mit.",
+    "Jede Station: Briefing, Entwurf, Rückmeldung, Überarbeitung, Freigabe. Handänderungen bleiben bei der Überarbeitung erhalten.",
+    "Die Vorschauen (Folien, Poster, Flyer, Serie, Cover) verlassen sich darauf, dass die KI den vorgegebenen Aufbau einhält. Weicht sie ab, sieht die Vorschau leer oder schief aus. Der Text bleibt aber immer bearbeitbar.",
+    "Die KI im Studio kann nicht im Internet suchen. Marktdaten, Titelfreiheit und Preise sind deshalb Wissen der KI oder Recherche im Chat.",
+    "Die Kapitel-Zuordnung durch die KI sieht nur Titel und Anfang jedes Abschnitts. Bei unklaren Überschriften kann sie danebenliegen, deshalb lässt sie sich von Hand korrigieren."
+   ],
+   "gelb": "Jede Station liefert in deinem Konto einen brauchbaren Entwurf; Überarbeiten verändert gezielt nur das Gewünschte.",
+   "gruen": "Bei 10 echten Aufträgen hält die KI den Aufbau ein; trainierte Regeln wirken nachweisbar; Recherche-Ergebnisse fließen automatisch ins Material.",
+   "naechste": [
+    "Im Konto je einen Entwurf für Flyer, Poster, Folien und Tagesimpulse erstellen und mir Abweichungen melden.",
+    "Vorschau robuster machen, falls die KI vom Aufbau abweicht (nach den ersten echten Ergebnissen)."
+   ]
+  },
+  {
+   "id": "prozess",
+   "name": "Prozess-Vollständigkeit",
+   "note": 7,
+   "kurz": "Alle 15 Phasen haben jetzt eine Arbeitsfläche. Umschlag-PDF und Upload fehlen.",
+   "befunde": [
+    "Neu: Der Ablauf beginnt mit der Ideenwerkstatt. Kern und Zielgruppe, Vorher–Nachher, Sammeln, Recherche und Ideenpapier kommen vor jeder Produktentscheidung. Einrichtung (Mandant, Marke, Gestaltung) ist davon getrennt.",
+    "Neu: Station Vorlage. Vorhandene Manuskripte (Word, PDF, Text, eingefügt) werden gegliedert, Kapiteln zugeordnet und von Kapitel-Architekt und Texter als Grundlage genutzt.",
+    "Neu im Cockpit: Markt & Titel, Lektorat, Cover & Umschlag, Veröffentlichung, Vermarktung, für jede Produktart.",
+    "Bücher: Konzept, Kapitelwerkstatt, Texter, Satz und Innenteil-PDF sind durchgängig.",
+    "Es fehlt die druckfertige Umschlag-PDF mit Rückenbreite. Die Vorschau ist schematisch.",
+    "ISBN-Kauf, VLB-Meldung und Upload zu KDP oder BoD macht weiterhin der Mensch. Das Studio liefert Daten und Checkliste.",
+    "Eine Kalkulation je Produkt (Druckkosten, Marge, Honorar) fehlt.",
+    "Neu: Übersicht über alle Produkte und Stationen mit „Als Nächstes“, direkt anspringbar."
+   ],
+   "gelb": "Jede Phase hat eine Arbeitsfläche mit Freigabe.",
+   "gruen": "Ein Buch läuft komplett durch bis zu Innenteil- und Umschlag-PDF; Kalkulation je Produkt; Freigabe-Übersicht über alle Produkte.",
+   "naechste": [
+    "Umschlag-PDF im Setzer (Rückenbreite aus Seitenzahl und Papier).",
+    "Kalkulation in der Station Veröffentlichung."
+   ]
+  },
+  {
+   "id": "bedienung",
+   "name": "Bedienbarkeit (iPhone)",
+   "note": 6,
+   "kurz": "Klarer Ablauf: erst Idee, dann Produkt. Reifegrad und Übersicht zeigen, was fehlt. Von dir noch nicht auf dem iPhone erprobt.",
+   "befunde": [
+    "Neu: Schritte nummeriert nach Ablauf (1 Idee bis 6 Satz), Einrichtung mit Zahnrad abgesetzt. Reifegrad-Anzeige in der Ideenwerkstatt.",
+    "Neu: Kapiteltexte haben Fassungen. Vor jedem Neuschreiben, Kürzen und Wiederherstellen wird automatisch gesichert.",
+    "Bisher: 'Je Modul' legte bei jedem Tipp alles neu an. Dadurch gibt es in deinem Konto rund 96 doppelte Produkte. Jetzt wird nur noch Fehlendes angelegt, und ein Knopf entfernt Doppelte.",
+    "Bisher gab es für die meisten Produktarten keinen Ort zum Arbeiten. Jetzt hat jedes Produkt den Knopf Öffnen und kommt damit ins Cockpit.",
+    "Neun Schritte passen auf dem iPhone nicht nebeneinander; die Leiste muss seitlich gewischt werden.",
+    "Lange Seiten mit vielen Feldern; Diktat geht auf dem iPhone über das Tastatur-Mikrofon."
+   ],
+   "gelb": "Du kannst jedes Produkt auf dem iPhone anlegen, öffnen und eine Station bis zur Freigabe bearbeiten.",
+   "gruen": "Eine Person ohne Einweisung schafft ein Produkt von Anlegen bis Freigabe ohne Hilfe; nichts doppelt; jeder Knopf erklärt, was er tut.",
+   "naechste": [
+    "Du: Doppelte entfernen, ein Produkt anlegen, öffnen, eine Station freigeben, Rückmeldung geben."
+   ]
+  },
+  {
+   "id": "marke",
+   "name": "Gestaltung & Marke",
+   "note": 7,
+   "kurz": "Brand-Kit, Gestaltungsboards mit Originaldateien, eigene Formate und Boxen fließen in Seiten, Vorschauen und Agenten-Aufträge. Covers und Poster sind noch Entwürfe.",
+   "befunde": [
+    "Neu: Gestaltungsboards je Zweck (Logos, Fotos, Icons, Figuren, Flipcharts, Vorlagen, Stilelemente) mit Originaldateien. Der Art Director liest Boards per Bild-KI aus; Standard-Boards gelten für alle Agenten, im Cockpit je Station zusätzlich wählbar. Logo und Autorenfoto erscheinen in Flyer- und Cover-Vorschau.",
+    "Neu: eigene Formate (A3 bis A0, Spielkarten, Postkarten, beliebige Maße) im Studio und im Setzer, eigene Boxen mit Kürzel.",
+    "Neu: CMYK-Werte, Sonderfarben und Druckprofil im Brand-Kit, mit Prüfung von Farbauftrag und Text aus vier Farben. Der Setzer schreibt die festgelegten CMYK-Werte exakt in die Druck-PDF (--cmyk), mit Endformat- und Beschnittrahmen (TrimBox/BleedBox).",
+    "Farben und Schriften aus dem Brand-Kit steuern Buchseiten, Flyer, Poster, Folien und Serienkarten.",
+    "Die Seitengestaltung der Bücher ist durchdacht (Boxen, Flipchart, Signatur 'Lotsentipp').",
+    "Cover-, Flyer- und Postervorschau sind einfache Vorlagen. Eine Grafikerin würde sie überarbeiten.",
+    "Reihenoptik über alle 8 Impulsbücher ist nicht festgelegt.",
+    "Ohne das ICC-Profil der Druckerei rechnet der Setzer Grautöne und Bilder mit einem allgemeinen Profil um. Das ist nur ein Richtwert. Eine PDF/X-Datei mit eingebettetem Ausgabeprofil entsteht noch nicht.",
+    "Bilder werden noch nicht im Studio erzeugt oder montiert; Agenten beschreiben Motive nach den Boards. Ob die Bild-KI Boards zuverlässig ausliest, ist mit echten Boards noch nicht geprüft."
+   ],
+   "gelb": "Alle Produkte zeigen Marke und Farben einheitlich.",
+   "gruen": "Reihenoptik festgelegt; Cover-Vorlage, die als Thumbnail bei Amazon lesbar ist; Druckdaten für Flyer und Poster mit Beschnitt; alle Markenfarben mit festgelegten CMYK-Werten; PDF/X mit Ausgabeprofil der Druckerei.",
+   "naechste": [
+    "CMYK-Werte aus deinem Corporate Design eintragen (oder von der Grafikerin), Druckprofil mit der Druckerei klären, ICC-Profil der Druckerei hinterlegen.",
+    "Reihenoptik der Impulsbücher festlegen (Markenentwickler + Art Director).",
+    "Flyer und Poster über den Setzer mit Beschnitt als PDF."
+   ]
+  },
+  {
+   "id": "vertrieb",
+   "name": "Vertrieb & Vermarktung",
+   "note": 5,
+   "kurz": "Plan, Ableitungen und WhatsApp-Serie sind da. Kein Kanal ist direkt angebunden, Ergebnisse werden nicht gemessen.",
+   "befunde": [
+    "Vermarktungsplan je Produkt mit Launch-Wochen, Kanälen und Beispielbeiträgen.",
+    "Aus jedem Produkt lassen sich Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar ableiten und verknüpfen.",
+    "Tagesimpulse als Tabelle (CSV) mit Datum; WhatsApp selbst kann das Studio nicht befüllen. Du überträgst die Texte in deinen Kalender.",
+    "Keine Verbindung zu Amazon, Shop, Newsletter oder CRM; keine Kennzahlen."
+   ],
+   "gelb": "Für jedes Produkt gibt es Plan, Texte und Material für mindestens zwei Kanäle.",
+   "gruen": "Produkttreppe endet nachweisbar im Angebot (Seminar, Beratung); jedes Produkt hat einen Handlungsaufruf mit QR oder Link; Kennzahlen werden erfasst.",
+   "naechste": [
+    "Je Produkt einen Handlungsaufruf (QR, Link) festlegen.",
+    "Kennzahlenblatt je Launch."
+   ]
+  },
+  {
+   "id": "reife",
+   "name": "Produktreife & Mandantenfähigkeit",
+   "note": 5,
+   "kurz": "Für dich nutzbar, mit Sicherung und sauberem Löschen. Für weitere Mandanten fehlen Rollen und gemeinsame Arbeit.",
+   "befunde": [
+    "Daten liegen pro angemeldetem Nutzer getrennt; mehrere Projekte sind möglich.",
+    "Keine Rollen (Autor, Lektor, Grafik), keine gemeinsame Arbeit an einem Projekt, keine Freigabe durch Dritte.",
+    "Neu: Datensicherung als Datei (herunterladen und wieder einspielen). Ideen und Projekte lassen sich mit allen Inhalten löschen."
+   ],
+   "gelb": "Ein zweiter Mandant kann allein starten; Daten lassen sich sichern.",
+   "gruen": "Rollen und gemeinsame Projekte; Versionen und Wiederherstellen; Mandanten-Vorlagen; Datenschutz geklärt.",
+   "naechste": [
+    "Rollen und gemeinsame Projekte für weitere Mandanten.",
+    "Datenschutz klären (wo liegen Daten, wer sieht sie)."
+   ]
+  }
+ ],
+ "verlauf": [
+  {
+   "runde": 1,
+   "datum": "04.12.2026",
+   "schnitt": "5,4",
+   "notiz": "Erster Master-Check nach Einbau von Produkt-Cockpit, 19 Produktarten und Ampeln."
+  },
+  {
+   "runde": 2,
+   "datum": "04.12.2026",
+   "schnitt": "5,4",
+   "notiz": "Manuskript-Import (Station Vorlage) ergänzt. Noten unverändert, weil echte Ergebnisse in deinem Konto noch fehlen."
+  },
+  {
+   "runde": 3,
+   "datum": "04.12.2026",
+   "schnitt": "5,4",
+   "notiz": "Druckfarben (CMYK, Sonderfarben, Druckprofil) im Brand-Kit; Setzer erzeugt CMYK-PDF. Gestaltung bleibt 6, bis echte Werte eingetragen sind und eine Druckerei das Ergebnis bestätigt hat."
+  },
+  {
+   "runde": 4,
+   "datum": "05.12.2026",
+   "schnitt": "5,5",
+   "notiz": "Code-Durchsicht: Speichergrenze behoben (Auslagerung), schnellerer Start, Löschen mit Rückfrage und Aufräumen, Manuskript parallel laden. Technik 6 → 7."
+  },
+  {
+   "runde": 5,
+   "datum": "05.12.2026",
+   "schnitt": "5,8",
+   "notiz": "Ideenwerkstatt als erster Schritt, Fassungen, Datensicherung, Projekt löschen, Übersicht, Quelltext in Bausteine aufgeteilt. Bedienbarkeit 5 → 6, Reife 4 → 5."
+  },
+  {
+   "runde": 6,
+   "datum": "06.12.2026",
+   "schnitt": "5,9",
+   "notiz": "Eigene Produktarten, Gestaltungsboards mit Originaldateien und Bild-KI, eigene Formate und Boxen. Marke 6 → 7."
+  }
+ ]
 }

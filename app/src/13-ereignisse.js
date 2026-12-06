@@ -1,4 +1,4 @@
-$('form').addEventListener('change',e=>{const t=e.target;if(t.id==='dprof'){rerender();return}if(t.dataset&&t.dataset.idfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';idFiles(fs);return}if(t.dataset&&t.dataset.bkfile&&t.files&&t.files[0]){const f=t.files[0];t.value='';readBackup(f);return}if(t.dataset&&t.dataset.msfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';msFiles(fs)}});
+$('form').addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.bdfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';bdFiles(fs);return}if(t.id==='dprof'){rerender();return}if(t.dataset&&t.dataset.idfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';idFiles(fs);return}if(t.dataset&&t.dataset.bkfile&&t.files&&t.files[0]){const f=t.files[0];t.value='';readBackup(f);return}if(t.dataset&&t.dataset.msfile&&t.files&&t.files.length){const fs=[...t.files];t.value='';msFiles(fs)}});
 function setPath(path,v){const [o,k]=path.split('.');if(o==='p'){P()[k]=v}else S[o][k]=v}
 $('form').addEventListener('input',e=>{const t=e.target,p=P();
 if(t.dataset.kz){const path=t.dataset.kz,f=path.split('|').pop();setDeep(KZ(p),path,t.value);const st=stageOf(p,path);
@@ -25,6 +25,10 @@ if(t.dataset.msfile)return;
 if(t.dataset.ckfb!==undefined){ckFb[t.dataset.ckfb]=t.value;return}
 if(t.dataset.ckp){ck.pid=t.value;ck.msg='';return rerender()}
 if(t.dataset.ckk){ck.kap=t.value;return}
+if(t.dataset.bd){bdInput(t);return}
+if(t.dataset.bwahl){S.layout.bwahl=S.layout.bwahl||{};t.value?S.layout.bwahl[t.dataset.bwahl]=t.value:delete S.layout.bwahl[t.dataset.bwahl];persist();return}
+if(t.dataset.fm&&fmE){fmE[t.dataset.fm]=t.value;if(t.dataset.fm==='w'||t.dataset.fm==='h'){const e2=$('fm-pt');if(e2)e2.placeholder='automatisch: '+String(Satz.formatAus(fmE).pt).replace('.',',')+' pt'}return}
+if(t.dataset.bxe&&bxE){bxE[t.dataset.bxe]=t.value;return}
 if(t.dataset.pt&&ptE){const k=t.dataset.pt;if(k==='cover')ptE.cover=t.checked;else if(k==='formate')ptE.formate=t.value.split(',').map(v=>v.trim()).filter(Boolean);else ptE[k]=t.value;if(k==='art')rerender();return}
 
 if(t.dataset.kapz){const x=p.produkte.find(b=>b.id===kap.pid);x.kapbrief=x.kapbrief||{};x.kapbrief[t.dataset.kapz]=t.value;persist();return}
@@ -73,6 +77,9 @@ if(d.idrdel){const dd=IDD(p);if(dd){dd.recherche=dd.recherche.filter(x=>x.id!==d
 if(d.idpok){const dd=IDD(p);if(dd&&dd.papier.entwurf){dd.papier.status='frei';dd.papier.frei=new Date().toISOString();saveIDD(p);idw.msg='Ideenpapier freigegeben. Weiter zum Konzept.'}return rerender()}
 if(d.kzpap){const dd=IDX[p.id],st=KZ(p).idee;if(dd&&dd.papier.entwurf){st.briefing=dd.papier.entwurf;persist();kz.msg='Ideenpapier übernommen. Jetzt „KI-Entwurf erstellen“, um daraus das Projektkonzept zu machen.'}return rerender()}
 if(d.mc!==undefined){mcOpen=d.mc==='1';bkOpen=false;teamOpen=false;render();scrollTo(0,0);return}
+if(await bdClick(d))return;
+if(eoClick(d))return rerender();
+if(d.ckbd){const x=ckProd(),st=x&&SG(x,ck.st);if(st){st.boards=st.boards||[];const i=st.boards.indexOf(d.ckbd);i<0?st.boards.push(d.ckbd):st.boards.splice(i,1);savePD(x)}return rerender()}
 if(d.ptnew){ptE=ptNeu();ptMsg='';return rerender()}
 if(d.ptedit){const t=(S.typen||[]).find(x=>x.id===d.ptedit);if(t){ptE=JSON.parse(JSON.stringify(t));ptMsg=''}return rerender()}
 if(d.ptcancel){ptE=null;ptMsg='';return rerender()}

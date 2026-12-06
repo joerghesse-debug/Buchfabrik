@@ -286,6 +286,18 @@
     return [...t.querySelectorAll('.flow > *')].some(el => el.getBoundingClientRect().bottom > lim);
   }
 
-  const API = { kapitel, FORMATE, PRODUKTFORMAT, BESCHNITT, MM, SYNTAX, CSS, parse, seite, laeuftUeber, format: s => FORMATE[(s.layout || {}).format] || FORMATE.a5 };
+
+  // Eigene Formate und Boxen des Mandanten (stand.formate, stand.boxen) registrieren
+  function formatAus(f) {
+    const w = +f.w || 148, h = +f.h || 210, s = Math.min(w, h) / 148, r = x => Math.max(3, Math.min(60, Math.round(x * s)));
+    const auto = Math.max(7, Math.min(72, Math.round(9.5 * Math.pow(w * h / 31080, 0.35) * 2) / 2));
+    return { name: f.name || (w + ' × ' + h + ' mm'), w, h, innen: r(17), aussen: r(13), oben: r(12), unten: r(11), pt: +f.pt || auto, eigen: true };
+  }
+  function eigene(st, G) {
+    (st && st.formate || []).forEach(f => { FORMATE[f.id] = formatAus(f); PRODUKTFORMAT[f.name] = f.id; });
+    (st && st.boxen || []).forEach(b => { const k = String(b.kuerzel || '').toUpperCase().replace(/[^A-ZÄÖÜ]/g, ''); if (k) BOXKEYS[k] = b.id;
+      if (G && G.boxen && !G.boxen.some(x => x.id === b.id)) G.boxen.push({ id: b.id, name: b.name, symbol: b.symbol || '•', farbe: +b.farbe || 0, beispiel: b.beispiel || '', warum: b.warum || '' }); });
+  }
+  const API = { eigene, formatAus, BOXKEYS, kapitel, FORMATE, PRODUKTFORMAT, BESCHNITT, MM, SYNTAX, CSS, parse, seite, laeuftUeber, format: s => FORMATE[(s.layout || {}).format] || FORMATE.a5 };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.Satz = API;
 })(typeof window !== 'undefined' ? window : globalThis);

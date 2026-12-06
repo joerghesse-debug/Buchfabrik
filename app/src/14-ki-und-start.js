@@ -1,5 +1,5 @@
 let sample=null;
-function ctx(){const p=P();return `${p?'IDEE AUS DER IDEENWERKSTATT:\n'+ideenText(p,4000)+'\n':''}GESTALTUNG: ${JSON.stringify(S.layout)}\nMANDANT: ${JSON.stringify(S.mandant)}\nBRAND-KIT: ${JSON.stringify(S.brand)}\nAKTIVES PROJEKT: ${JSON.stringify(p?{name:p.name,idee:p.idee,module:p.module,leser:p.leser,disg:p.disg,produkte:p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis})),konzept:p.konzept?{idee:p.konzept.idee&&{status:p.konzept.idee.status,text:(p.konzept.idee.entwurf||'').slice(0,1500)},module:p.konzept.module&&{status:p.konzept.module.status,liste:p.konzept.module.liste},modulkonzepte:Object.fromEntries(Object.entries(p.konzept.modkonz||{}).map(([n,m])=>[n,{status:m.status,kern:m.kern,kapitel:(m.kapitel||[]).map(c=>c.titel)}]))}:null}:null)}`}
+function ctx(){const p=P();return `${boardsCtx()}${p?'IDEE AUS DER IDEENWERKSTATT:\n'+ideenText(p,4000)+'\n':''}GESTALTUNG: ${JSON.stringify(S.layout)}\nMANDANT: ${JSON.stringify(S.mandant)}\nBRAND-KIT: ${JSON.stringify(S.brand)}\nAKTIVES PROJEKT: ${JSON.stringify(p?{name:p.name,idee:p.idee,module:p.module,leser:p.leser,disg:p.disg,produkte:p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis})),konzept:p.konzept?{idee:p.konzept.idee&&{status:p.konzept.idee.status,text:(p.konzept.idee.entwurf||'').slice(0,1500)},module:p.konzept.module&&{status:p.konzept.module.status,liste:p.konzept.module.liste},modulkonzepte:Object.fromEntries(Object.entries(p.konzept.modkonz||{}).map(([n,m])=>[n,{status:m.status,kern:m.kern,kapitel:(m.kapitel||[]).map(c=>c.titel)}]))}:null}:null)}`}
 const RULES='Du arbeitest als Agent in der „Buchfabrik“, einer Software, die aus einer Wissensbasis Bücher, Workbooks, Kartenspiele, Kalender und weitere Produkte macht. Antworte auf Deutsch, klar, konkret, ohne Floskeln. Erfinde keine Studien, Zahlen, Marktpreise oder Zitate. Wo du etwas nicht wissen kannst (z. B. ob ein Titel frei ist oder echte Marktpreise), sag das ausdrücklich.';
 async function runAgent(){if(!sample){agentOut='Die Agenten sind in dieser Ansicht nicht verfügbar.';return pult()}
 busy=true;agentOut='Denkt nach …';sugg=[];pult();const out=()=>$('aout');
@@ -36,6 +36,7 @@ function notice(){const empty=!S.mandant.name&&!S.projekte.length;$('notice').in
 
 render();
 (async()=>{const timer=setTimeout(()=>setSave('Speicher antwortet nicht. Eingaben bleiben nur in dieser Ansicht.'),10000);
+claude.use('assets').then(a=>{assetsApi=a||null;if(S.step===1)rerender()}).catch(()=>{});
 claude.use('downloads').then(d=>{dl=d||null;if(dl&&S.step===6)rerender()}).catch(()=>{});
 claude.use('dictation').then(d=>{wireDict(d);if(!d&&navigator.maxTouchPoints>0)$('dtip').hidden=false}).catch(()=>{});
 try{[db,sample]=await Promise.all([claude.use('db'),claude.use('sample')]);const user=await claude.use('user');
@@ -43,7 +44,7 @@ const id=user?await user.id():null;
 if(db&&id){col=db.collection('data/users/'+id);const snap=await col.doc('stand').get();clearTimeout(timer);
 const d=snap&&snap.exists?JSON.parse(JSON.stringify(snap.data())):null;
 const wids=[...new Set(['resonanz'].concat(((d&&d.projekte)||[]).map(p=>p.wissen).filter(Boolean)))];
-await Promise.all([col.doc('agenten').get().then(a=>{if(a&&a.exists)AT=JSON.parse(JSON.stringify(a.data()))}).catch(()=>{}),...wids.map(w=>col.doc('wissen-'+w).get().then(x=>{if(x&&x.exists)W[w]=JSON.parse(JSON.stringify(x.data()))}).catch(()=>{})),d?loadSide(d):null]);if(d&&d.mandant){S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};S.projekte.forEach(p=>p.sketche=p.sketche||[]);}applyTypen();setSave(d&&d.mandant?'Gespeichert ✓':'Bereit');render()}
-else{clearTimeout(timer);setSave('Nicht angemeldet: Eingaben werden nicht gespeichert.')}}
-catch(e){clearTimeout(timer);setSave('Speicher nicht verfügbar.')}})();
+await Promise.all([col.doc('boards').get().then(a=>{if(a&&a.exists){const v=JSON.parse(JSON.stringify(a.data()));BRD={liste:Array.isArray(v.liste)?v.liste:[]}}BRDok=true}).catch(()=>{BRDok=true}),col.doc('agenten').get().then(a=>{if(a&&a.exists)AT=JSON.parse(JSON.stringify(a.data()))}).catch(()=>{}),...wids.map(w=>col.doc('wissen-'+w).get().then(x=>{if(x&&x.exists)W[w]=JSON.parse(JSON.stringify(x.data()))}).catch(()=>{})),d?loadSide(d):null]);if(d&&d.mandant){S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};S.projekte.forEach(p=>p.sketche=p.sketche||[]);}applyTypen();applyEigene();setSave(d&&d.mandant?'Gespeichert ✓':'Bereit');render()}
+else{BRDok=true;clearTimeout(timer);setSave('Nicht angemeldet: Eingaben werden nicht gespeichert.')}}
+catch(e){BRDok=true;clearTimeout(timer);setSave('Speicher nicht verfügbar.')}})();
 }

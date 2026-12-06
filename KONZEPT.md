@@ -144,6 +144,14 @@ Die KI im Studio kann nicht im Internet suchen. Web-Recherche mit echten Quellen
 4. **Cockpit:** je Produkt Vorlage, Markt & Titel, Inhalt, Lektorat, Cover, Veröffentlichung, Vermarktung.
 5. **Kapitel** und 6. **Satz & Druck** für Bücher.
 
+## Gestaltungsboards, eigene Formate und Boxen (ab 06.12.2026)
+
+- **Boards (⚙ Marke):** Je Zweck (Logos, Fotos, Icons, Figuren, Flipcharts, Vorlagen, Stilelemente, Sonstiges) ein Board mit Originaldateien (Bild, SVG, PDF bis 20 MB). Dateien liegen als Artifact-Assets (`/_blob/<id>`), die Metadaten im Dokument `boards`. Der Art Director liest ein Board per Bild-KI aus (`sample` mit `images`); der Text ist bearbeitbar und ist das, was die Agenten später bekommen. „Als A4-Board speichern“ erzeugt eine druckbare Übersicht mit eingebetteten Bildern.
+- **Verwendung:** In der Gestaltung je Zweck ein Standard-Board (`layout.bwahl`, geht in jeden Agenten-Kontext), im Cockpit je Station zusätzliche Boards (`stage.boards`). Logo und Autorenfoto erscheinen in Flyer- und Cover-Vorschau; beim HTML-Export werden die Bilder eingebettet.
+- **Eigene Formate (Gestaltung):** `stand.formate` [{id f_…, name, w, h, art, pt, verwendung}], Schnellvorlagen A3–A0, Spielkarten, Postkarte, DIN lang. `Satz.eigene()` rechnet Satzspiegel und Grundschrift aus der Größe und registriert das Format im Studio und im Setzer (`setzen.js --format f_…`).
+- **Eigene Boxen:** `stand.boxen` mit Kürzel; im Text `[KUERZEL] …` am Zeilenanfang.
+- Datensicherung enthält die Board-Metadaten, nicht die Dateien selbst; diese bleiben im Studio gespeichert.
+
 ## Entwicklung
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.

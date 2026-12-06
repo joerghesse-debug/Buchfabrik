@@ -59,6 +59,13 @@ Ergebnisse der Code-Durchsicht:
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
 
+## Runde 6 (06.12.2026): Schnitt 5,9
+
+- **Produktbibliothek erweiterbar:** eigene Produktarten mit Erstellungsart, Agent, Aufbau und Briefing-Fragen; die Programmleitung füllt sie aus einem Satz aus.
+- **Gestaltungsboards** unter ⚙ Marke: Originaldateien je Zweck, Auslesen durch den Art Director (Bild-KI), A4-Übersicht, Standard-Boards in der Gestaltung, Board-Auswahl je Cockpit-Station.
+- **Eigene Formate** (A3–A0, Spielkarten, Postkarte, DIN lang, beliebig) in Gestaltung, Produkten und Setzer; **eigene Boxen** mit Kürzel.
+- Noten: Gestaltung & Marke 6 → 7. Offen: echte Boards mit der Bild-KI prüfen, Bildmontage im Studio, druckfertiges Cover-PDF.
+
 ## Runde 5 (05.12.2026): Schnitt 5,8
 
 - **Ablauf neu geordnet:** Einrichtung (Mandant, Marke, Gestaltung) steht getrennt mit Zahnrad. Danach folgen 1 Idee → 2 Konzept → 3 Produkte → 4 Cockpit → 5 Kapitel → 6 Satz.

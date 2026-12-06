@@ -17,7 +17,7 @@ ${sec('ELEMENTE',['flipchart','tabelle','boxstil','pibefestigung','pifarbe','pil
 <div class="bar"><button class="btn coral" data-act="sketch" ${skBusy?'disabled':''}>${skBusy?'Schreibt …':'Sketch schreiben lassen'}</button>${lastSketch&&p?'<button class="btn sec" data-act="saveSketch">Im Projekt speichern</button>':''}</div>
 ${sketchMsg?`<p class="info">${esc(sketchMsg)}</p>`:''}${lastSketch?renderSketch(lastSketch):''}
 ${p&&p.sketche.length?`<p class="info">${p.sketche.length} Sketch(e) im Projekt „${esc(p.name)}“ gespeichert.</p>`:''}</div>
-<div class="bar"><button class="btn sec" data-act="resetLayout">Auf Standard zurücksetzen</button></div>`}
+${viewBwahl()}${viewEigene()}<div class="bar"><button class="btn sec" data-act="resetLayout">Auf Standard zurücksetzen</button></div>`}
 
 function renderSketch(k){const f=k.form;let body='';
 if(f==='comic'&&Array.isArray(k.panels))body=`<div class="strip">${k.panels.map((x,i)=>`<div class="panel"><span class="sz">${i+1}. ${esc(x.szene)}</span>${fig(i)}<div class="bub"><b>${esc(x.figur)}:</b> ${esc(x.text)}</div></div>`).join('')}</div>`;
@@ -35,7 +35,7 @@ skBusy=false;rerender()}
 
 function pagePreview(){const L=S.layout,b=S.brand.farben,col=(i,d)=>(b[i]&&/^#[0-9a-f]{6}$/i.test(b[i].hex))?b[i].hex:d;
 const C=[col(0,'#0D1B2A'),col(1,'#C89A27'),col(2,'#FF6B4A'),col(3,'#E6EEF6'),col(4,'#F7F4EE')];
-const F={a4:[210,297],a5:[148,210],s1352:[135,215]}[L.format]||[210,297];
+const FF=Satz.FORMATE[L.format]||Satz.FORMATE.a4,F=[FF.w,FF.h];
 const proj=esc((P()&&P().name)||'Dein Projekt'),sig=esc(S.brand.signatur||'Lotsentipp'),web=esc(S.mandant.website||'www.deine-website.de'),nm=esc(S.mandant.name||'Dein Name');
 const nr=t=>L.nummerierung==='keine'?'':`<span class="nr">${L.nummerierung==='einfach'?t.split('.')[0]:t}</span>`;
 const h=(t,n)=>`<h5 class="${L.ueberschrift}">${nr(n)}${t}</h5>`;
@@ -52,7 +52,7 @@ const tbl=L.tabelle==='schreib'?`<table class="schreib"><tr><th>Meine Option</th
 const text=`${h('Warum zwei Ohren und ein Mund?','1.2')}${L.flipchart==='rand'&&L.spalten!=='rand'?fc('rand'):''}${L.bildposition!=='breit'&&L.bildposition!=='angeschnitten'?img:''}<p>Wer zu früh sein Angebot präsentiert, spricht leicht am Bedarf vorbei. Wer gute Fragen stellt und aufmerksam zuhört, versteht, was sein Gegenüber wirklich braucht.</p>${L.bildposition==='breit'||L.bildposition==='angeschnitten'?img:''}<p>Bevor du dein Angebot erklärst, schaffe gemeinsam Klarheit über vier Punkte:</p>${liste}<div style="clear:both"></div>`;
 const main=L.spalten==='rand'?`<div class="withside"><div class="body">${text}${flip}</div><div class="body">${L.flipchart==='rand'?fc('rand'):''}${boxes}</div></div>${h('Drei Preisoptionen im Vergleich','1.3')}${tbl}`:`<div class="body ${L.spalten==='zwei'?'zwei':''}">${text}${flip}${boxes}</div>${h('Drei Preisoptionen im Vergleich','1.3')}${tbl}`;
 const base=(388/F[0]).toFixed(2);
-return `<h3>Beispielseite · ${esc(G.gruppen[0].optionen.find(o=>o.id===L.format).name)}</h3><div class="pg" id="pg" style="aspect-ratio:${F[0]}/${F[1]};font-size:${base}cqw;--c1:${C[0]};--c2:${C[1]};--c3:${C[2]};--c4:${C[3]};--c5:${C[4]}"><div class="in" style="font-size:${base}cqw">${kopf}${main}${fuss}</div></div><div id="over"></div><p class="muted" style="margin-top:6px">Farben aus deinem Brand-Kit. Schriftgröße entspricht etwa 11 pt.</p><div style="height:18px"></div>`}
+return `<h3>Beispielseite · ${esc(FF.name)}</h3><div class="pg" id="pg" style="aspect-ratio:${F[0]}/${F[1]};font-size:${base}cqw;--c1:${C[0]};--c2:${C[1]};--c3:${C[2]};--c4:${C[3]};--c5:${C[4]}"><div class="in" style="font-size:${base}cqw">${kopf}${main}${fuss}</div></div><div id="over"></div><p class="muted" style="margin-top:6px">Farben aus deinem Brand-Kit. Schriftgröße entspricht etwa 11 pt.</p><div style="height:18px"></div>`}
 function checkOver(){const pg=$('pg'),o=$('over');if(!pg||!o)return;const inn=pg.firstElementChild;o.innerHTML=inn.scrollHeight>pg.clientHeight+2?'<div class="over">Diese Seite läuft über. Der Setzer verkleinert die Schrift nicht, sondern kürzt oder legt eine Folgeseite an. Weniger Boxen oder einspaltig mit Randspalte schafft Platz.</div>':''}
 
 let kap={pid:null,page:0,ph:'',k:0};

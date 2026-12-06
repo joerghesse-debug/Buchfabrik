@@ -18,7 +18,7 @@ async function importAll(){const j=bk.file;if(!j||!col)return;if(!bk.arm){bk.arm
 for(const [k,v] of Object.entries(j.docs)){try{await col.doc(k).set(v);n++}catch(e){fail++}}
 PRD={};MS={};MAT={};TX={};TV={};IDX={};for(const k in sideSaved)delete sideSaved[k];for(const k in sideFail)delete sideFail[k];
 const d=JSON.parse(JSON.stringify(j.docs.stand));S={...S,...d};S.brand.farben=S.brand.farben||[];S.layout={...JSON.parse(JSON.stringify(LDEF)),...(d.layout||{})};if(j.docs.agenten)AT=JSON.parse(JSON.stringify(j.docs.agenten));
-Object.keys(j.docs).filter(k=>k.startsWith('wissen-')).forEach(k=>W[k.slice(7)]=j.docs[k]);await loadSide(S);S.projekte.forEach(p=>p.sketche=p.sketche||[]);applyTypen();
+Object.keys(j.docs).filter(k=>k.startsWith('wissen-')).forEach(k=>W[k.slice(7)]=j.docs[k]);await loadSide(S);S.projekte.forEach(p=>p.sketche=p.sketche||[]);applyTypen();applyEigene();if(j.docs.boards)BRD={liste:j.docs.boards.liste||[]};
 bk.busy=false;bk.file=null;bk.msg=n+' Dokumente eingespielt'+(fail?', '+fail+' fehlgeschlagen':'')+'. Dein Stand entspricht jetzt der Sicherung.';rerender()}
 function viewSicherung(){return `<h2>Datensicherung</h2><p class="lead">Alle deine Daten als eine Datei: Mandant, Marke, Ideen, Konzepte, Produkte, Kapiteltexte, Manuskripte, Agenten-Training. Sichere regelmäßig, vor allem vor größeren Änderungen.</p>
 ${bk.msg?`<p class="kzmsg">${esc(bk.msg)}</p>`:''}

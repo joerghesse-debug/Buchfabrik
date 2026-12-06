@@ -34,7 +34,7 @@ ${fld('schriften','Schriften',`<div class="row">${inp('brand.schrift1',b.schrift
 ${fld('signatur','Signaturelement',inp('brand.signatur',b.signatur,'z. B. Jörgs Lotsentipp'))}
 ${fld('regeln','Verbindliche Regeln',ta('brand.regeln',b.regeln,'Eine Regel pro Zeile'))}
 <h3 style="margin-top:8px">Vorschau Workbook-Kopf</h3>
-<div class="prev" style="--c1:${esc(g(0))};--c2:${esc(g(1))};--c3:${esc(g(2))};--c5:${esc(g(4))}"><div class="hd"><b>Dein Preis. Dein klarer Kurs.</b><span>Einstiegsimpuls</span></div><h4>Worum es geht</h4><p style="margin:0;font-size:14px">Beispieltext in der Fließtextschrift deiner Marke.</p><div class="tip"><b>${esc(b.signatur||'Signaturelement')}</b> · persönlicher Praxishinweis</div></div>`}
+<div class="prev" style="--c1:${esc(g(0))};--c2:${esc(g(1))};--c3:${esc(g(2))};--c5:${esc(g(4))}"><div class="hd"><b>Dein Preis. Dein klarer Kurs.</b><span>Einstiegsimpuls</span></div><h4>Worum es geht</h4><p style="margin:0;font-size:14px">Beispieltext in der Fließtextschrift deiner Marke.</p><div class="tip"><b>${esc(b.signatur||'Signaturelement')}</b> · persönlicher Praxishinweis</div></div>${viewBoards()}`}
 
 function stair(p){const lv=[...new Set(p.produkte.map(x=>+x.preis||0))].sort((a,b)=>a-b);if(!lv.length)return '';
 return `<div class="stair">${lv.map((v,i)=>{const n=p.produkte.filter(x=>(+x.preis||0)===v);return `<div style="height:${50+i*(110/Math.max(lv.length-1,1))}px"><b>${v?v.toFixed(2).replace('.',',')+' €':'kostenlos'}</b>${n.length}× ${esc(TYPEN[n[0].typ]?.[0]||'')}${n.length>1&&new Set(n.map(x=>x.typ)).size>1?' u. a.':''}</div>`}).join('')}</div><p class="muted">Produkttreppe nach Preis, live aus der Tabelle.</p>`}
