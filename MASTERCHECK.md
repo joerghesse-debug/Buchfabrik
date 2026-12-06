@@ -59,6 +59,12 @@ Ergebnisse der Code-Durchsicht:
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
 
+## Runde 10 (06.12.2026): Schnitt 6,5
+
+- **Kostenlose Impulse** als PDF (Name frei wählbar, acht Arten, A4-Vorschau mit QR-Code zum nächsten Schritt).
+- **Präsentationsformate:** Beamer, Zoom mit Kamerafeld, Video-Aufnahme, Flipchart-Look, Selbstlesen. Dazu Roll-Up, Seminarskript für Teilnehmer, Trainerleitfaden im Seminar und Ableitungen aus Seminar, Webinar und Kurs.
+- Noten: Vertrieb & Vermarktung 6 → 7. Offen: echte PDFs vom iPhone drucken; Folien als PowerPoint gibt es noch nicht (nur HTML im Vollbild).
+
 ## Runde 9 (06.12.2026): Schnitt 6,4
 
 - **Produktvorlagen:** neun vorbereitete Produkte (Impulsbuch, Experten- und Gemeinschaftsbuch 8×8, Workbook, Promptbook, Leistungsbild, Landkarte, Kalender, Kartenset); beim Anlegen Name, Ziel und Merkmale; Steckbrief im Cockpit; eigene Vorlagen.

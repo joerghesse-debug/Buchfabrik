@@ -28,6 +28,7 @@ if(t.dataset.ckk){ck.kap=t.value;return}
 if(anInput(t))return;
 if(mwInput(t))return;
 if(pvInput(t))return;
+if(medInput(t))return;
 if(mkInput(t))return;
 if(t.dataset.bd){bdInput(t);return}
 if(t.dataset.bwahl){S.layout.bwahl=S.layout.bwahl||{};t.value?S.layout.bwahl[t.dataset.bwahl]=t.value:delete S.layout.bwahl[t.dataset.bwahl];persist();return}
@@ -85,6 +86,7 @@ if(d.mc!==undefined){mcOpen=d.mc==='1';bkOpen=false;teamOpen=false;render();scro
 if(await bdClick(d))return;
 if(await mwClick(d))return;
 if(p&&pvClick(d,p))return;
+if(medClick(d))return;
 if(await mkClick(d))return;
 if(eoClick(d))return rerender();
 if(d.ckbd){const x=ckProd(),st=x&&SG(x,ck.st);if(st){st.boards=st.boards||[];const i=st.boards.indexOf(d.ckbd);i<0?st.boards.push(d.ckbd):st.boards.splice(i,1);savePD(x)}return rerender()}
@@ -110,7 +112,7 @@ if(d.ckdlh){return ckDownload(d.ckdlh,true)}
 if(d.ckcsv){return ckCsv()}
 if(d.ckgo){const x=ckProd();if(x)kap.pid=x.id;teamOpen=false;S.step=+d.ckgo;render();scrollTo(0,0);persist();return}
 if(d.ckweb){const x=ckProd(),dd=x&&PD(x);if(dd){dd.webanfrage={am:new Date().toISOString(),briefing:(SG(x,'markt')||{}).briefing||''};savePD(x);ck.msg='Recherche angefordert. Sag Claude im Chat: „Mach die Markt- und Titelrecherche für '+(x.titel||'mein Produkt')+'.“'}return rerender()}
-if(d.ckder){const src=ckProd();if(src){const t=d.ckder,n=newProd(t,src.modul,TYPEN[t][0]+' zu '+(src.titel||'')); n.quelle=src.id;p.produkte.push(n);ck.pid=n.id;ck.st='inhalt';S.step=6;ck.msg='„'+n.titel+'“ angelegt und mit „'+(src.titel||'')+'“ verknüpft. Schreib ein kurzes Briefing und lass den Entwurf erstellen.';persist()}return rerender()}
+if(d.ckder){const src=ckProd();if(src){const [t,bu]=d.ckder.split(':'),n=newProd(t,src.modul,(bu==='flipchart'?'Flipchart-Serie':TYPEN[t][0])+' zu '+(src.titel||''));if(bu)n.buehne=bu; n.quelle=src.id;p.produkte.push(n);ck.pid=n.id;ck.st='inhalt';S.step=6;ck.msg='„'+n.titel+'“ angelegt und mit „'+(src.titel||'')+'“ verknüpft. Schreib ein kurzes Briefing und lass den Entwurf erstellen.';persist()}return rerender()}
 if(d.team!==undefined){mcOpen=false;bkOpen=false;teamOpen=d.team==='1';if(teamOpen)teamSel='';render();scrollTo(0,0);return}
 if(d.tsel!==undefined){teamOpen=true;teamSel=d.tsel;if(d.tsel){expSel=d.tsel;expOut=''}render();scrollTo(0,0);return}
 if(d.exp){expSel=d.exp;expOut='';return pult()}

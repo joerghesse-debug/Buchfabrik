@@ -9,7 +9,7 @@ GRUPPEN.length=0;BASE.gr.forEach(g=>GRUPPEN.push([g[0],g[1].slice()]));[[BUCH,BA
 (S.typen||[]).forEach(t=>{const fm=(t.formate||[]).filter(Boolean);TYPEN[t.id]=[t.name||'Eigene Produktart',fm.length?fm:['Standard'],+t.preis||0];TDESC[t.id]=t.beschreibung||'Eigene Produktart';
 if(t.art==='buch'){BUCH.push(t.id);KAPBOOKS.push(t.id)}else WT[t.id]={ag:AGT[t.agent]?t.agent:'autor',r:t.art||'doc',hint:t.hinweis||'Was soll entstehen, für wen, in welchem Umfang?',fmt:t.aufbau||'## Abschnitt 1\n…'};
 if(t.cover)COVER.push(t.id);const gn=(t.gruppe||'Eigene Produkte').trim()||'Eigene Produkte';let g=GRUPPEN.find(x=>x[0]===gn);if(!g){g=[gn,[]];GRUPPEN.push(g)}g[1].push(t.id)});
-S.projekte.forEach(p=>(p.produkte||[]).forEach(x=>{if(!TYPEN[x.typ]){TYPEN[x.typ]=['Unbekannte Produktart',[x.format||'Standard'],0];TDESC[x.typ]=''}}))}
+S.projekte.forEach(p=>(p.produkte||[]).forEach(x=>{if(!TYPEN[x.typ]){TYPEN[x.typ]=['Unbekannte Produktart',[x.format||'Standard'],0];TDESC[x.typ]=''}}));if(typeof gratisSync==='function')gratisSync()}
 const ptNeu=()=>({id:'e_'+uid(),name:'',beschreibung:'',gruppe:'Eigene Produkte',formate:[],preis:'',art:'doc',agent:'autor',aufbau:'',hinweis:'',cover:false,neu:true});
 const ptUsed=id=>S.projekte.reduce((n,p)=>n+(p.produkte||[]).filter(x=>x.typ===id).length,0);
 function viewTypen(){const L=S.typen||[];const e=ptE;

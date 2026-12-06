@@ -34,7 +34,7 @@ const fr=fernrohrText(bereich==='kapitel'?1500:1000);if(fr)L.push(fr);
 L.push('- Grenzen: Ansprache dient dem Leser. Kein künstlicher Druck, keine falsche Knappheit, keine Angstmache; der Leser entscheidet frei.');
 return L.join('\n')+'\n'}
 // Welcher Bereich gilt für eine Cockpit-Station?
-function bereichOf(x,stage){if(stage==='cover')return 'klappentext';if(stage==='markt')return 'headline';if(stage==='vermarktung'||stage==='veroeff')return 'werbung';if(stage==='inhalt'){if(['flyer','poster'].includes(x.typ))return 'werbung';if(['tages','post','kal','karten'].includes(x.typ))return 'social';if(['folien','webinar','seminar','kurs','plan'].includes(x.typ))return 'vortrag'}return 'kapitel'}
+function bereichOf(x,stage){if(stage==='cover')return 'klappentext';if(stage==='markt')return 'headline';if(stage==='vermarktung'||stage==='veroeff')return 'werbung';if(stage==='inhalt'){if(['flyer','poster','gratis','rollup'].includes(x.typ))return 'werbung';if(['tages','post','kal','karten'].includes(x.typ))return 'social';if(['folien','webinar','seminar','kurs','plan'].includes(x.typ))return 'vortrag'}return 'kapitel'}
 function stufen(path,val){return `<div class="opt stufe">${STUFE.map((s,i)=>`<button data-anset="${path}" data-anv="${i}" aria-pressed="${(+val||0)===i}">${s}</button>`).join('')}</div>`}
 function viewAnsprache(){const a=AN_(),t=anUI.tab;
 const tabs=[['wahrnehmung','VAKOG'],['disg','DISG'],['motive','BASF-WEG'],['nlp','NLP-Muster'],['formeln','Textformeln'],['eigene','Eigene & Fernrohr'],['probe','Wirkungscheck']];

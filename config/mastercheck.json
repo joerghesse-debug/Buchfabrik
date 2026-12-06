@@ -1,7 +1,7 @@
 {
  "_hinweis": "Master-Check des ResonanzDesigners. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
  "stand": "06.12.2026",
- "runde": 9,
+ "runde": 10,
  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
  "dimensionen": [
   {
@@ -137,9 +137,10 @@
   {
    "id": "vertrieb",
    "name": "Vertrieb & Vermarktung",
-   "note": 6,
+   "note": 7,
    "kurz": "Plan, Ableitungen und WhatsApp-Serie sind da. Kein Kanal ist direkt angebunden, Ergebnisse werden nicht gemessen.",
    "befunde": [
+    "Neu: Kostenlose Impulse als PDF mit QR-Code zum nächsten Schritt, Präsentationen für Zoom und Video mit Kamerafeld, Roll-Up.",
     "Neu: Kundenfeedback je Produkt mit QR-Code, Einlesen der Antworten und grafischer Auswertung. Noch nicht mit echten Kunden erprobt.",
     "Vermarktungsplan je Produkt mit Launch-Wochen, Kanälen und Beispielbeiträgen.",
     "Aus jedem Produkt lassen sich Flyer, Poster, Folien, Tagesimpulse, Webinar, Kurs und Seminar ableiten und verknüpfen.",
@@ -225,6 +226,12 @@
    "datum": "06.12.2026",
    "schnitt": "6,4",
    "notiz": "Produktvorlagen mit Ziel und Merkmalen. Stufe 7 Markt mit Veröffentlichung, Vermarktung, Kundenfeedback (QR, Auswertung) und Wirkung. Prozess 7 → 8, Vertrieb 5 → 6."
+  },
+  {
+   "runde": 10,
+   "datum": "06.12.2026",
+   "schnitt": "6,5",
+   "notiz": "Kostenlose Impulse (PDF), Präsentationsformate (Zoom, Video, Flipchart), Roll-Up, Seminarskript. Vertrieb 6 → 7."
   }
  ]
 }

@@ -225,6 +225,15 @@ Neue Stufe nach Satz & Druck (intern Schritt 10). Veröffentlichung und Vermarkt
 - **Wirkung:** alle Produkte nebeneinander (Veröffentlichung, Vermarktung, Antworten, Ø, NPS, Ampel).
 - Warum ein externes Formular: Kunden haben keinen Zugang zum Studio (es läuft in deinem Claude-Konto). Daten: Dokument `fb-<Produkt>`.
 
+## Kostenlose Impulse, Präsentationsformate, Seminarunterlagen (ab 06.12.2026)
+
+- **Kostenlose Impulse (PDF):** neue Produktart für Einstiegsangebote (Lead-Magneten). Der Name ist frei wählbar (Vorschläge: Gratis-Impuls, Impulsgeschenk, Lotsenbrief, Kompakt-Impuls, Starthilfe; `mandant.gratisName`). Arten: Tipps, Gründe, Fehler, Fragen, Schritte, Checkliste, Selbsttest, Spickzettel, jeweils mit Anzahl. Die Vorschau ist eine fertige A4-Seite mit Kopf in Markenfarben, nummerierten Punkten, Abhakkästchen oder Bewertungsskala, Angebot mit QR-Code zum Link für den nächsten Schritt, Foto und Kontakt. Export als HTML → „Drucken → Als PDF sichern“.
+- **Präsentationsformat** je Präsentation (`x.buehne`): Live mit Beamer; Zoom mit Kamerafeld rechts oder links (Inhalt auf zwei Dritteln, ein Drittel frei für das Kamerabild); Video-Aufnahme (wie Zoom, Notiz = wörtlicher Sprechtext); Flipchart-Look (hochkant, Handschrift); PC zum Selbstlesen (Erklärtext auf der Folie). Das Format steuert Aufbau-Vorgabe, Agenten-Auftrag, Vorschau und Export.
+- **Roll-Up** (85/100/120 × 200 cm) mit Standfuß-Zone. **Seminarskript für Teilnehmer** als eigene Produktart. Der Seminar-Aufbau enthält jetzt Trainerleitfaden (wörtlich), Flipchart-Plan und Teilnehmerunterlagen.
+- **Ableiten:** In Seminar, Webinar und Kurs legt „Dazu passende Unterlagen anlegen“ verknüpfte Produkte an: Präsentation, Flipchart-Serie, Seminarskript, Workbook, kostenloser Impuls, Roll-Up, Flyer.
+- **Vorlagen** gruppiert: Bücher & Arbeitsmaterial, Kostenlose Impulse (7 Tipps, 8 Gründe, Checkliste, Selbsttest), Vortrag & Video (Live, Zoom, Lernvideo, Flipchart-Serie), Seminar, Print, Kalender & Karten, Eigene.
+- Baustein `app/src/08c-medien.js`.
+
 ## Entwicklung
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.
