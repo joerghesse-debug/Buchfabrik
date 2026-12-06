@@ -1,6 +1,6 @@
 # Setzer
 
-Macht aus einem Kapitel der Buchfabrik eine druckfertige PDF.
+Macht aus einem Kapitel des ResonanzDesigners eine druckfertige PDF.
 
 - Endformat plus **3 mm Beschnitt** rundum (z. B. A5: 154 × 216 mm Seitengröße)
 - Satzspiegel mit breiterem Bundsteg innen; rechte Seiten = ungerade Seitenzahlen

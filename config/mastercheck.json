@@ -1,7 +1,7 @@
 {
- "_hinweis": "Master-Check der Buchfabrik. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
+ "_hinweis": "Master-Check des ResonanzDesigners. Wird nach mehreren Arbeitsschritten fortgeschrieben. Skala 1-10; Ampel: rot bis 4, gelb 5-7, grün ab 8. Jede Note braucht einen Beleg. Ungetestetes bekommt keine gute Note.",
  "stand": "06.12.2026",
- "runde": 6,
+ "runde": 7,
  "urteil": "Der Ablauf stimmt jetzt mit deiner Arbeitsweise überein: erst die Idee in Ruhe entwickeln, dann entscheiden, was daraus wird, dann produzieren. Datensicherung, Fassungen und Übersicht machen das Arbeiten sicherer. Ein fertiges, verkaufsfähiges Produkt ist noch nicht durchgelaufen, und echte KI-Ergebnisse in deinem Konto sind ungeprüft. Deshalb bleibt die Inhaltsqualität rot.",
  "dimensionen": [
   {
@@ -50,9 +50,10 @@
   {
    "id": "ki",
    "name": "KI-Funktionalität",
-   "note": 6,
+   "note": 7,
    "kurz": "Benannte Agenten auf jeder Station, trainierbar. Die neuen Cockpit-Aufträge sind nur mit nachgebildeter KI getestet.",
    "befunde": [
+    "Neu: Modul Ansprache steuert alle Texter: Sinneskanäle (VAKOG), DISG (auch Reihenfolge je Kapitel und DISG-Kasten), Handlungsmotive (BASF-WEG), NLP-Sprachmuster, Textformeln je Einsatzbereich, Fernrohr-Erkenntnisse. Wirkungscheck und Umschreiben durch den Ansprache-Coach. Ob die Vorgaben in echten Texten spürbar und nicht aufgesetzt wirken, ist noch nicht geprüft.",
     "43 Agenten mit Profil, Regeln und Beispielen; jeder bekommt sein Profil und deine Trainingsregeln bei jedem Auftrag mit.",
     "Jede Station: Briefing, Entwurf, Rückmeldung, Überarbeitung, Freigabe. Handänderungen bleiben bei der Überarbeitung erhalten.",
     "Die Vorschauen (Folien, Poster, Flyer, Serie, Cover) verlassen sich darauf, dass die KI den vorgegebenen Aufbau einhält. Weicht sie ab, sieht die Vorschau leer oder schief aus. Der Text bleibt aber immer bearbeitbar.",
@@ -203,6 +204,12 @@
    "datum": "06.12.2026",
    "schnitt": "5,9",
    "notiz": "Eigene Produktarten, Gestaltungsboards mit Originaldateien und Bild-KI, eigene Formate und Boxen. Marke 6 → 7."
+  },
+  {
+   "runde": 7,
+   "datum": "06.12.2026",
+   "schnitt": "6,0",
+   "notiz": "Umbenennung in ResonanzDesigner. Neuer Einrichtungsschritt Ansprache (VAKOG, DISG, BASF-WEG, NLP, Textformeln, Fernrohr) mit Ansprache-Coach. KI-Steuerung 6 → 7."
   }
  ]
 }

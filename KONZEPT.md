@@ -1,4 +1,6 @@
-# Buchfabrik – Grundkonzept v0.2
+# ResonanzDesigner – Grundkonzept v0.3
+
+> Seit 06.12.2026 heißt das Tool **ResonanzDesigner** (vorher Buchfabrik). Es gehört zur Resonanz-Familie: Aus dem 8×8-ResonanzSystem (Wissen) entstehen mit dem ResonanzDesigner die Produkte. Repository und Studio-Link bleiben unverändert.
 
 Eine mandantenfähige Plattform, in der ein Team aus KI-Agenten aus **einer Wissensbasis viele Produkte** macht: Impulsbücher, Sachbücher, Workbooks, Kartenspiele, Kalender, Planspiele, Promptbooks, Musik und Kurse. Von der ersten Idee bis zur Druckdatei und zur Vermarktung. Der Mensch entscheidet, die Agenten schlagen vor, prüfen und erklären.
 
@@ -151,6 +153,19 @@ Die KI im Studio kann nicht im Internet suchen. Web-Recherche mit echten Quellen
 - **Eigene Formate (Gestaltung):** `stand.formate` [{id f_…, name, w, h, art, pt, verwendung}], Schnellvorlagen A3–A0, Spielkarten, Postkarte, DIN lang. `Satz.eigene()` rechnet Satzspiegel und Grundschrift aus der Größe und registriert das Format im Studio und im Setzer (`setzen.js --format f_…`).
 - **Eigene Boxen:** `stand.boxen` mit Kürzel; im Text `[KUERZEL] …` am Zeilenanfang.
 - Datensicherung enthält die Board-Metadaten, nicht die Dateien selbst; diese bleiben im Studio gespeichert.
+
+## Ansprache: Wirkung & Zielgruppe (ab 06.12.2026)
+
+Vierter Einrichtungsschritt (⚙ Ansprache, intern Schritt 9, in der Navigation zwischen Gestaltung und Idee). Neben Marke (wie es aussieht) und Gestaltung (wie Seiten gebaut sind) legt der Autor fest, wie Texte wirken:
+
+- **VAKOG** – Wahrnehmungskanäle (visuell, auditiv, kinästhetisch, olfaktorisch, gustatorisch), je Stufe aus/wenig/mittel/stark.
+- **DISG** – nicht berücksichtigen, ausgewogen, je Kapitel ein Typ zuerst (Reihenfolge D, I, S, G nach Kapitelnummer), je Kapitel ein Kasten „DISG-Tipps“ (`[DISG]`), oder beides; optional Schwerpunkt-Typen.
+- **BASF-WEG** – Handlungsmotive Bequemlichkeit, Ansehen, Sicherheit, Fürsorge, Wohlbefinden, Entdeckung, Gewinn, je gewichtet.
+- **NLP-Sprachmuster** – Auswahl (Präsuppositionen, Future Pacing, Pacing & Leading, Reframing, Metaphern, Milton-Sprache, Meta-Modell, Hin-zu/Weg-von …), dezent oder deutlich.
+- **Textformeln** – je Einsatzbereich (Kapitel, Überschriften, Klappentext, Werbung, Social, Vortrag): AIDA, AIDCA, PAS, Vorher–Nachher–Brücke, 4P, Merkmal–Vorteil–Nutzen, PASTOR, SCQA, Heldenreise, 4U, Problem–Lösung–Nutzen.
+- **Eigene Einträge** (Formeln, Sprachmuster, Modelle), **Fernrohr** (Modul 5 des ResonanzSystems fließt in alle Texte ein), freie Regeln, feste ethische Grenze (kein künstlicher Druck, keine falsche Knappheit).
+- **Ansprache-Coach** (neuer Agent): schlägt Einstellungen für die Zielgruppe vor, prüft Texte im Wirkungscheck, schreibt sie nach den Vorgaben um.
+- Technik: `stand.ansprache`; Kurzfassung in jedem Agenten-Kontext (`anspracheKurz`), Detailvorgabe je Aufgabe (`anspracheText(bereich, kapitel)`) im Texter und im Cockpit (`bereichOf`).
 
 ## Entwicklung
 

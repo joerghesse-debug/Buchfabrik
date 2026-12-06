@@ -1,4 +1,4 @@
-/* Buchfabrik Setzer – gemeinsamer Seitenrenderer
+/* ResonanzDesigner Setzer – gemeinsamer Seitenrenderer
    Wird im Studio (Vorschau) und im Druck-Setzer (setzer/setzen.js, PDF) verwendet,
    damit die Vorschau exakt der Druckdatei entspricht.
 
@@ -22,7 +22,7 @@
   // Produktformat aus der Produktfamilie (z. B. "DIN A5", "13,5 × 21,5") → Formatschlüssel
   const PRODUKTFORMAT = { 'DIN A4': 'a4', 'DIN A5': 'a5', 'DIN A6': 'a6', '13,5 × 21,5': 's1352', '12,5 × 19': 's1219', '15,5 × 22': 's1522', '17 × 24': 's1724' };
 
-  const BOXKEYS = { TIPP: 'tipp', LOTSENTIPP: 'tipp', KI: 'ki', EXPERTE: 'experte', MERKE: 'merke', ACHTUNG: 'achtung', STOLPERSTELLE: 'achtung', STUDIE: 'studie', FORSCHUNG: 'studie', UEBUNG: 'uebung', 'ÜBUNG': 'uebung', FRAGE: 'frage', AFFIRMATION: 'affirmation', QR: 'qr' };
+  const BOXKEYS = { TIPP: 'tipp', LOTSENTIPP: 'tipp', KI: 'ki', EXPERTE: 'experte', MERKE: 'merke', ACHTUNG: 'achtung', STOLPERSTELLE: 'achtung', STUDIE: 'studie', FORSCHUNG: 'studie', UEBUNG: 'uebung', 'ÜBUNG': 'uebung', FRAGE: 'frage', AFFIRMATION: 'affirmation', QR: 'qr', DISG: 'disg' };
 
   const SYNTAX = [
     '## Überschrift',

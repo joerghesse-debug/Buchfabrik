@@ -541,6 +541,14 @@
       "farbe": 0,
       "beispiel": "Platzhalter: QR erst mit echtem Ziel einsetzen.",
       "warum": "Verbindet Buch und digitale Inhalte."
+    },
+    {
+      "id": "disg",
+      "name": "DISG-Tipps",
+      "symbol": "◐",
+      "farbe": 1,
+      "beispiel": "D: Entscheide heute, welche Frage du zuerst stellst. I: Erzähl im Gespräch eine kurze Kundengeschichte. S: Kündige an, was als Nächstes passiert. G: Notiere dir vorher drei Fakten, die du belegen kannst.",
+      "warum": "Ein Tipp je Persönlichkeitstyp am Kapitelende. Jeder Leser findet seinen Zugang."
     }
   ],
   "sketch": {

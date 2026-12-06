@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Agententeam der Buchfabrik. Jeder Agent schlägt vor, prüft oder erklärt; freigeben tut der Mensch. kann/arbeitsweise/grenzen = Standardprofil; der Mandant kann es im Studio anpassen und trainieren. schritte = Studio-Schritte (intern 0–8: 0 Mandant, 1 Marke, 2 Gestaltung = Einrichtung; 3 Idee, 4 Konzept, 5 Produkte, 6 Cockpit, 7 Kapitel, 8 Satz & Druck), in denen der Agent als Experte angeboten wird.",
+  "_hinweis": "Agententeam des ResonanzDesigners. Jeder Agent schlägt vor, prüft oder erklärt; freigeben tut der Mensch. kann/arbeitsweise/grenzen = Standardprofil; der Mandant kann es im Studio anpassen und trainieren. schritte = Studio-Schritte (intern 0–8: 0 Mandant, 1 Marke, 2 Gestaltung = Einrichtung; 3 Idee, 4 Konzept, 5 Produkte, 6 Cockpit, 7 Kapitel, 8 Satz & Druck), in denen der Agent als Experte angeboten wird.",
   "abteilungen": [
     {
       "id": "steuerung",
@@ -183,7 +183,8 @@
           "schritte": [
             3,
             4,
-            6
+            6,
+            9
           ]
         },
         {
@@ -342,6 +343,25 @@
           "grenzen": "Braucht echte Textproben; ohne sie bleibt das Profil allgemein.",
           "schritte": [
             0,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "ansprache",
+          "name": "Ansprache-Coach",
+          "aufgabe": "Sorgt dafür, dass Texte deine Zielgruppe erreichen: Sinneskanäle (VAKOG), DISG-Typen, Handlungsmotive (BASF-WEG), NLP-Sprachmuster und Textformeln.",
+          "kann": [
+            "Schlägt Ansprache-Einstellungen für deine Zielgruppe vor",
+            "Prüft Texte auf Sinneskanäle, DISG-Typen und Motive",
+            "Schreibt Texte nach deinen Ansprache-Vorgaben um",
+            "Bezieht die Erkenntnisse aus dem Modul Fernrohr ein"
+          ],
+          "arbeitsweise": "Arbeitet mit den Vorgaben aus dem Modul Ansprache und den Fernrohr-Erkenntnissen. Nutzt Sprachmuster, um dem Leser zu helfen, nie um Druck aufzubauen.",
+          "grenzen": "Kennt deine Leser nur aus deinen Angaben. Modelle wie DISG sind Reflexionshilfen, keine Schubladen.",
+          "schritte": [
+            9,
+            6,
             8
           ]
         },
@@ -358,7 +378,8 @@
           "grenzen": "Erfindet keine Studien, Zahlen, Zitate oder persönlichen Erlebnisse des Autors.",
           "schritte": [
             6,
-            8
+            8,
+            9
           ]
         },
         {
@@ -669,7 +690,8 @@
             0,
             3,
             5,
-            6
+            6,
+            9
           ]
         },
         {
@@ -687,7 +709,8 @@
             1,
             5,
             6,
-            8
+            8,
+            9
           ]
         },
         {
@@ -804,7 +827,8 @@
     "5": "programmleitung",
     "6": "verlagsleitung",
     "7": "strukturarchitekt",
-    "8": "autor"
+    "8": "autor",
+    "9": "ansprache"
   },
   "produktionsweg": [
     {

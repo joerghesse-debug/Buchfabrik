@@ -6,6 +6,7 @@ Die Tests öffnen das Studio in Chromium und bilden `window.claude` nach (Speich
     node ../tests/cockpit.test.js
     node ../tests/bereinigen.test.js
     node ../tests/agententeam.test.js
+    node ../tests/ansprache.test.js      # Modul Ansprache (VAKOG, DISG, BASF-WEG, NLP, Formeln)
     node ../tests/boards.test.js         # Boards, eigene Formate und Boxen (PDF-Teil mit LIBS=…)
     node ../tests/produktarten.test.js   # eigene Produktarten anlegen, nutzen, nach Neustart wiederfinden, löschen
 

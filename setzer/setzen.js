@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Buchfabrik Setzer: Kapitel → druckfertige PDF
+/* ResonanzDesigner Setzer: Kapitel → druckfertige PDF
    Aufruf:
      node setzen.js --stand stand.json --kapitel ../beispiele/kapitel-1-1.json --out kapitel.pdf
        [--format a5]        Endformat überschreiben (a4, a5, s1352, s1219, s1522, s1724, a6 oder eigenes Format f_… aus stand.formate)

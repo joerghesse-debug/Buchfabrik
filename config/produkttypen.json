@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Produkttypen der Buchfabrik. Jeder Typ bringt eine Standardstruktur, passende Formate, Rahmenseiten und zuständige Agenten mit. Preise sind Richtwerte zur Orientierung, keine Marktdaten.",
+  "_hinweis": "Produkttypen im ResonanzDesigner. Jeder Typ bringt eine Standardstruktur, passende Formate, Rahmenseiten und zuständige Agenten mit. Preise sind Richtwerte zur Orientierung, keine Marktdaten.",
   "familien": {
     "buch": "Bücher",
     "arbeit": "Arbeitsmaterial",

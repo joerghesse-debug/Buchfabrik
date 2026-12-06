@@ -1,4 +1,4 @@
-# Master-Check der Buchfabrik
+# Master-Check des ResonanzDesigners
 
 Der Master-Check wird nach mehreren Arbeitsschritten fortgeschrieben. Die Daten stehen in `config/mastercheck.json`, und das Studio zeigt sie unter **Master-Check** als Ampel an.
 
@@ -58,6 +58,12 @@ Ergebnisse der Code-Durchsicht:
 - **Löschen:** Produkte mit Inhalt fragen vorher nach. Texte, Cockpit-Entwürfe und Manuskripte werden mitgelöscht, auch beim Entfernen von Duplikaten.
 - **Manuskripte** laden ihre Teile parallel.
 - Neuer Test `tests/speicher.test.js`.
+
+## Runde 7 (06.12.2026): Schnitt 6,0
+
+- **Neuer Name:** ResonanzDesigner, Teil der Resonanz-Familie.
+- **⚙ Ansprache** als vierter Einrichtungsschritt: VAKOG, DISG (ausgewogen, Typ zuerst je Kapitel, DISG-Kasten), BASF-WEG, NLP-Sprachmuster, Textformeln je Einsatzbereich, eigene Formeln/Muster/Modelle, Fernrohr-Erkenntnisse. Ansprache-Coach mit Vorschlag, Wirkungscheck und Umschreiben.
+- Noten: KI-Steuerung 6 → 7. Inhalt bleibt 4: Ob die Ansprache in echten Texten natürlich wirkt, muss sich an fertigen Kapiteln zeigen.
 
 ## Runde 6 (06.12.2026): Schnitt 5,9
 

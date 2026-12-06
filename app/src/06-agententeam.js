@@ -8,7 +8,7 @@ function T(id){return AT[id]=AT[id]||{profil:'',zusatz:'',regeln:[],beispiele:[]
 function trained(id){const t=AT[id];return !!t&&(!!t.profil||!!t.zusatz||(t.regeln||[]).length>0||(t.beispiele||[]).length>0)}
 function saveAT(){clearTimeout(atT);if(!col){setSave('Nicht gespeichert (Speicher nicht verfügbar)');return}setSave('Speichert …');atT=setTimeout(async()=>{try{await col.doc('agenten').set(JSON.parse(JSON.stringify(AT)));setSave('Gespeichert ✓')}catch(e){setSave('Speichern fehlgeschlagen')}},600)}
 function agentSystem(id){const a=AGT[id];if(!a)return '';const t=AT[id]||{};
-return `DU BIST: ${a.name} (Abteilung ${a.abt}) im Agententeam der Buchfabrik. Aufgabe: ${a.aufgabe}
+return `DU BIST: ${a.name} (Abteilung ${a.abt}) im Agententeam im ResonanzDesigner. Aufgabe: ${a.aufgabe}
 DEINE STÄRKEN: ${t.profil||a.kann.join('; ')}
 ARBEITSWEISE: ${a.arbeitsweise}
 GRENZEN: ${a.grenzen}${t.zusatz?'\nSO SOLLST DU FÜR DIESEN AUTOR ARBEITEN (vom Autor festgelegt, hat Vorrang): '+t.zusatz:''}${t.regeln&&t.regeln.length?'\nREGELN, DIE DER AUTOR DIR BEIGEBRACHT HAT (immer einhalten):\n'+t.regeln.map(r=>'- '+r.text).join('\n'):''}${t.beispiele&&t.beispiele.length?'\nANTWORTEN, DIE DEM AUTOR GEFALLEN HABEN (Ton, Tiefe und Form übernehmen, nicht kopieren):\n'+t.beispiele.map(b=>'---\n'+b.text).join('\n'):''}`}
@@ -18,6 +18,7 @@ case 3:{if(!p)break;const d=IDX[p.id];s='KERNIDEE: '+(p.idee||'–')+'\nPERSONA:
 case 4:{if(!p)break;const k=KZ(p);s='PROJEKTIDEE ('+k.idee.status+'):\n'+(k.idee.entwurf||k.idee.briefing)+'\nMODULE ('+k.module.status+'): '+JSON.stringify(k.module.liste)+'\nMATERIAL:\n'+materialText(p,'',25)+'\nMODULKONZEPTE: '+JSON.stringify(Object.fromEntries(Object.entries(k.modkonz).map(([n,m])=>[n,{status:m.status,kern:m.kern,briefing:m.briefing,kapitel:(m.kapitel||[]).map(c=>c.titel)}])));break}
 case 5:s=p?JSON.stringify(p.produkte.map(x=>({typ:TYPEN[x.typ]?.[0],titel:x.titel,modul:x.modul,format:x.format,preis:x.preis}))):'';break;
 case 6:s=ckContent();break;
+case 9:s=JSON.stringify(AN_());break;
 case 7:{const x=p&&p.produkte.find(b=>b.id===kap.pid);if(!x)break;const m=modOf(p,x),u=m?m.unterthemen[kap.k]:null,nr=u&&u.nr;s='BUCH: '+(x.titel||'')+'\nKAPITEL: '+JSON.stringify(u)+'\nZIEL DES AUTORS: '+((x.kapbrief||{})[nr]||'–')+'\nSEITENPLAN: '+JSON.stringify(x.plan&&x.plan.seiten.map(pg=>pg.map(n=>BK(n).name)))+'\nEXPOSÉ:\n'+((x.exposes||{})[nr]||'–');break}
 case 8:{const c=curText();if(!c||!c.t)break;s='KAPITEL '+c.nr+' '+c.u.titel+'\nAKTUELLE SEITE '+(kap.sp+1)+':\n'+c.t.seiten[kap.sp]+'\n\nALLE SEITEN DES KAPITELS:\n'+c.t.seiten.map((x,i)=>'SEITE '+(i+1)+':\n'+x).join('\n\n');break}}}catch(e){}
 return s.slice(0,9000)}

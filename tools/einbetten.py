@@ -21,6 +21,8 @@ ag = json.dumps(json.loads((R / 'config/agenten.json').read_text()), ensure_asci
 put('acfg', ag)
 mc = json.dumps(json.loads((R / 'config/mastercheck.json').read_text()), ensure_ascii=False).replace('<', '\\u003c')
 put('mcfg', mc)
+gc = json.dumps(json.loads((R / 'config/gestaltung.json').read_text()), ensure_ascii=False).replace('<', '\\u003c')
+put('gcfg', gc)
 src = sorted((R / 'app/src').glob('*.js'))
 app = ''.join('/* === %s === */\n' % f.name + f.read_text() for f in src)
 assert '</script' not in app, 'Quelltext enthält </script'
