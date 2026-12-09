@@ -31,7 +31,7 @@ for(const t of ['flyer','poster','folien','tages','webinar','seminar']){await p.
  await p.click('[data-ckok=inhalt]');await p.waitForTimeout(50);const chip=await p.$eval('.kzh .kzs',e=>e.textContent);
  const btns=await p.$$eval('.rev button',e=>e.map(x=>x.textContent));
  if(t==='folien'){await p.click('[data-ckdlh=inhalt]');await p.waitForTimeout(50)}
- if(t==='tages'){await p.click('[data-ckcsv]');await p.waitForTimeout(50)}
+ if(t==='tages'){await p.click('[data-ckcsv]');await p.waitForTimeout(50);await p.click('[data-ckkal]');await p.waitForTimeout(50);res.kalPaket=await p.evaluate(()=>{const d=__dl.find(x=>x.f.endsWith('-kalenderpaket.json'));return d?d.head.slice(0,40):null})}
  if(t==='flyer'&&n==='d')await p.screenshot({path:require('path').join(require('os').tmpdir(),'ck_flyer.png')});if(t==='poster')await p.screenshot({path:require('path').join(require('os').tmpdir(),`ck_poster_${n}.png`),fullPage:true});if(t==='folien'&&n==='d')await p.screenshot({path:require('path').join(require('os').tmpdir(),'ck_folien.png'),fullPage:true});
  res[t]={prev,revOk,chip,btns:btns.length,agent:await p.$eval('[data-ckai=inhalt]',e=>e.textContent)};
 }
