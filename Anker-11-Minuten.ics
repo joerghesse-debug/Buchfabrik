@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//derstrategiecoach//Anker 11 Minuten//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Morgenroutine
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3b5c0dd7-223d-448c-b576-78e171af98ea@derstrategiecoach.de
+DTSTAMP:20261217T161904Z
+DTSTART;TZID=Europe/Berlin:20261218T080000
+DTEND;TZID=Europe/Berlin:20261218T081100
+RRULE:FREQ=DAILY
+SUMMARY:⚓ Anker – meine 11 Minuten
+DESCRIPTION:Meine 11 Minuten – 8×8 ResonanzSystem\nZum Mitmachen mit Uh
+ r: https://anker-elf-minuten.joerghesse.chatgpt.site\n\n08:00 · 1. Ankomm
+ en (2 Min.)\nBeide Füße auf den Boden\, Schultern sinken lassen\, im eig
+ enen Rhythmus atmen. Energie und Klarheit vorher: je 1–10.\n\n08:02 · 2
+ . Dankbarkeit (2 Min.)\nDrei kleine Dinge\, die gerade gut sind – je ein
+  Stichwort.\n\n08:04 · 3. Gedanken ablegen (2 Min.)\nAufschreiben\, was d
+ ich beschäftigt. Was darf bis später warten?\n\n08:06 · 4. Finanzen kl
+ ären (2 Min.)\nGenau ein machbarer Schritt: Rechnung stellen\, Zusage nac
+ hfassen oder Frist sichern – mit Uhrzeit.\n\n08:08 · 5. Tagesziel setze
+ n (2 Min.)\nHeute ist für mich erledigt\, wenn …\n\n08:10 · 6. Für mi
+ ch entscheiden (1 Min.)\nHeute entscheide ich mich für … Energie und Kl
+ arheit danach: je 1–10.
+URL:https://anker-elf-minuten.joerghesse.chatgpt.site
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:⚓ Anker – meine 11 Minuten
+END:VALARM
+END:VEVENT
+END:VCALENDAR
