@@ -1,1 +1,3 @@
 node_modules/
+.testlibs/
+CLAUDE.local.md

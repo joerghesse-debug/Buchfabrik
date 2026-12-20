@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # Baut das Studio aus app/src und führt alle Browsertests aus. Vor jeder Veröffentlichung laufen lassen.
-# Optional: LIBS=/pfad/node_modules für den Manuskript-Test (mammoth, pdfjs-dist lokal).
+# LIBS=/pfad/node_modules: lokale Bibliotheken für Manuskript-, Board- und QR-Tests.
+# Ohne Angabe wird .testlibs/node_modules genommen, falls tools/testlibs.sh schon lief.
 set -u
 cd "$(dirname "$0")/.."
+if [[ -z "${LIBS:-}" && -d .testlibs/node_modules ]]; then export LIBS="$(pwd)/.testlibs/node_modules"; fi
 python3 tools/einbetten.py || exit 1
 fail=0
 for t in tests/*.test.js; do
