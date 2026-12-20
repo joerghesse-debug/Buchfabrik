@@ -10,6 +10,8 @@
                             Braucht qpdf und Ghostscript (apt-get install qpdf ghostscript).
        [--icc profil.icc]   ICC-Profil der Druckerei (z. B. PSOcoated_v3.icc von eci.org).
                             Ohne Angabe: generisches Ghostscript-CMYK-Profil (nur Richtwert).
+       [--produkt id]       Gestaltung dieses Produkts nehmen: Layout aus dem letzten Druckauftrag
+                            (enthält Stil, Anpassungen und Format) oder die eigene Gestaltung des Produkts.
    stand.json  = Studio-Stand (Mandant, Marke, Gestaltung) aus der Datenbank
    kapitel.json = {kapitelNr, kapitelTitel, modul, buch, ersteSeite, seiten:[Text je Seite]}
    Ergebnis: PDF mit Seitengröße Endformat + 3 mm Beschnitt rundum, Schriften eingebettet. */
@@ -27,6 +29,13 @@ const kap = JSON.parse(fs.readFileSync(arg('kapitel', path.join(ROOT, 'beispiele
 const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/gestaltung.json'), 'utf8'));
 const out = arg('out', 'kapitel.pdf');
 Satz.eigene(stand, G);
+if (arg('produkt')) {
+  const x = (stand.projekte || []).flatMap(p => p.produkte || []).find(y => y.id === arg('produkt'));
+  if (!x) { console.error('Produkt ' + arg('produkt') + ' nicht im Stand gefunden.'); process.exit(1); }
+  const L = (x.druckauftrag && x.druckauftrag.layout) || x.gest;
+  if (L) stand.layout = JSON.parse(JSON.stringify(L));
+  else { const f = Satz.PRODUKTFORMAT[x.format]; if (f) stand.layout = { ...(stand.layout || {}), format: f }; }
+}
 if (arg('format')) stand.layout = { ...(stand.layout || {}), format: arg('format') };
 const F = Satz.format(stand);
 
@@ -39,7 +48,8 @@ const face = (fam, pkg, file, w, st = 'normal') => {
 // Markenschriften aus dem Stand (z. B. aus der Markenwerkstatt) zusätzlich einbetten,
 // sofern das passende @fontsource-Paket installiert ist.
 const pkgOf = n => String(n || '').trim().toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/ +/g, '-');
-const marke = [stand.brand?.schrift1, stand.brand?.schrift2].map(f => String(f || '').replace(/[^\w \-]/g, '').trim()).filter(Boolean);
+// dazu die Schriften eines gewählten Stils (Satz.schriften liefert, was die Seiten wirklich verwenden)
+const marke = [...new Set([stand.brand?.schrift1, stand.brand?.schrift2].map(f => String(f || '').replace(/[^\w \-]/g, '').trim()).concat(Satz.schriften(stand)).filter(Boolean))];
 const FLISTE = [
   ['Manrope', 'manrope', [600, 700, 800]],
   ['Source Sans 3', 'source-sans-3', [400, 600, 700]],
@@ -47,7 +57,7 @@ const FLISTE = [
 ];
 for (const f of marke) {
   if (FLISTE.some(x => x[0] === f)) continue;
-  if (fs.existsSync(fdir(pkgOf(f)))) FLISTE.push([f, pkgOf(f), [400, 600, 700, 800]]);
+  if (fs.existsSync(fdir(pkgOf(f)))) FLISTE.push([f, pkgOf(f), [300, 400, 500, 600, 700, 800]]);
   else console.warn(`Hinweis: Schrift „${f}“ ist im Setzer nicht installiert (npm i @fontsource/${pkgOf(f)}). Ersatzschrift wird verwendet.`);
 }
 const FONTS = FLISTE.flatMap(([fam, pkg, ws]) => ws.flatMap(w => [

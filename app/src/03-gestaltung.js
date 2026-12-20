@@ -1,9 +1,10 @@
-function viewGestaltung(){const L=S.layout;
+function viewGestaltung(){const L=LT();
 const grp=g=>{const o=g.optionen.find(x=>x.id===L[g.id])||g.optionen[0];return `<div class="grp"><label><span>${g.name}</span><button class="q" data-h="g_${g.id}" aria-expanded="${open==='g_'+g.id}" aria-label="Warum?">?</button></label>${open==='g_'+g.id?`<p class="help">${g.warum}</p>`:''}<div class="opt">${g.optionen.map(x=>`<button data-lg="${g.id}" data-lo="${x.id}" aria-pressed="${x.id===L[g.id]}">${x.name}</button>`).join('')}</div>${o.info?`<p class="info">${o.info}</p>`:''}</div>`};
 const by=id=>G.gruppen.find(g=>g.id===id);
 const sec=(t,ids)=>`<p class="sec2">${t}</p>${ids.map(i=>grp(by(i))).join('')}`;
 const p=P();
-return `<h2>Gestaltung</h2><p class="lead">Deine Gestaltungsvorlage. Sie gilt für alle Produkte und lässt sich später je Produkt anpassen. Jede Wahl siehst du sofort in der Beispielseite.</p>
+return `<h2>Gestaltung</h2><p class="lead">Deine Gestaltungsvorlage. Wähle einen fertigen Stil oder stell alles einzeln ein. Sie gilt für alle Produkte, ein einzelnes Produkt kann eine eigene bekommen. Jede Wahl siehst du sofort in der Beispielseite.</p>
+${viewStile()}<p class="sec2" style="margin-top:28px">FEINEINSTELLUNG</p><p class="muted" style="margin:4px 0 0">Hier änderst du einzelne Teile${L.stil?' des Stils „'+esc(Satz.STILMAP[L.stil].name)+'“':''}.</p>
 ${sec('SEITE',['format','kopf','fuss','spalten'])}
 ${sec('TEXT',['ueberschrift','nummerierung','aufzaehlung'])}
 ${sec('BILDER',['bildposition','bildrand','bildunterschrift','skizze'])}
@@ -33,7 +34,7 @@ try{const r=await sample.json(`${RULES}\n\n${agentSystem('dramaturg')}\n\nRolle:
 lastSketch={...r,form:skIn.form,thema:skIn.thema};sketchMsg=''}catch(e){sketchMsg=e&&e.code==='not_granted'?'Agenten-Zugriff nicht erlaubt.':'Der Sketch-Autor konnte gerade nicht antworten.'}
 skBusy=false;rerender()}
 
-function pagePreview(){const L=S.layout,b=S.brand.farben,col=(i,d)=>(b[i]&&/^#[0-9a-f]{6}$/i.test(b[i].hex))?b[i].hex:d;
+function pagePreview(){if(LT().stil)return stPult();const L=LT(),b=S.brand.farben,col=(i,d)=>(b[i]&&/^#[0-9a-f]{6}$/i.test(b[i].hex))?b[i].hex:d;
 const C=[col(0,'#0D1B2A'),col(1,'#C89A27'),col(2,'#FF6B4A'),col(3,'#E6EEF6'),col(4,'#F7F4EE')];
 const FF=Satz.FORMATE[L.format]||Satz.FORMATE.a4,F=[FF.w,FF.h];
 const proj=esc((P()&&P().name)||'Dein Projekt'),sig=esc(S.brand.signatur||'Lotsentipp'),web=esc(S.mandant.website||'www.deine-website.de'),nm=esc(S.mandant.name||'Dein Name');

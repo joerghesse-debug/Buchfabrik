@@ -241,6 +241,34 @@ Neue Stufe nach Satz & Druck (intern Schritt 10). Veröffentlichung und Vermarkt
 - Alle Agenten-Aufträge zu einem Produkt (Cockpit, Markt, Kapitel, Satz) nutzen automatisch dessen Kommunikation (`AN_()` über `focusProd()`).
 - Neuer DISG-Modus **„Ganz für einen Typ“**. **4 DISG-Fassungen anlegen** erzeugt aus einem Produkt vier verknüpfte Fassungen (D, I, S, G). Jede hat ihre eigene Kommunikation und baut auf dem Original auf (Steckbrief, Seitenplan, Exposés werden übernommen, Texte entstehen je Fassung neu).
 
+## Stilvorlagen für die Seitengestaltung (ab 20.12.2026)
+Unter ⚙ Gestaltung stehen 15 fertige Stile, jeder in drei Fassungen: Minibuch (kleine Formate, kurze Seiten), Buch (Lesefluss) und Workbook (A4 mit Schreibflächen und Randspalte). Das sind 45 Vorlagen.
+
+| Stil | Charakter |
+|---|---|
+| Resonanz Klassik | Hausstil der 8×8-Reihe: Themenzeile, Goldlinie, warme Boxen |
+| Klar | viel Weiß, große ruhige Überschriften, eine Akzentfarbe |
+| Editorial | Magazin: Serifen, Initiale, große Zitate |
+| Lotsenkarte | Seekarten-Raster, Kompassrose, Doppellinie |
+| Moderne Kante | Farbflächen bis zum Rand, große Ziffern |
+| Manufaktur | Cremepapier, Garamond, Ornamente |
+| Werkstatt-Notizbuch | Punktraster, Handschrift, Klebezettel |
+| Bauhaus | Kreis, Quadrat, Dreieck in den Markenfarben |
+| Stille | zentriert, zart, viel Luft |
+| Akademie | Fachbuch mit Randspalte und mehrstufigen Nummern |
+| Business | Karten mit Schatten, Akzentstriche |
+| Leuchtturm | dunkler Kapitelauftakt mit Lichtkegel |
+| Gezeiten | Wellen am Seitenfuß, runde Formen |
+| Plakat-Raster | Schweizer Raster, riesige Kapitelziffer |
+| Logbuch | Doppelrahmen, Stempel, Slab-Schrift |
+
+- Farben kommen immer aus dem Brand-Kit. Der Stil bestimmt Schriften, Ornamente, den Kapitelauftakt (gestaltete erste Kapitelseite) und die Grundwahl aller Einzeloptionen.
+- Anpassen: Schriften (Stil oder Marke), Akzentfarbe, Farbstärke, Weißraum, Schriftgröße, Papierton, Kapitelauftakt an/aus. Darunter bleiben alle Einzeloptionen (Kopf, Fuß, Boxen …) änderbar.
+- Ziel: Grundgestaltung für alle Produkte oder eigene Gestaltung für ein einzelnes Buch (`produkt.gest`). Rückgängig ist möglich.
+- Technisch sitzen die Stile im gemeinsamen Seitenrenderer `satz/satz.js` (`STILE`, `stilLayout`, `anpassung`). Studio-Vorschau und Druck-PDF sehen deshalb gleich aus. Der Setzer bettet die Stilschriften ein; `--produkt <id>` nimmt die Gestaltung eines Produkts.
+- Der Texter weiß, dass auf Seite 1 eines Kapitels der Auftakt Platz braucht.
+- Offen: Cover und Titelei folgen den Stilen noch nicht; echte Bilder statt Platzhalter.
+
 ## Entwicklung
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.

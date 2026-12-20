@@ -28,6 +28,7 @@ if(t.dataset.ckk){ck.kap=t.value;return}
 if(anInput(t))return;
 if(mwInput(t))return;
 if(pvInput(t))return;
+if(stInput(t))return;
 if(medInput(t))return;
 if(mkInput(t))return;
 if(t.dataset.bd){bdInput(t);return}
@@ -47,7 +48,7 @@ else if(t.dataset.wsel){p.wissen=t.value;if(W[t.value]&&!p.module.some(Boolean))
 else if(t.dataset.kbuch){kap.pid=t.value;kap.k=0;kap.sp=0;agentOut='';return rerender()}
 else if(t.dataset.st){const c=curText();if(c){c.t.seiten[kap.sp]=t.value;saveText(c)}clearTimeout(prevT);prevT=setTimeout(()=>{pult();requestAnimationFrame(satzCheck)},250);return}
 else if(t.dataset.ss){const c=curText();if(c){c.x.startSeite=Math.max(1,parseInt(t.value,10)||1)}persist();clearTimeout(prevT);prevT=setTimeout(()=>{pult();requestAnimationFrame(satzCheck)},250);return}
-else if(t.dataset.bx){const L=S.layout.boxen,k=t.dataset.bx;t.checked?L.includes(k)||L.push(k):L.splice(L.indexOf(k),1);S.layoutOk=true;persist();return rerender()}
+else if(t.dataset.bx){const L=LTw().boxen,k=t.dataset.bx;t.checked?L.includes(k)||L.push(k):L.splice(L.indexOf(k),1);S.layoutOk=true;persist();return rerender()}
 else if(t.dataset.sk){skIn[t.dataset.sk]=t.value;return}
 else if(t.dataset.pr){const x=p.produkte[+t.dataset.pr];x[t.dataset.k]=t.value;if(t.dataset.k==='typ'){x.format=TYPEN[t.value][1][0];x.preis=TYPEN[t.value][2];rerender()}}
 persist();steps()});
@@ -87,6 +88,7 @@ if(await bdClick(d))return;
 if(await mwClick(d))return;
 if(p&&pvClick(d,p))return;
 if(medClick(d))return;
+if(stClick(d))return;
 if(await mkClick(d))return;
 if(eoClick(d))return rerender();
 if(d.ckbd){const x=ckProd(),st=x&&SG(x,ck.st);if(st){st.boards=st.boards||[];const i=st.boards.indexOf(d.ckbd);i<0?st.boards.push(d.ckbd):st.boards.splice(i,1);savePD(x)}return rerender()}
@@ -147,8 +149,8 @@ else if(d.sp!==undefined){kap.sp=+d.sp;return rerender()}
 else if(d.act==='bsp'){const c=curText();if(c){await snapText(c,'vor dem Laden des Beispieltexts');const B=JSON.parse($('bsp').textContent);c.t.seiten=B.seiten.slice();saveText(c);agentOut='Beispieltext geladen. Er zeigt alle Elemente des Setzers und ist ein Entwurf, kein lektorierter Text.'}return rerender()}
 else if(d.act==='beschnitt'){satzOpt.beschnitt=!satzOpt.beschnitt;return pult(),requestAnimationFrame(satzCheck)}
 else if(d.act==='kuerzen'){return runKuerzen()}
-else if(d.act==='druck'){const c=curText();if(c){c.x.druckauftrag={kapitel:c.nr,am:new Date().toISOString()};druckMsg='Druckauftrag für Kapitel '+c.nr+' gespeichert. Sag Claude im Chat: „Setz Kapitel '+c.nr+' als PDF.“ Der Setzer erzeugt dann die Druckdatei.'}persist();return rerender()}
-else if(d.lg){S.layout[d.lg]=d.lo;if(d.lg.startsWith('pi'))S.layout.boxstil='postit';S.layoutOk=true}
+else if(d.act==='druck'){const c=curText();if(c){c.x.druckauftrag={kapitel:c.nr,am:new Date().toISOString(),layout:satzState(c.x).layout};druckMsg='Druckauftrag für Kapitel '+c.nr+' gespeichert. Sag Claude im Chat: „Setz Kapitel '+c.nr+' als PDF.“ Der Setzer erzeugt dann die Druckdatei.'}persist();return rerender()}
+else if(d.lg){const L=LTw();L[d.lg]=d.lo;if(d.lg.startsWith('pi'))L.boxstil='postit';S.layoutOk=true}
 else if(d.skf){skIn.form=d.skf;return rerender()}
 else if(d.cdel){S.brand.farben.splice(+d.cdel,1)}
 else if(d.cmcalc!==undefined){const f=S.brand.farben[+d.cmcalc];f.cmyk=hex2cmyk(f.hex);f.cmykQuelle='rechnung'}
@@ -170,7 +172,7 @@ case 'dropSugg':sugg=[];agentOut='';break;
 case 'agent':return runAgent();
 case 'sketch':return runSketch();
 case 'saveSketch':{if(p&&lastSketch){p.sketche.push(lastSketch);sketchMsg='Im Projekt gespeichert ('+p.sketche.length+').'}break}
-case 'resetLayout':S.layout=JSON.parse(JSON.stringify(LDEF));break;
+case 'resetLayout':{const x=stZiel();if(x)delete x.gest;else S.layout=JSON.parse(JSON.stringify(LDEF));stUI.msg='';break}
 case 'mentor':return runMentor();
 case 'tpl':return loadTemplate();
 default:return}

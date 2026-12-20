@@ -12,6 +12,7 @@ Die Tests öffnen das Studio in Chromium und bilden `window.claude` nach (Speich
     node ../tests/medien.test.js         # Kostenlose Impulse, Präsentationsformate, Roll-Up, Seminar-Ableitungen
     node ../tests/markt.test.js          # Vorlagen, Stufe 7 Markt, Kundenfeedback (LIBS für den QR-Code)
     node ../tests/boards.test.js         # Boards, eigene Formate und Boxen (PDF-Teil mit LIBS=…)
+    node ../tests/stile.test.js          # 15 Stilvorlagen × 3 Bucharten, Überlauf, Anpassen, Gestaltung je Produkt (SHOTS=ordner FONTS=echt für Bilder)
     node ../tests/produktarten.test.js   # eigene Produktarten anlegen, nutzen, nach Neustart wiederfinden, löschen
 
 Erwartung: Am Ende steht `errors []` (bzw. `errs: []`).
