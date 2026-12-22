@@ -21,3 +21,7 @@ Erwartung: Am Ende steht `errors []` (bzw. `errs: []`).
 
     npm i --prefix /tmp/libs mammoth@1.6.0 pdfjs-dist@3.11.174
     LIBS=/tmp/libs/node_modules node manuskript.test.js
+
+## SogReels (eigener Ordner `sogreels/tests/`, läuft nicht in `tools/pruefen.sh`)
+- `plattform.test.js`: KI-Antworten einlesen, Prüffragen, Karussell- und Reel-Export, Logbuch, Sicherung, 390 px
+- `verkauf.test.js`: Preis und Frist der Landingpage, Vorschau-Hinweis, Teleprompter, Beitragsplan, Rechner

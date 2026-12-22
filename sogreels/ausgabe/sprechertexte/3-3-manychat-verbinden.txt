@@ -1,0 +1,17 @@
+3.3 ManyChat verbinden
+Ziel: ManyChat ist mit deinem Instagram-Konto verbunden.
+Sprechzeit: etwa 1 Minuten
+
+[FOLIE: Was ManyChat macht]
+
+ManyChat ist ein Dienst, der Kommentare erkennt und Nachrichten verschickt. Er arbeitet über die offizielle Schnittstelle von Instagram. Du gibst also dein Passwort nicht an ein Bastelwerkzeug weiter.
+
+[FOLIE: Verbinden]
+
+Leg dein Konto an, wähle Instagram als Kanal und bestätige den Zugriff. Ich zeige dir die Schritte jetzt am Bildschirm. Sollte ein Knopf bei dir anders heißen: Die Anbieter bauen ihre Oberfläche öfter um. Der Ablauf bleibt derselbe.
+
+[Bildschirmaufnahme: ManyChat öffnen, Instagram verbinden, Bestätigung zeigen.]
+
+[FOLIE: Datenschutz mitdenken]
+
+Weil dabei Daten deiner Kontakte verarbeitet werden, gehört ManyChat in deine Datenschutzerklärung. Schließ auch den Vertrag zur Auftragsverarbeitung ab. Wenn du unsicher bist, frag kurz jemanden, der sich rechtlich auskennt.

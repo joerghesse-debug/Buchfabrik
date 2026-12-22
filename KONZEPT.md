@@ -273,3 +273,7 @@ Unter ⚙ Gestaltung stehen 15 fertige Stile, jeder in drei Fassungen: Minibuch 
 
 - Quelltext der App liegt in `app/src/*.js`. Er wird nie direkt in `app/studio.html` geändert.
 - `tools/pruefen.sh` baut `app/studio.html` (über `tools/einbetten.py`) und führt alle Tests in `tests/` aus. Das läuft vor jeder Veröffentlichung.
+
+## SogReels: eigenständiges Verkaufsprodukt (ab 22.12.2026)
+
+Ordner `sogreels/`, unabhängig vom Studio. Videokurs mit 22 Lektionen, Kundenplattform (Sogwerk für Themen und Texte, Bildwerk für Karussells und Reels), Verkaufszentrale mit Teleprompter und Beitragsplan, Landingpage, Flyer, PDFs und PowerPoint-Videovorlagen. Alles entsteht aus `sogreels/inhalte/` mit `python3 sogreels/bauen.py`. Die Plattform speichert nur im Browser des Käufers und hat keinen eigenen Zugangsschutz. Aufbau und Bedienung: `sogreels/README.md`.

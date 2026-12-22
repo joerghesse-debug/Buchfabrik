@@ -1,0 +1,23 @@
+{
+ "_hinweis": "Alles, was Jörg vor dem Start einträgt. Danach: python3 bauen.py",
+ "produkt": "SogReels",
+ "zeile": "Reels, aus denen Anfragen werden können",
+ "preis_netto": 197,
+ "preis_spaeter_netto": 297,
+ "mwst": 19,
+ "einfuehrung_bis": "",
+ "checkout_url": "",
+ "plattform_url": "",
+ "landing_url": "",
+ "video_url": "",
+ "wort": "SOG",
+ "website": "www.joerghesse.de",
+ "mail": "kontakt@joerghesse.de",
+ "impressum_url": "",
+ "agb_url": "",
+ "datenschutz_url": "",
+ "widerruf_url": "",
+ "vertrag_widerrufen_url": "",
+ "stimmen": [],
+ "lektion_videos": {}
+}

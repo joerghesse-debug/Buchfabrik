@@ -1,0 +1,15 @@
+2.2 Mini-Probleme finden
+Ziel: Du hast zwölf Mini-Probleme deiner Kunden im Themenvorrat.
+Sprechzeit: etwa 1 Minuten
+
+[FOLIE: Vom großen Problem zum kleinen Moment]
+
+Große Probleme taugen schlecht für ein Reel. „Zu wenig Kunden“ hat jeder schon hundertmal gehört. Ein Mini-Problem ist ein Moment, den man filmen könnte. Der Kunde klappt die Mappe zu und sagt: Ich überlege es mir.
+
+[FOLIE: So geht es]
+
+Tippe im Sogwerk auf „Auftrag kopieren“, füge ihn in Claude ein und kopiere die Antwort zurück. Das Sogwerk liest sie ein und legt die Themen an.
+
+[FOLIE: Dein Rotstift]
+
+Jetzt kommt der wichtigste Teil, und den kann dir keine KI abnehmen. Geh die Liste durch. Hast du das von einem Kunden schon einmal gehört? Wenn nicht, streich es. Dann ergänze zwei Sätze, die in deinen letzten Gesprächen gefallen sind. Diese zwei sind oft die stärksten.

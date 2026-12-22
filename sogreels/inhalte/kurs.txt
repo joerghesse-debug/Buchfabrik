@@ -1,0 +1,240 @@
+@@ START | Leinen los
+= Du kennst den Ablauf und hast alles eingerichtet, was du für den ersten Beitrag brauchst.
+## 0.1 | Willkommen an Bord
+ziel: Du weißt, was am Ende des Kurses fertig ist und wie du vorgehst.
+aufgabe: Schreib in einem Satz auf, welches Angebot deine Reels zuerst verkaufen sollen.
+# Willkommen bei SogReels | Ein Angebot | Ein Weg zum Kauf | Deine ersten fertigen Beiträge
+Schön, dass du da bist. Ich bin Jörg Hesse, und in diesem Kurs bin ich dein Lotse. Das Schiff gehört dir. Du entscheidest, wohin es fährt und wie schnell.
+Am Ende hast du drei Dinge: einen Vorrat an Themen, die deine Wunschkunden wirklich beschäftigen. Einen Weg, der aus einem Kommentar eine Anfrage oder einen Kauf machen kann. Und deine ersten fertigen Reels und Karussells.
+# Erst das Leck, dann der Eimer | Mehr posten hilft wenig, wenn der Weg zum Kauf fehlt | Deshalb bauen wir den Weg gleich mit
+Stell dir ein Fass vor, in das du Eimer für Eimer Wasser schüttest. Unten ist ein Loch. So arbeiten viele mit Instagram. Sie posten mehr, sie posten schöner, und trotzdem bleibt nichts hängen. Wir schauen zuerst, wo es herausläuft.
+# So gehst du vor | Eine Lektion anschauen | Einen Handgriff umsetzen | Abhaken
+Jedes Video behandelt genau einen Handgriff. Schau es an, setz es um, hak es ab. Erst dann kommt das nächste. Wenn du heute nur eine Lektion schaffst, ist das völlig in Ordnung.
+Und jetzt nimm dir einen Zettel. Schreib auf, welches Angebot deine Reels zuerst verkaufen sollen. Nur eins. Den Rest holen wir später dazu.
+## 0.2 | Deine Werkzeuge einrichten
+ziel: Deine Konten stehen, und du findest dich auf der Plattform zurecht.
+aufgabe: Richte dein Instagram-Konto als professionelles Konto ein und öffne einmal Sogwerk und Bildwerk.
+# Das brauchst du | Handy und Computer | Instagram als professionelles Konto | Claude und ManyChat
+Du brauchst wenig. Dein Handy zum Drehen, einen Computer für die Einrichtung und drei Konten: Instagram, Claude und ManyChat. Schau dir die aktuellen Tarife direkt bei den Anbietern an, denn die ändern sich immer wieder.
+Dein Instagram-Konto muss ein professionelles Konto sein, also Business oder Creator. Das stellst du in den Einstellungen von Instagram um. Ohne diese Umstellung kann ManyChat später nicht antworten.
+# Deine Plattform | Kurs | Sogwerk für Themen und Texte | Bildwerk für Reels und Karussells
+Auf der Plattform findest du den Kurs, das Sogwerk und das Bildwerk. Im Sogwerk entstehen Themen und Texte. Im Bildwerk werden daraus fertige Beiträge. Dazu kommen die Vorlagen für deine Nachrichten und dein Logbuch für die Zahlen.
+# Wichtig: sichern | Deine Eingaben liegen in deinem Browser | Regelmäßig als Datei sichern
+Alles, was du einträgst, bleibt auf deinem Gerät. Das ist gut für den Datenschutz. Es heißt aber auch: Sichere deinen Stand ab und zu als Datei. Den Knopf dafür findest du unter „Sichern“. Öffne jetzt beide Werkzeuge einmal und schau dich um. Kaputtmachen kannst du nichts.
+
+@@ MODUL 1 | Warum manche Reels Nachfrage auslösen
+= Du erkennst, weshalb viele deiner bisherigen Reels nur Beifall bekommen, und weißt, wie ein Reel aufgebaut ist, das zu dir führt.
+## 1.1 | Beifall oder Nachfrage
+ziel: Du unterscheidest Reels, die gefallen, von Reels, die Interesse an deinem Angebot wecken.
+aufgabe: Sieh dir deine letzten zehn Beiträge an und markiere: Beifall oder Nachfrage?
+# Zwei Arten von Reels | Beifall: „Danke, hilfreich!“ | Nachfrage: „Das habe ich auch. Wie geht das?“
+Schau dir deine letzten Beiträge an. Welche hatten die meisten Herzen? Und aus welchen kam eine Anfrage? Bei vielen sind das zwei verschiedene Listen.
+Ein Reel voller Tipps bekommt Beifall. Die Leute speichern es und wischen weiter. Sie sind satt. Sie haben keinen Grund, sich bei dir zu melden.
+# Was Nachfrage auslöst | Jemand erkennt seine eigene Lage | Jemand versteht, woran es liegt | Jemand will den nächsten Schritt
+Nachfrage entsteht anders. Jemand sieht dein Reel und denkt: Moment, das bin ja ich. Dann versteht er zum ersten Mal, woran es liegt. Und dann möchte er wissen, wie es weitergeht. An dieser Stelle brauchst du eine Einladung.
+# Ein Beispiel | „Drei Tipps für Angebote“ | „Dein Kunde meldet sich nach dem Angebot nicht mehr?“
+Nimm einen Handwerksbetrieb, der Angebote schreibt. „Drei Tipps für bessere Angebote“ ist nett. „Dein Kunde wollte das Angebot unbedingt, und seitdem hörst du nichts mehr“ trifft jemanden, der genau das letzte Woche erlebt hat.
+Geh jetzt deine letzten zehn Beiträge durch. Schreib hinter jeden ein B für Beifall oder ein N für Nachfrage. Du wirst schnell ein Muster sehen.
+## 1.2 | Das Leuchtfeuer-Prinzip
+ziel: Du kennst die vier Teile, aus denen jeder deiner Verkaufsbeiträge besteht.
+aufgabe: Schreib für dein Angebot je einen Satz zu Signal, Peilung, offener Stelle und Einladung.
+# Ein Leuchtturm ruft nicht | Er zeigt, wo man gerade ist | Den Kurs wählt der Kapitän
+Ein Leuchtturm läuft keinem Schiff hinterher. Er leuchtet, und wer unterwegs ist, weiß dadurch, wo er steht. Genauso bauen wir deine Reels.
+# 1 Signal | Eine Lage, die dein Wunschkunde sofort wiedererkennt
+Der erste Teil ist das Signal. Das ist dein Hook, also der erste Satz. Er beschreibt eine Situation, so konkret, dass sich dein Wunschkunde ertappt fühlt. „Du hast das Angebot am Montag geschickt. Heute ist Freitag.“
+# 2 Peilung | Du erklärst, woran es wirklich liegt
+Der zweite Teil ist die Peilung. Du zeigst, wo er steht und warum. „Meistens liegt es gar nicht am Preis. Im Angebot steht, was du tust, aber es steht nicht da, was danach besser ist.“
+# 3 Offene Stelle | Ein Teil bleibt bewusst offen
+Der dritte Teil ist die offene Stelle. Du sagst, was hilft, und lässt das Wie offen. „Dafür reicht ein einziger Absatz an der richtigen Stelle.“ Jetzt will man wissen, welcher.
+# 4 Einladung | Ein Wort, ein Schritt
+Der vierte Teil ist die Einladung. Sie ist klein und klar. „Schreib ANGEBOT in die Kommentare, dann schicke ich dir den Absatz als Vorlage.“
+Signal, Peilung, offene Stelle, Einladung. Schreib jetzt zu jedem Teil einen Satz für dein eigenes Angebot. Es muss noch nicht schön sein.
+## 1.3 | Wie viel du verraten darfst
+ziel: Du weißt, was ins Reel gehört und was erst in den Gratis-Impuls oder ins Angebot.
+aufgabe: Teile dein Wissen zu einem Thema in Was, Warum und Wie auf.
+# Was und Warum gehören ins Reel | Das Wie gehört in den nächsten Schritt
+Die häufigste Frage an dieser Stelle: Verrate ich zu viel? Eine einfache Regel hilft. Das Was und das Warum gehören ins Reel. Das Wie gehört in deinen Gratis-Impuls und die vollständige Umsetzung in dein Angebot.
+# Ehrlich bleiben | Die Einsicht muss für sich allein etwas wert sein | Nichts versprechen, was danach nicht kommt
+Das ist keine Trickserei. Auch wer nie bei dir kauft, soll nach dem Reel etwas verstanden haben. Und wer kommentiert, muss genau das bekommen, was du angekündigt hast. Wer sich einmal veräppelt fühlt, kommt nicht wieder.
+# Drei Töpfe | Was: „Dein Angebot beschreibt nur die Leistung.“ | Warum: „Der Kunde kann den Unterschied nicht sehen.“ | Wie: der fertige Absatz als Vorlage
+Nimm ein Thema aus deinem Alltag und verteile dein Wissen auf drei Töpfe. Was ist los? Warum ist es so? Wie löst man es? Topf eins und zwei sind dein Reel. Aus Topf drei wird dein Gratis-Impuls. Mach das gleich, zehn Minuten reichen.
+
+@@ MODUL 2 | Dein Themenvorrat im Sogwerk
+= Dein Themenvorrat steht, und du hast die ersten acht Beiträge mit Hook, Text und Kommentar-Wort.
+## 2.1 | Dein Angebot eintragen
+ziel: Das Sogwerk kennt dein Angebot, deine Kunden und deinen Ton.
+aufgabe: Fülle im Sogwerk alle Felder unter „Angebot“ aus.
+# Gute Angaben, gute Texte | Die KI kann nur mit dem arbeiten, was du ihr gibst
+Öffne jetzt das Sogwerk. Der erste Schritt heißt „Angebot“. Nimm dir dafür eine Viertelstunde. Alles, was hinterher kommt, baut darauf auf.
+# Für wen? | „Selbstständige“ ist zu weit | „Malermeister mit drei bis zehn Leuten“ ist gut
+Beim Wunschkunden wird es oft zu allgemein. Denk an einen Menschen, den du wirklich kennst. Was macht er beruflich? Was ist gerade passiert, dass er dein Angebot braucht? Schreib so, als würdest du ihn jemandem beschreiben.
+# Welches Ergebnis? | Was ist danach anders? | Woran merkt man es im Alltag?
+Beim Ergebnis geht es um den Alltag danach. Also nicht „mehr Struktur“, sondern „der Kalender für nächste Woche steht am Freitag um drei“.
+# Dein Ton | Ein paar Sätze, wie du wirklich sprichst
+Und dann dein Ton. Kopier zwei, drei Sätze hinein, die du einem Kunden wirklich so geschrieben hast. Daran orientiert sich die KI. Je echter das Beispiel, desto weniger musst du später umschreiben.
+## 2.2 | Mini-Probleme finden
+ziel: Du hast zwölf Mini-Probleme deiner Kunden im Themenvorrat.
+aufgabe: Lass zwölf Mini-Probleme erstellen, streiche die schwachen und ergänze zwei aus eigenen Kundengesprächen.
+# Vom großen Problem zum kleinen Moment | „Zu wenig Kunden“ ist groß | „Der Kunde sagt: Ich überlege es mir“ ist ein Moment
+Große Probleme taugen schlecht für ein Reel. „Zu wenig Kunden“ hat jeder schon hundertmal gehört. Ein Mini-Problem ist ein Moment, den man filmen könnte. Der Kunde klappt die Mappe zu und sagt: Ich überlege es mir.
+# So geht es | Knopf „Auftrag kopieren“ | In Claude einfügen | Antwort zurück ins Sogwerk
+Tippe im Sogwerk auf „Auftrag kopieren“, füge ihn in Claude ein und kopiere die Antwort zurück. Das Sogwerk liest sie ein und legt die Themen an.
+# Dein Rotstift | Streichen, was du nie gehört hast | Ergänzen, was Kunden wirklich sagen
+Jetzt kommt der wichtigste Teil, und den kann dir keine KI abnehmen. Geh die Liste durch. Hast du das von einem Kunden schon einmal gehört? Wenn nicht, streich es. Dann ergänze zwei Sätze, die in deinen letzten Gesprächen gefallen sind. Diese zwei sind oft die stärksten.
+## 2.3 | Acht Beiträge aus einem Mini-Problem
+ziel: Du hast acht Beiträge zu einem Thema, bereit zum Bauen.
+aufgabe: Wähle ein Mini-Problem und erstelle daraus acht Beiträge.
+# Ein Problem, acht Blickwinkel | Ertappt | Irrtum | Vorher und nachher | Zahl | Frage | Szene | Gegenrede | Kleiner Schritt
+Aus einem Mini-Problem machen wir acht Beiträge. Möglich ist das, weil jeder einen anderen Blickwinkel hat. Einmal beschreibst du die Situation. Einmal räumst du mit einem Irrtum auf. Einmal zeigst du vorher und nachher.
+# Drei Formate | Alltagsclip mit Text | Karussell | Sprechreel
+Das Sogwerk mischt drei Formate: Alltagsclips mit Text, Karussells und Sprechreels. Wenn du nicht vor die Kamera möchtest, stellst du die Sprechreels einfach aus.
+# Die Lesebrücke | Der kleine Satz zwischen Hook und Text | „Drei Wochen lang habe ich das falsch erklärt.“
+Achte auf die Lesebrücke. Das ist der kurze Satz, der nach dem Hook erscheint und in den Text führt. Er macht neugierig und verrät die Lösung noch nicht.
+Wähl jetzt ein Mini-Problem, am besten eins von deinen eigenen, und lass die acht Beiträge erstellen.
+## 2.4 | Die sechs Prüffragen
+ziel: Du erkennst in zwei Minuten, ob ein Beitrag raus darf.
+aufgabe: Prüfe deine acht Beiträge und bringe die besten drei auf „bereit“.
+# Vor dem Posten: sechs Fragen | Zwei Minuten | Ein klares Ja oder Nein
+Bevor etwas online geht, stellst du sechs Fragen. Im Sogwerk stehen sie unter jedem Beitrag.
+# Frage 1 bis 3 | Erkennt sich mein Wunschkunde im ersten Satz? | Würde ich das so sagen? | Stimmt alles, was da steht?
+Erstens: Erkennt sich mein Wunschkunde im ersten Satz wieder? Zweitens: Würde ich das laut so sagen? Lies es laut vor, dann merkst du es sofort. Drittens: Stimmt jede Aussage? Eine KI erfindet gern Zahlen. Was du nicht belegen kannst, fliegt raus.
+# Frage 4 bis 6 | Bleibt eine Frage offen? | Gibt es genau eine Einladung? | Halte ich, was ich ankündige?
+Viertens: Bleibt eine Frage offen, die zu meinem Angebot führt? Fünftens: Gibt es genau eine Einladung? Sechstens: Bekommt der Mensch nach dem Kommentar auch wirklich das, was ich angekündigt habe?
+Sechsmal Ja heißt: bereit. Bei einem Nein änderst du genau diese Stelle. Such dir jetzt deine besten drei heraus.
+
+@@ MODUL 3 | Dein Weg vom Kommentar zum Kauf
+= Wer unter deinem Reel kommentiert, bekommt automatisch eine Nachricht und findet zu deinem Angebot.
+## 3.1 | Die Strecke im Überblick
+ziel: Du verstehst alle Stationen zwischen Kommentar und Kauf.
+aufgabe: Zeichne deine eigene Strecke mit Kommentar-Wort, Gratis-Impuls und Angebotsseite auf.
+# Fünf Stationen | Reel | Kommentar | Nachricht | Gratis-Impuls | Angebot
+Jetzt schließen wir das Leck. Der Weg hat fünf Stationen. Jemand sieht dein Reel. Er schreibt dein Wort in die Kommentare. Er bekommt eine Nachricht. Darin ist dein Gratis-Impuls. Und von dort geht es zu deinem Angebot.
+# Eine Station, eine Aufgabe | Jede Station führt nur zur nächsten
+Jede Station hat nur eine Aufgabe: Sie führt zur nächsten. Das Reel muss nichts verkaufen. Es muss nur dafür sorgen, dass jemand kommentiert. Das nimmt viel Druck heraus.
+# Was automatisch läuft | Die erste Nachricht | Die Erinnerung | Persönliche Fragen beantwortest du
+Die erste Nachricht und die Erinnerung laufen automatisch. Wenn jemand eine echte Frage stellt, antwortest du selbst. Dafür hast du jetzt auch die Zeit.
+Nimm ein Blatt und zeichne deine fünf Stationen auf. Schreib an jede, was dort konkret steht. Wo du noch nichts hast, machst du ein Fragezeichen. Darum kümmern wir uns jetzt.
+## 3.2 | Dein Gratis-Impuls
+ziel: Du hast eine Seite, die ein kleines Problem löst und zum Angebot führt.
+aufgabe: Schreib deinen Gratis-Impuls auf eine Seite und setze am Ende den Link zu deinem Angebot.
+# Klein und sofort nützlich | Eine Seite | Zehn Minuten Umsetzung | Ein Ergebnis
+Dein Gratis-Impuls ist das, was nach dem Kommentar kommt. Eine Seite reicht. Er soll in zehn Minuten etwas bringen. Eine Checkliste, eine Vorlage, drei Fragen für das nächste Gespräch.
+# Der Aufbau | Das Problem in einem Satz | Die Hilfe | Was als Nächstes kommt | Der Link
+Oben steht das Problem in einem Satz. Dann kommt die Hilfe. Danach schreibst du ehrlich, was dieser Impuls nicht leisten kann und wobei dein Angebot weiterhilft. Und dann der Link.
+# Wohin damit? | Als PDF | Als Google Doc mit Leserechten | Als Seite auf deiner Website
+Ob PDF, Google Doc oder eigene Seite, ist fast egal. Wichtig ist, dass es auf dem Handy gut lesbar ist und dass du den Text jederzeit ändern kannst, ohne den Link neu zu verschicken.
+Im Sogwerk gibt es dafür einen eigenen Auftrag. Lass dir den ersten Entwurf schreiben und mach ihn dann zu deinem.
+## 3.3 | ManyChat verbinden
+ziel: ManyChat ist mit deinem Instagram-Konto verbunden.
+aufgabe: Verbinde dein Konto und schicke dir von einem zweiten Konto eine Testnachricht.
+# Was ManyChat macht | Es liest Kommentare unter deinen Beiträgen | Es verschickt deine vorbereitete Nachricht
+ManyChat ist ein Dienst, der Kommentare erkennt und Nachrichten verschickt. Er arbeitet über die offizielle Schnittstelle von Instagram. Du gibst also dein Passwort nicht an ein Bastelwerkzeug weiter.
+# Verbinden | Konto bei ManyChat anlegen | Instagram auswählen | Zugriff bestätigen
+Leg dein Konto an, wähle Instagram als Kanal und bestätige den Zugriff. Ich zeige dir die Schritte jetzt am Bildschirm. Sollte ein Knopf bei dir anders heißen: Die Anbieter bauen ihre Oberfläche öfter um. Der Ablauf bleibt derselbe.
+[Bildschirmaufnahme: ManyChat öffnen, Instagram verbinden, Bestätigung zeigen.]
+# Datenschutz mitdenken | ManyChat in der Datenschutzerklärung nennen | Vertrag zur Auftragsverarbeitung abschließen
+Weil dabei Daten deiner Kontakte verarbeitet werden, gehört ManyChat in deine Datenschutzerklärung. Schließ auch den Vertrag zur Auftragsverarbeitung ab. Wenn du unsicher bist, frag kurz jemanden, der sich rechtlich auskennt.
+## 3.4 | Vorlage 1 und 2: Kommentar und E-Mail
+ziel: Jeder Kommentar mit deinem Wort bekommt automatisch eine Antwort.
+aufgabe: Baue Vorlage 1 nach. Vorlage 2 nur, wenn du eine E-Mail-Liste führst.
+# Vorlage 1: Direkt zum Impuls | Kommentar mit deinem Wort | Nachricht mit Knopf | Link
+Vorlage eins ist deine wichtigste. Jemand kommentiert dein Wort. Er bekommt eine Nachricht mit einem Knopf. Tippt er darauf, kommt der Link.
+Warum erst ein Knopf? Weil der Mensch damit das Gespräch annimmt. Erst danach darfst du ihm weitere Nachrichten schicken, und das auch nur für begrenzte Zeit.
+[Bildschirmaufnahme: Auslöser „Kommentar“ anlegen, Wort eintragen, Text aus der Plattform einfügen.]
+# Texte liegen bereit | Unter „Nachrichten“ kopieren | Dein Wort und dein Link sind schon drin
+Die Texte musst du nicht tippen. Geh auf der Plattform auf „Nachrichten“. Dein Kommentar-Wort und dein Link sind dort schon eingesetzt. Kopieren, einfügen, fertig.
+# Vorlage 2: Mit E-Mail | Erst fragen, dann eintragen | Bestätigung per Mail nicht vergessen
+Vorlage zwei fragt zusätzlich nach der E-Mail-Adresse. Nimm sie nur, wenn du wirklich Mails verschickst. Wer Werbung per Mail schicken möchte, braucht eine klare Einwilligung und die Bestätigung über einen Link in der ersten Mail.
+## 3.5 | Vorlage 3 und 4: Story und Erinnerung
+ziel: Auch Story-Antworten und stille Interessenten bekommen eine passende Nachricht.
+aufgabe: Baue Vorlage 3 und 4 ein und teste die ganze Strecke mit einem zweiten Konto.
+# Vorlage 3: Antwort auf deine Story | Gleiches Wort, gleicher Impuls
+Vorlage drei macht dasselbe für deine Story. Jemand antwortet mit deinem Wort und bekommt den Impuls. So musst du in der Story nichts Neues erfinden.
+# Vorlage 4: Die freundliche Erinnerung | Einmal | Innerhalb von 24 Stunden | Mit einer echten Frage
+Vorlage vier fragt nach, wenn jemand den Impuls geholt hat. Einmal, innerhalb von 24 Stunden, und mit einer ehrlichen Frage: „Hast du schon reingeschaut? Was ist bei dir gerade der schwierigste Punkt?“ Das Zeitfenster gibt Instagram vor.
+# Der Testlauf | Zweites Konto | Kommentieren | Jeden Link antippen
+Zum Schluss testest du alles. Nimm ein zweites Konto oder das Handy von jemandem aus der Familie. Kommentiere dein Wort und tippe jeden Link an, bis zur Bestellseite. Erst wenn das klappt, ist das Fass dicht.
+
+@@ MODUL 4 | Deine Reels bauen
+= Du hast fertig geschnittene Reels und Karussells, auf Wunsch ganz ohne dein Gesicht.
+## 4.1 | Alltagsclips drehen
+ziel: Du hast zehn kurze Clips, die für einen Monat reichen.
+aufgabe: Drehe zehn Clips von je fünf bis acht Sekunden aus deinem Arbeitsalltag.
+# Zehn Clips, ein Monat | Hochkant | Fünf bis acht Sekunden | Ruhige Hand
+Für Alltagsclips brauchst du kein Studio. Halte das Handy hochkant, filme fünf bis acht Sekunden, und bleib dabei ruhig. Zehn solcher Clips reichen für einen Monat, weil der Text jedes Mal ein anderer ist.
+# Was du filmen kannst | Hände bei der Arbeit | Der Weg zum Kunden | Kaffee und Notizbuch | Blick aus dem Fenster
+Film deine Hände bei der Arbeit. Den Schreibtisch am Morgen. Die Fahrt zum Kunden, aber natürlich nicht, während du selbst fährst. Eine Tür, die aufgeht. Lauter Dinge, die ohnehin passieren.
+# Darauf achten | Licht von vorn oder von der Seite | Platz für Text lassen | Keine fremden Gesichter und Kundendaten
+Achte auf Licht von vorn oder von der Seite. Lass in der Mitte etwas Platz, da steht später der Text. Und prüf den Hintergrund: keine Kundennamen, keine Bildschirme mit Daten, keine Menschen, die nicht gefragt wurden.
+## 4.2 | Sprechreels ohne Stress
+ziel: Du kannst ein Sprechreel in höchstens drei Anläufen aufnehmen.
+aufgabe: Nimm ein Sprechreel mit dem Teleprompter im Bildwerk auf.
+# Wenn du dich zeigen möchtest | Muss nicht sein | Baut aber schnell Vertrauen auf
+Dieser Teil ist freiwillig. Wer sich zeigt, wird schneller als Mensch erkannt. Wer es nicht mag, kommt mit Clips und Karussells genauso ans Ziel.
+# So wird es leicht | Kamera auf Augenhöhe | Ein Satz nach dem anderen | Zwischen den Sätzen Pause
+Stell das Handy auf Augenhöhe. Sprich einen Satz, mach eine Pause, sprich den nächsten. Die Pausen schneidest du später weg. Im Bildwerk gibt es einen Teleprompter, dort läuft dein Text in deinem Tempo.
+# Drei Anläufe, dann ist gut | Versprecher machen dich nahbar
+Gib dir drei Anläufe. Der dritte ist in der Regel gut genug. Ein kleiner Versprecher schadet nicht. Stell dir einen einzelnen Kunden vor und sprich mit ihm, dann klingt es auch so.
+## 4.3 | Ein Reel im Bildwerk schneiden
+ziel: Du hast dein erstes fertiges Reel als Videodatei.
+aufgabe: Lade zwei oder drei Clips hoch, übernimm einen Beitrag und erstelle dein Reel.
+# Vom Clip zum Reel | Beitrag wählen | Clips hinzufügen | Erstellen
+Öffne im Bildwerk den Bereich „Reel“. Wähle oben einen Beitrag aus deinem Vorrat. Hook, Lesebrücke und Einladung sind dann schon eingetragen.
+Jetzt fügst du zwei oder drei Clips hinzu. Das Bildwerk schneidet sie auf Länge, legt deinen Text darüber und setzt am Ende die Einladung.
+[Bildschirmaufnahme: Beitrag wählen, Clips laden, Vorschau, Reel erstellen.]
+# Prüfen | Ist der Text lange genug zu lesen? | Verdeckt nichts die Schrift?
+Schau es dir einmal ganz an. Kannst du jeden Text in Ruhe lesen? Wenn nicht, stell die Dauer etwas höher. Dann tippst du auf „Reel erstellen“ und lässt die Seite offen, bis es fertig ist.
+# Musik erst in Instagram | Dort wählst du aus, was für dein Konto freigegeben ist
+Musik fügst du erst in Instagram hinzu. Für Geschäftskonten sind nicht alle Titel erlaubt. Was dir dort angeboten wird, darfst du in der Regel auch nutzen. Lies im Zweifel die Hinweise von Instagram.
+## 4.4 | Ein Karussell bauen
+ziel: Du hast ein Karussell in deinem Look als einzelne Bilder.
+aufgabe: Erstelle ein Karussell mit fünf bis sieben Seiten.
+# Jede Seite ein Gedanke | Seite 1: Signal | Mitte: Peilung und offene Stelle | Letzte Seite: Einladung
+Ein Karussell folgt demselben Aufbau wie dein Reel. Seite eins ist das Signal. In der Mitte erklärst du, woran es liegt. Auf der letzten Seite steht die Einladung.
+# Weniger Text | Höchstens zwei kurze Sätze je Seite | Groß genug fürs Handy
+Schreib pro Seite höchstens zwei kurze Sätze. Wenn du eine Seite kleiner schreiben müsstest, damit alles passt, mach lieber zwei daraus.
+# Fertigstellen | Bilder herunterladen | In der richtigen Reihenfolge hochladen
+Im Bildwerk wählst du den Bereich „Karussell“, übernimmst einen Beitrag und lädst die Bilder herunter. Sie sind durchnummeriert. In Instagram wählst du sie genau in dieser Reihenfolge aus.
+
+@@ MODUL 5 | Dranbleiben und verstärken
+= Du hast einen Rhythmus, der in deine Woche passt, und weißt, welches Reel ein Werbebudget verdient.
+## 5.1 | Dein Wochenrhythmus
+ziel: Du postest regelmäßig, ohne jeden Tag neu zu überlegen.
+aufgabe: Trage feste Zeiten in deinen Kalender ein: einmal bauen, zweimal am Tag kurz antworten.
+# Ein fester Termin | Bauen: einmal pro Woche | Antworten: täglich zehn Minuten
+Ein gesetztes Segel bringt mehr als guter Wind. Such dir einen festen Termin in der Woche, an dem du baust. Und jeden Tag zehn Minuten, in denen du echte Fragen beantwortest.
+# Wie oft posten? | So oft, wie du es acht Wochen durchhältst | Drei gute Beiträge sind ein guter Anfang
+Wie oft du postest, entscheidest du. Nimm die Zahl, die du auch in einer vollen Woche schaffst. Drei Beiträge pro Woche über acht Wochen bringen dir mehr Erfahrung als zehn Tage Dauerfeuer.
+# Beim Veröffentlichen | Kommentar-Wort prüfen | Automation dem Beitrag zuordnen | KI-Bilder kennzeichnen
+Prüf beim Hochladen drei Dinge. Stimmt das Kommentar-Wort? Ist die Automation aktiv? Und hast du Bilder, die eine KI täuschend echt erzeugt hat, als solche gekennzeichnet? Instagram bietet dafür einen Schalter.
+## 5.2 | Zahlen lesen und das richtige Reel bewerben
+ziel: Du erkennst dein stärkstes Reel und bewirbst es mit kleinem Budget.
+aufgabe: Trage die Zahlen von mindestens fünf Beiträgen ins Logbuch ein.
+# Vier Zahlen reichen | Aufrufe | Kommentare mit deinem Wort | Geöffnete Links | Käufe oder Anfragen
+Dein Logbuch braucht vier Zahlen: Aufrufe, Kommentare mit deinem Wort, geöffnete Links und Käufe. Herzen zählen wir hier nicht mit.
+# Wo ist das Leck? | Viele Aufrufe, wenig Kommentare: Einladung prüfen | Viele Links, keine Käufe: Angebotsseite prüfen
+Diese Zahlen zeigen dir, wo es herausläuft. Viele Aufrufe und kaum Kommentare? Dann ist die Einladung zu schwach oder das Thema trifft nicht. Viele geöffnete Links und keine Käufe? Dann schau dir deine Angebotsseite an, bevor du das nächste Reel baust.
+# Welches Reel bewerben? | Das mit den meisten Käufen oder Kommentaren je 1.000 Aufrufe | Klein anfangen, nach fünf Tagen entscheiden
+Bewirb das Reel, das im Verhältnis zu seinen Aufrufen die meisten Käufe oder Kommentare gebracht hat. Fang klein an, zum Beispiel mit fünf Euro am Tag für fünf Tage. Dann rechnest du: Was hat ein Kauf gekostet, und was bleibt übrig? Das Logbuch macht die Rechnung für dich.
+# Neue Route | Behalten | Ändern | Weglassen
+Und dann entscheidest du. Was behältst du? Was änderst du? Was lässt du weg? Ein guter Hafen ist immer auch der Startpunkt der nächsten Reise. Ich wünsche dir gute Fahrt.
+
+@@ BONUS | Bildwerk für Fortgeschrittene
+= Dein Look sitzt, und du baust an einem Nachmittag den Vorrat für vier Wochen.
+## B.1 | Dein Look, einmal festgelegt
+ziel: Alle Beiträge sehen aus, als kämen sie von dir.
+aufgabe: Stelle im Bildwerk Farben, Schrift und Namen ein und speichere.
+# Wiedererkennen | Zwei Farben und eine Akzentfarbe | Eine Schrift | Dein Name auf jeder Seite
+Menschen scrollen schnell. Sie sollen dich erkennen, bevor sie lesen. Dafür brauchst du wenig: eine dunkle Farbe, eine helle Farbe, eine Akzentfarbe und eine Schrift. Und dabei bleibst du.
+# Lesbar geht vor schön | Starker Kontrast | Große Schrift | Auf dem Handy prüfen
+Dunkel auf hell oder hell auf dunkel. Wenn du die Augen zusammenkneifst und den Text noch erkennst, passt der Kontrast. Schau dir das Ergebnis immer auf dem Handy an, so sehen es auch deine Kunden.
+Stell deinen Look jetzt ein. Danach gilt er für jedes Karussell und jedes Reel.
+## B.2 | Vier Wochen Vorrat an einem Nachmittag
+ziel: Du hast zwölf fertige Beiträge und einen Plan, wann sie erscheinen.
+aufgabe: Blocke drei Stunden und baue zwölf Beiträge in einem Rutsch.
+# Der Ablauf | 30 Minuten Texte | 60 Minuten Karussells | 60 Minuten Reels | 30 Minuten planen
+Wenn du alles auf einmal machst, sparst du dir das ständige Umschalten. Erst alle Texte auswählen und prüfen. Dann alle Karussells. Dann alle Reels. Zum Schluss verteilst du sie im Plan auf vier Wochen.
+# Zwölf Beiträge | Drei Mini-Probleme | Je vier Beiträge | Formate mischen
+Nimm drei Mini-Probleme und von jedem die besten vier Beiträge. Misch die Formate, damit es abwechslungsreich bleibt. Mit den gleichen zehn Clips kommst du dabei locker aus.
+# Danach | Nur noch antworten und Zahlen eintragen
+Danach hast du vier Wochen Ruhe. Du antwortest auf Fragen, trägst einmal pro Woche deine Zahlen ein und merkst dir, was gut lief. Und mit diesem Wissen baust du den nächsten Vorrat. Viel Freude dabei.

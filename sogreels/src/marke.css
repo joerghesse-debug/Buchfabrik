@@ -1,0 +1,16 @@
+/* Marke Resonanzsystem: Dunkelblau trägt Text, Koralle strukturiert, Gold akzentuiert, Weiß gibt Ruhe */
+:root{color-scheme:light;--navy:#0D1B2A;--gold:#C89A27;--koralle:#FF6B4A;--korDunkel:#B93A1C;--hell:#E6EEF6;--elf:#F7F4EE;--linie:#d5dde6;--leise:#4c5b6b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,52px);font-weight:800}h2{font-size:clamp(26px,3.6vw,38px);font-weight:800}h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}img{max-width:100%;display:block}a{color:inherit}
+button,.btn{font:700 17px/1.2 Manrope,system-ui,sans-serif;min-height:48px;padding:12px 20px;border:2px solid var(--navy);border-radius:6px;background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.leer,.btn.leer{background:#fff;color:var(--navy)}button.klein{min-height:44px;font-size:15px;padding:8px 14px}
+button.kor,.btn.kor{background:var(--koralle);border-color:var(--koralle);color:var(--navy)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select,textarea{font:inherit;font-size:17px;width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #8795a5;border-radius:6px;background:#fff;color:var(--navy)}textarea{min-height:110px;resize:vertical}
+input[type=checkbox]{width:26px;height:26px;min-height:0;accent-color:var(--navy);flex:none;margin:0}input[type=color]{padding:4px}input[type=range]{padding:0}
+label{display:block;font-weight:600;margin:0 0 16px}label small,.hin{display:block;font-weight:400;color:var(--leise);font-size:15px;margin:2px 0 6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
